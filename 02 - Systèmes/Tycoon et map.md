@@ -29,7 +29,7 @@ Retour à [[00 - Accueil]].
 
 ## Îles = zones du plot (v7)
 - Les 3 îles du menu **Îles** sont la zone principale, `zoneEast` « Extension Est » (7 500, requiert `drill4`) et `zoneNorth` « Extension Nord » (120 000, requiert `starReactor`). Le menu ajoute le Hub et l'île du partenaire duo ; il remplace l'ancien menu Voyage.
-- Serveur : `IslandService` (fonction distante `IslandAction`) : « Unlock » appelle `PurchaseService.TryBuy(player, index, itemId, true)` (le paramètre `fromMenu` dispense de la dalle, **uniquement** pour les zones, mêmes règles sinon) ; « Visit » main / east / north / hub / partner (zone débloquée exigée). Points d'arrivée : est `(88, 0, 6)`, nord `(0, 6, 64)` dans le repère du plot. `PlotService.TeleportTo` exposé.
+- Serveur : `IslandService` (fonction distante `IslandAction`) : « Unlock » appelle `PurchaseService.TryBuy(player, index, itemId, true)` (le paramètre `fromMenu` dispense de la dalle ; depuis la v8 il vaut pour **tous** les objets, via aussi la fonction `BuildAction` du menu Constructions, et peut être coupé pour les non-zones par l'interrupteur admin « Construction depuis le menu » ; nouveau refus « Emplacement déjà occupé ») ; « Visit » main / east / north / hub / partner (zone débloquée exigée). Points d'arrivée : est `(88, 0, 6)`, nord `(0, 6, 64)` dans le repère du plot. `PlotService.TeleportTo` exposé.
 - Île « actuelle » côté client : position dans le repère `Origin` du plot (X > 62 est, Z > 62 nord), sinon île partenaire, sinon Hub.
 
 ## Nettoyage de la map (étape 1, validé)

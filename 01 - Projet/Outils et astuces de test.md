@@ -22,6 +22,8 @@ Retour à [[00 - Accueil]].
 - `("State", nom)` renvoie plot, argent, items, nombre de pets, mode de sauvegarde
 - `("GivePrereqs", nom, itemId)` donne tous les prérequis d'un objet (ex. `zoneEast`), à enchaîner avec `("Rejoin", nom)` pour reconstruire l'île
 - aussi : `Pets`, `PetXp`, `Rejoin`, `FakeOwner`, `FakeDuo` (le joueur devient partenaire d'un propriétaire simulé), `FakeClear`
+- `("AdminAs", nom, action, payload)` lance une action admin comme si le joueur l'avait envoyée (mêmes contrôles). Exemple : `("AdminAs", nom, "GiveCash", { UserId = id, Amount = 1000 })`. Réponse `{ Ok, Data, Error }`.
+- `("AdminAs", nom, true)` fait passer le joueur pour un **joueur normal** (rang 0, bouton Admin caché) ; `false` rend les droits. Studio uniquement.
 - Le magasin mémoire Studio repart à zéro à chaque nouveau Play.
 - `require` d'un module serveur depuis `execute_luau` (Server) donne une **autre copie** (ex. `DataService.Get` renvoie `nil`) : passer par DevTools.
 

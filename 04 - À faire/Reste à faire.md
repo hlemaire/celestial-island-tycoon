@@ -8,9 +8,10 @@ Retour à [[00 - Accueil]].
 
 ## Interface
 - [x] Menus **Améliorations**, **Duo** et **Îles** refaits (v7, voir [[Interface style brique]]).
-- [ ] Restyler le menu **Admin** avec le style de [[Interface style brique]].
-- [ ] Notifications existantes : retirer l'emoji étoile de « Niveau X ! » et ceux des objets construits.- [ ] Restyler les notifications.
-- [ ] Retirer les emojis restants (liste d'objets de `TycoonConfig`, autres menus). Non vérifié s'ils s'affichent.
+- [x] Menu **Constructions** et **panneau Admin** refaits (v8, voir [[Panneau Admin]]).
+- [x] Emojis retirés des notifications (niveau, objets, événements, duo, île) et des astuces du chargement.
+- [ ] Restyler les notifications.
+- [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
 - [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).
 - [ ] Mettre le jeu principalement en Anglais mais avec la traduction possible en Français à la suite du menu avec un drapeau Français qui se transforme en anglais en meme temp que la traduction
@@ -19,7 +20,9 @@ Retour à [[00 - Accueil]].
 - [ ] Duo avec 2 vrais joueurs (Test > Clients et serveurs > 2 joueurs) : invitation depuis la liste du nouveau menu Duo, « Retirer », avatar et statut du partenaire.
 - [ ] Menus Améliorations / Duo / Îles sur un vrai téléphone (échelle 0,6 calculée, pas vue à l'écran).
 - [ ] Équilibrage des améliorations à niveaux (`UpgradeConfig` : bonus par niveau et prix) après quelques parties.
-- [ ] `AdminsInStudio = false` pour tester le refus d'accès admin.
+- [x] Refus d'accès admin pour un joueur normal (testé via `DevTools AdminAs`).
+- [ ] Admin avec 2 vrais joueurs : expulser, bannir, amener, rang Modérateur.
+- [ ] Panneau Admin et menu Constructions à l'échelle téléphone.
 - [ ] Vérifier : bouton « Y aller », fumée de cheminée, invites sur mobile, fondu du chargement, étiquettes d'œufs.
 - [ ] Parcourir à la caméra les plots 2 à 8 (seulement audités en code).
 
@@ -27,6 +30,8 @@ Retour à [[00 - Accueil]].
 - [ ] Publier le jeu et activer « Autoriser l'accès Studio aux services API ».
 - [ ] Tester le **vrai DataStore** (pets, niveaux, favoris, équipés après reconnexion).
 - [ ] Régler le maximum de joueurs à 8.
+- [ ] Activer `Players.BanningEnabled` (propriétés de Players) pour que « Bannir » fonctionne.
+- [ ] Vérifier les DataStores admin (`IlesCelestes_AdminRoles_v1`, `IlesCelestes_AdminLog_v1`) une fois l'accès API activé.
 
 ## À trancher
 - [ ] Cristaux sous les îles : stalactites voulues ou à rattacher ?

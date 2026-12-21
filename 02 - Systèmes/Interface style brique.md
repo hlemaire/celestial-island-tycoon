@@ -40,5 +40,14 @@ Module `UI.Art` (client) : illustrations dessinées en Frame/UICorner/UIStroke/U
 > [!note] Astuce
 > Les illustrations sont en 2D (pas de ViewportFrame) : elles s'affichent dans les captures Studio, contrairement à la 3D.
 
+## Constructions et Admin (v8, 21 déc.)
+Même `UI.BrickWindow`, en plus grand, avec un `UIScale` d'apparition par page.
+- **CONSTRUCTIONS** (`ShopController`) : 900×540, bleu. Solde dans l'en-tête, phrase « Votre île : construisez en marchant sur les dalles vertes, ou directement ici. », 5 onglets `BrickButton` colorés avec icône dessinée (l'actif est plus grand, contour blanc). Grille de cartes 408×152 : illustration, nom, description, puce d'effet, puce de prix, ligne d'état, bouton vert « Construire », violet « Dalle » (guide), « Verrouillé » (voile gris + cadenas) ou « Construit ».
+- **ADMINISTRATION** (`AdminController`) : 1000×590, violet. Badge de rang rouge, nom, nombre de joueurs. Navigation à gauche (8 boutons violets, l'actif bleu), pages 744×472, fenêtre modale crème pour confirmations, historique, bannissement. Voir [[Panneau Admin]].
+- Les plots décoratifs du bandeau sont retirés dans ces deux fenêtres pour laisser la place au solde et au badge.
+
+> [!tip] Piège du ZIndex
+> `UI.Art` utilise un ZIndex global croissant : un voile ou un cadenas posé sur une illustration doit prendre (ZIndex max des descendants + 1).
+
 > [!todo] Pas encore au nouveau style
-> Menu **Admin**, notifications (voir [[Reste à faire]]).
+> Notifications (voir [[Reste à faire]]).

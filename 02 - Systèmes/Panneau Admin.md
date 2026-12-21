@@ -1,0 +1,53 @@
+---
+tags: [systeme, admin, securite]
+updated: 2026-12-21
+---
+# Panneau Admin
+
+Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**.
+
+## Sécurité (côté serveur)
+- Une seule remote `AdminAction` (RemoteFunction), gérée par `AdminService`.
+- Chaque appel est vérifié dans cet ordre :
+  1. rang > 0, sinon « Accès refusé » ;
+  2. action = texte de 32 caractères max, présente dans la table fixe `ACTIONS` (pas d'exécution de texte, pas d'injection possible) ;
+  3. limite d'appels : lecture 8/s, écriture 3/s ;
+  4. rang suffisant pour l'action ;
+  5. cible résolue **par UserId uniquement**, jamais par nom ;
+  6. on ne peut pas viser un admin de rang égal ou supérieur (sauf soi-même) ;
+  7. montants validés (entiers, max 1e15, pas de NaN ni d'infini), textes sans caractères de contrôle.
+- Les attributs `IsAdmin` / `AdminRank` du joueur servent seulement à l'affichage : le serveur ne s'y fie jamais.
+
+## Rangs
+| Rang | Valeur | Peut |
+|---|---|---|
+| Modérateur | 1 | lire, téléporter, soigner, expulser |
+| Administrateur | 2 | + argent, pets, constructions, événements, bannir |
+| Super administrateur | 3 | + paramètres serveur, **gérer les rôles** |
+
+- Rôles fixes : `GameConfig.AdminRoles` (Hiugy_frr `4199479226` = SuperAdmin). Ils ne peuvent pas être retirés depuis le jeu.
+- Rôles donnés en jeu (1 ou 2) : DataStore `IlesCelestes_AdminRoles_v1`. Seul le Super administrateur peut les modifier, et pas les siens.
+- En Studio, `AdminsInStudio` donne le rang 3.
+
+## Modules
+- `Systems.AdminAccess` : rangs, rôles, mode « joueur normal » simulé (Studio).
+- `Systems.AdminService` : toutes les actions.
+- `Systems.AdminLog` : historique (200 en mémoire, 100 sauvegardés dans `IlesCelestes_AdminLog_v1`). Chaque entrée : admin, cible, action, valeur, date, résultat (refus compris).
+- `Systems.ServerSettings` : multiplicateurs globaux, interrupteurs, verrouillage, bonus de revenus temporaire par joueur. Propre au serveur, non sauvegardé. Publié dans `ReplicatedStorage.ServerSettings`.
+- Client : `Controllers.AdminController` (fenêtre, tableau de bord, joueurs) et son enfant `Pages` (économie, pets, constructions, événements, téléportation, paramètres).
+
+## Pages
+- **Tableau de bord** : joueurs, constructions, événements actifs, infos serveur, dernières actions, raccourcis, historique complet.
+- **Joueurs** : recherche, fiche (avatar, Name, DisplayName, UserId, argent, niveau, île, statut), aller vers, amener, soigner, tuer, expulser, bannir, niveau, réinitialiser. Compte hors ligne par UserId (lecture seule + bannir/débannir).
+- **Économie** : +1K à +100M, montant libre (2500, 15K, 3M), donner, retirer, définir, réinitialiser, à tous, bonus de revenus ×1 à ×10 pendant 1 à 240 min.
+- **Pets** : grille des 18 vrais pets, filtre de rareté, niveau 1-30, quantité 1-20, inventaire avec niveau et retrait.
+- **Constructions** : donner / retirer chaque objet (prérequis et dépendants gérés), tout débloquer, réinitialiser, niveaux des 3 améliorations.
+- **Événements** : les 5 événements existants, durée bornée, démarrer / prolonger, terminer, arrêter, tout arrêter, compte à rebours.
+- **Téléportation** : vers un joueur, l'amener, l'envoyer au Hub / sur son île / sur l'île n°, tous au Hub.
+- **Paramètres** : multiplicateur de revenus et de chance (0,1 à 10), éclosions, invitations duo, construction depuis le menu, verrouillage du serveur, annonce globale filtrée, rôles.
+
+Les actions dangereuses (tuer, expulser, bannir, retirer, réinitialiser, tous au Hub, verrouiller) demandent une confirmation.
+
+## À savoir
+- **Bannir** utilise `Players:BanAsync` : il faut activer `Players.BanningEnabled` dans les propriétés (Studio) avant publication.
+- Les deux DataStores admin ont besoin de l'accès API, comme la sauvegarde joueur.

@@ -38,5 +38,17 @@ Choix de l'utilisateur : nouveau système d'améliorations à niveaux (autorise 
 - Non testé : invitation entre 2 vrais joueurs, rendu sur un vrai téléphone.
 - Sauvegarde **v7**.
 
+## 21 déc. 2026 : refonte Constructions + panneau Admin complet
+Demande : menu Constructions au style brique (mêmes fonctions) et vrai tableau de bord admin sécurisé (8 pages, rangs, historique).
+- **Constructions** (`ShopController` réécrit) : en-tête avec solde, 5 onglets illustrés animés, cartes (illustration, description, effet, prix, statut), bouton « Construire » qui passe par la nouvelle fonction serveur `BuildAction` (argent, prérequis, emplacement libre vérifiés dans `PurchaseService.TryBuy`), animation « Construit ! ». Onglet Œufs = familles d'œufs.
+- **Admin** : nouveaux modules serveur `AdminAccess`, `AdminLog`, `ServerSettings`, `AdminService` réécrit ; client `AdminController` + `Pages`. Détails et sécurité dans [[Panneau Admin]].
+- Branchements : `ProductionService` (× multiplicateur serveur et bonus admin), `EggService` (× chance, interrupteur éclosions), `PlotService` (interrupteur duo), `PurchaseService` (`AdminGrant`, `AdminRemove`), `DataService.PeekOffline`, `GameConfig.AdminRoles`, `Net` (`BuildAction`).
+- Emojis retirés des notifications (`LevelService`, `EventService`, `PlotService`, `PurchaseService`) et des astuces de `LoadingController`.
+- DevTools : nouvelle commande `AdminAs`.
+- Tests serveur (`AdminAs`) : toutes les actions, montants et cibles invalides refusés, auto-expulsion / auto-bannissement refusés, historique rempli. Joueur normal simulé : toutes les actions répondent « Accès refusé », bouton Admin caché.
+- Tests au clic réel : Constructions (achat Presse à Gemmes, débit, animation, cadenas des zones), Admin (fiche joueur, confirmation « Tuer », +10K, don d'une Abeille, don des Lampadaires construits sur l'île, Double Monnaie avec compte à rebours, éclosions désactivées puis refusées puis réactivées, tous au Hub, historique). Console propre.
+- Non testé : 2 vrais joueurs (expulser, bannir, rang Modérateur), écran de téléphone, vrai DataStore.
+- Sauvegarde **v8**.
+
 > [!success] Prochaine étape probable
-> Voir [[Reste à faire]] : menu Admin, notifications sans emoji, test à 2 joueurs, vrai DataStore.
+> Voir [[Reste à faire]] : style des notifications, test à 2 joueurs, publication et vrai DataStore, `BanningEnabled`.
