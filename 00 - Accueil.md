@@ -13,7 +13,7 @@ updated: 2026-12-21
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]]
 - **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]]
-- **Journal** : [[Journal des étapes]]
+- **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]]
 - **À faire** : [[Reste à faire]]
 
 ## État actuel
