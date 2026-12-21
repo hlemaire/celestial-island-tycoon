@@ -24,6 +24,7 @@ Retour à [[00 - Accueil]].
 - aussi : `Pets`, `PetXp`, `Rejoin`, `FakeOwner`, `FakeDuo` (le joueur devient partenaire d'un propriétaire simulé), `FakeClear`
 - `("AdminAs", nom, action, payload)` lance une action admin comme si le joueur l'avait envoyée (mêmes contrôles). Exemple : `("AdminAs", nom, "GiveCash", { UserId = id, Amount = 1000 })`. Réponse `{ Ok, Data, Error }`.
 - `("AdminAs", nom, true)` fait passer le joueur pour un **joueur normal** (rang 0, bouton Admin caché) ; `false` rend les droits. Studio uniquement.
+- `("BossHit", nom, dégâts)` frappe le Golem des Nuages par le même chemin qu'un clic (sans limite de clics) ; `("GivePotion", nom, "Production" | "Chance", n)` donne des potions. Événements : `("AdminAs", nom, "EventStart", { EventId = "Boss", Minutes = 15 })` (la clé est `EventId`, pas `Id`).
 - Le magasin mémoire Studio repart à zéro à chaque nouveau Play.
 - `require` d'un module serveur depuis `execute_luau` (Server) donne une **autre copie** (ex. `DataService.Get` renvoie `nil`) : passer par DevTools.
 

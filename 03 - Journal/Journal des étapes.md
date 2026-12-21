@@ -52,3 +52,13 @@ Demande : menu Constructions au style brique (mêmes fonctions) et vrai tableau 
 
 > [!success] Prochaine étape probable
 > Voir [[Reste à faire]] : style des notifications, test à 2 joueurs, publication et vrai DataStore, `BanningEnabled`.
+
+## 21 déc. 2026 : événements dynamiques (Golem des Nuages, Festival des Lanternes)
+Demande : deux vrais événements jouables avec décor, mécaniques, récompenses et synchronisation serveur.
+Choix de l'utilisateur : potions réelles sauvegardées (pas de gemmes), cumul des bonus par multiplication (×2,5).
+- Serveur : `EventService` largement réécrit (ambiance du ciel centralisée, annonces `EventAnnounce`, Golem en blocs avec combat, attaques `BossAttack`, dégâts `BossHit`, victoire `BossVictory`, décor du Festival sur le Hub et les îles). Nouveaux `PotionConfig`, `PotionService`, `Shared.Util.GolemPath`. Champ de sauvegarde `Potions` (ajout seulement). Branchements `ProductionService` et `EggService` (potions). Action admin `GivePotion`. `EventConfig` : Golem 15 min.
+- Client : nouveau `Controllers.EventController` (cartes d'événements, annonces dessinées sans emoji, animation du Golem, chiffres de dégâts, écran de victoire, lanternes, barre de potions). Ancien bandeau du HUD caché.
+- DevTools : `BossHit`, `GivePotion`.
+- Tests : voir [[Événements et potions]]. Console propre.
+- Non vu : rendu 3D (captures blanches), 2 vrais joueurs.
+- Sauvegarde **v9**.

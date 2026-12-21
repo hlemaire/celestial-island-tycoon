@@ -10,7 +10,8 @@ Retour à [[00 - Accueil]].
 - [x] Menus **Améliorations**, **Duo** et **Îles** refaits (v7, voir [[Interface style brique]]).
 - [x] Menu **Constructions** et **panneau Admin** refaits (v8, voir [[Panneau Admin]]).
 - [x] Emojis retirés des notifications (niveau, objets, événements, duo, île) et des astuces du chargement.
-- [ ] Restyler les notifications.
+- [x] Événements Golem et Festival jouables, avec potions (v9, voir [[Événements et potions]]).
+- [ ] Restyler les petites notifications (les grandes annonces d'événements sont faites).
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
 - [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).
@@ -25,6 +26,9 @@ Retour à [[00 - Accueil]].
 - [ ] Panneau Admin et menu Constructions à l'échelle téléphone.
 - [ ] Vérifier : bouton « Y aller », fumée de cheminée, invites sur mobile, fondu du chargement, étiquettes d'œufs.
 - [ ] Parcourir à la caméra les plots 2 à 8 (seulement audités en code).
+- [ ] Golem et Festival à 2 vrais joueurs ; regarder à l'œil le Golem (animation, attaques) et les lanternes (captures Studio blanches).
+- [ ] Équilibrage du Golem (PV, récompenses) et durée des potions après quelques parties.
+- [ ] Ajouter une ambiance sonore festive (aucun son importé pour l'instant).
 
 ## Sauvegarde et publication
 - [ ] Publier le jeu et activer « Autoriser l'accès Studio aux services API ».
