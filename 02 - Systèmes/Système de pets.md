@@ -44,3 +44,11 @@ Capacité 50 par défaut, doublons gérés, favoris protégés contre la suppres
 - **Cause :** aucun os `Body` (torse fixe), ailes/nageoires/queue rattachées à la tête, accessoires sans os.
 - **Vérifié :** les yeux et le visage suivaient déjà la tête (test numérique : 18 pets × 3 échelles, toutes les pièces d'un os restent rigides).
 - **Correctif :** os `Body` racine ajouté, hiérarchie corrigée, mouvement secondaire (roulis du corps, pattes repliées, ailes battantes) dans `PetAnimator`, mêmes règles dans `PetModelBuilder.rigBody`.
+
+### Bug « pièces désolidarisées » (21 déc., vraie cause, v6)
+- **Symptôme :** yeux, museau, oreilles, antennes, joues bougeaient indépendamment (Renard, Abeille, tous les pets).
+- **Cause réelle :** dans `PetAnimator.new`, `table.insert(self.PartBone, d:GetAttribute("Bone"))` n'ajoute **rien** quand la valeur est `nil` (pièce `Root` sans os). La table des os se décalait d'un cran par rapport à la table des pièces : chaque pièce recevait l'os d'une autre (museau sur l'oreille, tête sur le corps…). L'ordre de `GetDescendants` diffère entre Edit et client, d'où un résultat différent selon l'endroit.
+- **Les modèles étaient sains** (audit : toutes les pièces sauf `Root` ont un os valide, aucune soudure ni Motor6D, `PrimaryPart = Root`). Aucun modèle n'a été modifié.
+- **Correctif :** index explicite `i = #self.Parts + 1` pour les quatre tables (pièces, repos, os, transparence) ; os inconnu ou absent = `false` (suit la base).
+- **Vérifié :** 18 pets × 3 échelles × (dans/hors workspace) avec saut, marche, attente : écart max 0,00001 stud (avant : jusqu'à 1,9). En jeu : pets qui suivent (attente + course), aperçus animés, éclosion réelle : écart 0.
+- **Piège de test :** comparer des pièces par `GetFullName` est faux (noms en double : Eye, Ear…). Utiliser l'instance comme clé.

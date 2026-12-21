@@ -21,5 +21,12 @@ Passe de correction du placement, des escaliers, du décor, du réservoir. Valid
 - Correctif : libellé « SUPPRIMER » coupé à petite échelle (`MinTextSize = 4`).
 - Sauvegarde **v5**.
 
+## 21 déc. 2026 : correction urgente, pièces des pets désolidarisées
+- Cause : décalage des os dans `PetAnimator.new` (`table.insert` avec `nil`), pas les modèles. Détails dans [[Système de pets]].
+- Correctif dans `ReplicatedStorage.Shared.Util.PetAnimator` uniquement. Modèles, œufs, map inchangés.
+- Tests : audit numérique des 18 pets, pets qui suivent en attente et en course, aperçus animés, vraie éclosion (Chien). Console propre.
+- Les captures d'écran Studio ne rendaient pas la 3D (image blanche) : vérification visuelle à faire par l'utilisateur.
+- Sauvegarde **v6**.
+
 > [!success] Prochaine étape probable
 > Voir [[Reste à faire]] : menus Duo et Admin, test à 2 joueurs, vrai DataStore.

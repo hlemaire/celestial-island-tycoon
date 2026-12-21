@@ -7,7 +7,9 @@ updated: 2026-12-21
 Retour à [[00 - Accueil]].
 
 ## Studio MCP
-- Studio de travail : `studio_id` `9dcb4a72-70dc-4793-8e30-dedf8282bc2c` (place « Island Tycoon »). Le revérifier avec `list_roblox_studios`.
+- Studio de travail : le `studio_id` change à chaque ouverture (dernier : `8b85a2d5-1f18-4ece-843b-e381d52cde8d`). Toujours le revérifier avec `list_roblox_studios`.
+- `execute_luau` exige `datamodel_type` (Edit / Client / Server).
+- `screen_capture` peut rendre la 3D en blanc (ViewportFrame compris) : se rabattre sur des mesures numériques.
 - **Éditer un script** : `execute_luau` en datamodel *Edit*, avec `ScriptEditorService:UpdateSourceAsync(inst, function() return src end)`. Utiliser un helper `rep(ancien, nouveau)` basé sur `string.find(..., 1, true)` avec des `assert`, puis `assert(loadstring(src))` avant d'écrire.
 - `script_read` : `target_file`, `start_line_one_indexed`, `end_line_one_indexed_inclusive`, `should_read_entire_file`.
 - `script_grep` : paramètre `query` (pas `pattern`).
