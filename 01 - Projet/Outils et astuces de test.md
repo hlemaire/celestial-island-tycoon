@@ -1,0 +1,38 @@
+---
+tags: [projet, outils, test]
+updated: 2026-12-21
+---
+# Outils et astuces de test
+
+Retour à [[00 - Accueil]].
+
+## Studio MCP
+- Studio de travail : `studio_id` `9dcb4a72-70dc-4793-8e30-dedf8282bc2c` (place « Island Tycoon »). Le revérifier avec `list_roblox_studios`.
+- **Éditer un script** : `execute_luau` en datamodel *Edit*, avec `ScriptEditorService:UpdateSourceAsync(inst, function() return src end)`. Utiliser un helper `rep(ancien, nouveau)` basé sur `string.find(..., 1, true)` avec des `assert`, puis `assert(loadstring(src))` avant d'écrire.
+- `script_read` : `target_file`, `start_line_one_indexed`, `end_line_one_indexed_inclusive`, `should_read_entire_file`.
+- `script_grep` : paramètre `query` (pas `pattern`).
+- Éditer en mode *Edit*, puis arrêter et relancer Play pour charger les nouveaux scripts.
+
+## DevTools (serveur, en Play)
+`game.ServerStorage.DevTools:Invoke(...)` :
+- `("GiveCash", nom, montant)`
+- `("GivePet", nom, espèce, niveau)`
+- `("State", nom)` renvoie plot, argent, items, nombre de pets, mode de sauvegarde
+- aussi : `Pets`, `PetXp`, `Rejoin`, `FakeOwner`
+
+Espèces : Renard, Chien, Panda, Poussin, Lapin, Abeille, Grenouille, Requin, Axolotl, Hibou, Mouton, Golem, DragonFeu, DragonGlace, ChauveSouris, LionSolaire, Phenix, DragonElec.
+
+## Cliquer dans l'interface en Play
+> [!tip] Piège des coordonnées
+> Avec `user_mouse_input` (datamodel *Client*), les coordonnées x/y sont celles d'`AbsolutePosition` : **sans** l'inset de 58 px visible sur les captures d'écran. Écran capturé y = coordonnée y + 58.
+> Plus fiable : `instance_path`, par exemple `Players.<nom>.PlayerGui.MainGui.SideButtons.Pets` ou `.Eggs`.
+> Ajouter une petite attente entre `moveTo` et le clic.
+
+- Ne pas faire `require` d'un contrôleur depuis `execute_luau` : on obtient une autre instance (champs `nil`). Passer par l'interface.
+- Pour acheter des items du tycoon en test : téléporter le personnage sur les parts de `Plots.Plot1.Pads`.
+
+## Tester les animations de pets
+Galerie client temporaire : `PetModels.Build(id, 1)` puis `PetAnimator.new(model)`, `:Step(dt, {Base, Move})` à chaque `Heartbeat`, `:PlayEquip()` pour le saut. Caméra `Scriptable` forcée via `BindToRenderStep` (le script de caméra du jeu la réinitialise sinon). Nettoyer après.
+
+## Tester l'échelle mobile
+Les fenêtres utilisent un `UIScale` (`fitScale`). Forcer `UIScale.Scale = 0.56` simule un téléphone en paysage.
