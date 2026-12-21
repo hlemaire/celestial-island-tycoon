@@ -20,7 +20,10 @@ Retour à [[00 - Accueil]].
 - `("GiveCash", nom, montant)`
 - `("GivePet", nom, espèce, niveau)`
 - `("State", nom)` renvoie plot, argent, items, nombre de pets, mode de sauvegarde
-- aussi : `Pets`, `PetXp`, `Rejoin`, `FakeOwner`
+- `("GivePrereqs", nom, itemId)` donne tous les prérequis d'un objet (ex. `zoneEast`), à enchaîner avec `("Rejoin", nom)` pour reconstruire l'île
+- aussi : `Pets`, `PetXp`, `Rejoin`, `FakeOwner`, `FakeDuo` (le joueur devient partenaire d'un propriétaire simulé), `FakeClear`
+- Le magasin mémoire Studio repart à zéro à chaque nouveau Play.
+- `require` d'un module serveur depuis `execute_luau` (Server) donne une **autre copie** (ex. `DataService.Get` renvoie `nil`) : passer par DevTools.
 
 Espèces : Renard, Chien, Panda, Poussin, Lapin, Abeille, Grenouille, Requin, Axolotl, Hibou, Mouton, Golem, DragonFeu, DragonGlace, ChauveSouris, LionSolaire, Phenix, DragonElec.
 

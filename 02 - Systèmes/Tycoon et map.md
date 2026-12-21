@@ -13,6 +13,25 @@ Retour à [[00 - Accueil]].
 - Affichages 3D réduits (portée 18 studs, invites à 10–12 studs). Écran de chargement avec avatar, barre et fondu.
 - HUD : icônes importées (marteau/brique, patte, œuf, deux joueurs, île, bouclier, pièce). La barre du bas n'affiche que l'argent. La boutique s'appelle « Constructions ».
 
+## Améliorations à niveaux (v7, autorisé par l'utilisateur)
+- Config `ReplicatedStorage.Shared.Config.UpgradeConfig` : 3 pistes × 10 niveaux, achetées depuis le menu **Améliorations**.
+
+| Piste | Bonus / niveau | Prix de base | Croissance |
+|---|---|---|---|
+| `Speed` Vitesse de production | +6 % vitesse | 300 | ×2,5 |
+| `Collect` Bonus de collecte | +8 % par collecte | 450 | ×2,5 |
+| `Income` Revenus | +5 % revenus | 600 | ×2,6 |
+
+- Profil : nouveau champ `Upgrades = {Speed, Collect, Income}` (défaut 0, nettoyé par `reconcile` via `UpgradeConfig.Sanitize`), envoyé au client dans l'instantané.
+- `Bonus.IncomePerSecond(..., upgrades)` ajoute Income au multiplicateur d'argent et Speed au multiplicateur de vitesse ; `Bonus.CollectMultiplier(..., upgrades)` ajoute Collect. `ProductionService` passe `profile.Upgrades` du propriétaire.
+- Serveur : `UpgradeService` (fonction distante `UpgradeAction`, « Buy », piste) : piste connue, niveau max, `TrySpend`, sauvegarde demandée.
+- La « capacité de stockage » de la maquette n'existe pas (collecteur illimité) : remplacée par **Bonus de collecte**, choix de l'utilisateur.
+
+## Îles = zones du plot (v7)
+- Les 3 îles du menu **Îles** sont la zone principale, `zoneEast` « Extension Est » (7 500, requiert `drill4`) et `zoneNorth` « Extension Nord » (120 000, requiert `starReactor`). Le menu ajoute le Hub et l'île du partenaire duo ; il remplace l'ancien menu Voyage.
+- Serveur : `IslandService` (fonction distante `IslandAction`) : « Unlock » appelle `PurchaseService.TryBuy(player, index, itemId, true)` (le paramètre `fromMenu` dispense de la dalle, **uniquement** pour les zones, mêmes règles sinon) ; « Visit » main / east / north / hub / partner (zone débloquée exigée). Points d'arrivée : est `(88, 0, 6)`, nord `(0, 6, 64)` dans le repère du plot. `PlotService.TeleportTo` exposé.
+- Île « actuelle » côté client : position dans le repère `Origin` du plot (X > 62 est, Z > 62 nord), sinon île partenaire, sinon Hub.
+
 ## Nettoyage de la map (étape 1, validé)
 - `WorldController` : l'animation de montée des zones déplace maintenant les pièces avec `BulkMoveTo` depuis leurs positions finales (les pièces répliquées tard dérivaient de +22 à +45 studs).
 - `WorldService` : décor du hub limité à la vraie île en croix, escaliers de l'arène refaits (2 marches), seconde île du hub décalée de −0,02 pour éviter le scintillement.
