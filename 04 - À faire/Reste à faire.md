@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Reste à faire
 
@@ -37,5 +37,21 @@ Retour à [[00 - Accueil]].
 - [ ] Activer `Players.BanningEnabled` (propriétés de Players) pour que « Bannir » fonctionne.
 - [ ] Vérifier les DataStores admin (`IlesCelestes_AdminRoles_v1`, `IlesCelestes_AdminLog_v1`) une fois l'accès API activé.
 
-## À trancher
-- [ ] Cristaux sous les îles : stalactites voulues ou à rattacher ?
+## Avant de publier (v12 à v38)
+- [ ] Combat contre le Golem avec 2 vrais joueurs, dont un sur téléphone : classement, partage des récompenses, attaque au toucher.
+- [ ] Jeu sur un vrai téléphone : fluidité (environ 30 000 pièces ou plus), bandeau du boss, boutique, panneaux d'interaction, petits textes.
+- [ ] Manette et tablette.
+- [ ] Panneau « verrouillé » sur l'île d'un autre joueur.
+- [ ] Achat test de « x2 Monnaie » dans Studio (la fenêtre doit indiquer un achat test, sinon annuler).
+- [ ] Questionnaire de contenu : déclarer Œuf Stellaire, Pack Premium et x2 Chance.
+- [ ] Garder ces trois produits hors de la vente externe.
+- [ ] Mettre une icône aux 6 produits dans le Creator Dashboard.
+- [ ] Après publication : petit achat réel, puis reconnexion.
+- [ ] `Lighting > Technology` sur **Future** (à la main dans Studio).
+
+## Améliorations possibles
+- [ ] Palais de l'extension Nord : très blanc, à harmoniser avec la palette.
+- [ ] Systèmes pour les 36 emplacements prêts (PNJ, quêtes, secrets, récompenses).
+
+## Tranché
+- [x] Cristaux sous les îles : remplacés par des cristaux encastrés dans la roche (v14).

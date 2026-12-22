@@ -1,6 +1,6 @@
 ---
 tags: [systeme, interface, ui]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Interface style brique
 
@@ -51,3 +51,6 @@ Même `UI.BrickWindow`, en plus grand, avec un `UIScale` d'apparition par page.
 
 > [!todo] Pas encore au nouveau style
 > Notifications (voir [[Reste à faire]]).
+
+## Suite
+Chargement, panneau d'interaction et menu de gauche : [[Chargement et interactions]]. Boutique Robux : [[Boutique Premium]]. Bandeau du boss : [[Arène Céleste]].

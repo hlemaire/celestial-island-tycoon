@@ -1,6 +1,6 @@
 ---
 tags: [projet, regles]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Règles permanentes
 
@@ -13,6 +13,10 @@ Retour à [[00 - Accueil]].
 > - Une autre fenêtre Studio nommée **« Tycoon »** est sans rapport : n'y toucher sous aucun prétexte.
 > - Ne pas modifier les sauvegardes, l'économie ni les mécaniques du Tycoon sans demande explicite.
 > - Ne pas toucher à `ServerStorage.Backup_PetsV1` (anciennes versions des scripts de pets).
+
+> [!danger] Publication et argent réel
+> - Ne jamais publier le jeu ni finaliser un achat Robux à la place de l'utilisateur.
+> - Les 18 modèles d'œufs d'origine sont validés : ne pas les régénérer.
 
 ## Admin
 - UserId `4199479226` dans `AdminUserIds` (à confirmer).

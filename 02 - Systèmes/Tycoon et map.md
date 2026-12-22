@@ -1,10 +1,13 @@
 ---
 tags: [systeme, tycoon, map]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Tycoon et map
 
 Retour à [[00 - Accueil]].
+
+> [!info] Mis à jour depuis
+> Cette note décrit le tycoon et la map jusqu'à la v9. L'apparence a été refaite : [[Monde et zones]], [[Plateformes de construction]], [[Droppers et machines]]. Le hub n'est plus en croix et l'arène du boss est une île à part ([[Arène Céleste]]).
 
 ## Tycoon
 - 20 constructions dans l'ordre de progression, achetées par dalles physiques sur l'île.

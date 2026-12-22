@@ -1,6 +1,6 @@
 ---
 tags: [journal]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Journal des étapes
 
@@ -62,3 +62,43 @@ Choix de l'utilisateur : potions réelles sauvegardées (pas de gemmes), cumul d
 - Tests : voir [[Événements et potions]]. Console propre.
 - Non vu : rendu 3D (captures blanches), 2 vrais joueurs.
 - Sauvegarde **v9**.
+
+## Versions 10 et 11
+Aucune trace dans cette mémoire : la reprise s'est faite à partir de la v9 et la sauvegarde suivante était la v12.
+
+## 21 déc. 2026 : plateformes de construction (v12, v13)
+Pancartes en bois remplacées par des plateformes au sol avec hologramme : d'abord la Mini-Foreuse, puis les 20 constructions. Contrôle de placement sur les 8 îles. Voir [[Plateformes de construction]].
+
+## 21 déc. 2026 : refonte visuelle de la map, étapes 1 à 10 (v14 à v22)
+Analyse, plan validé, puis terrain, chemins et ponts, végétation, tapis et réacteur, Hall Céleste, décorations, éclairage, optimisation. Les positions de jeu n'ont pas bougé. Voir [[Monde et zones]].
+- Captures noires aux étapes 8 et 9 : la fenêtre Studio était réduite. Rendu contrôlé ensuite (v21).
+
+## 21 déc. 2026 : droppers et machines (v23 à v26)
+Mini-Foreuse validée d'abord, puis les 6 autres machines, les socles, les fiches et trois améliorations. Prix et revenus inchangés. Voir [[Droppers et machines]].
+
+## 21 déc. 2026 : boutique Premium (v27 à v30)
+Boutique Robux, Œuf Stellaire, 5 pets exclusifs, 3 boosts, 6 produits créés sur Roblox, visuels de l'image et couleurs du Chat Stellaire. Tests avec achats simulés. Voir [[Boutique Premium]].
+
+## 21 déc. 2026 : chargement et interactions (v31)
+Nouvel écran de chargement et panneau d'interaction unique dans tout le jeu. Voir [[Chargement et interactions]].
+
+## 21 déc. 2026 : menu de gauche et pancartes (v32 à v35)
+- v32 : icône Boutique détourée.
+- v33 : lueur et bulle au survol sur les 8 boutons.
+- v34 : menu plus grand et plus espacé.
+- v35 : pointe des pancartes réalignée.
+
+## 22 déc. 2026 : extension du monde (v36)
+Nouveau hub, Village, Observatoire, Jardins, Arène, ponts et passerelles. Îles des joueurs éloignées de 60 studs. Voir [[Monde et zones]].
+
+## 22 déc. 2026 : événements célestes et menu Admin (v37)
+Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, car elle ne réagissait pas aux clics de test. Voir [[Événements et potions]].
+
+## 22 déc. 2026 : refonte de l'Arène Céleste (v38)
+- Zone entièrement reconstruite, animation accordée au boss, nouveau bandeau.
+- Corrigé au passage : cascades de l'arène fixes, annonces qui recouvraient mal le bandeau, échelle du HUD parfois trop petite au lancement.
+- Scripts de combat, de récompenses et de classement inchangés. Victoire par vrais clics vérifiée.
+- Voir [[Arène Céleste]].
+
+> [!success] Prochaine étape probable
+> Test à 2 joueurs et sur téléphone, puis publication. Voir [[Reste à faire]].

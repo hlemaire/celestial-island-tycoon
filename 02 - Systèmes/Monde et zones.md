@@ -1,0 +1,52 @@
+---
+tags: [systeme, map, monde]
+updated: 2026-12-22
+---
+# Monde et zones
+
+Retour à [[00 - Accueil]]. Le tycoon lui-même est décrit dans [[Tycoon et map]].
+
+> [!important] Tout est généré par code
+> En mode édition, le Workspace est vide. Le monde est construit au lancement du serveur (environ 0,6 s). Pour changer un décor, il faut modifier son générateur.
+
+| Module (`Server.World`) | Rôle |
+|---|---|
+| `Architecture` | îles, ponts, cascades, bâtiments |
+| `Props` | arbres, fleurs, rochers, lampadaires, bancs |
+| `Zones` | plan et contenu des zones (`Zones.Plan`) |
+| `Arena` | [[Arène Céleste]] |
+| `Signs` | panneaux et arches |
+| `Machines`, `Droppers`, `BuildPads` | constructions, voir [[Droppers et machines]] et [[Plateformes de construction]] |
+
+L'assemblage est fait par `Server.Systems.WorldService`.
+
+## Refonte visuelle (v14 à v22)
+| Étape | Contenu | Version |
+|---|---|---|
+| 3 | Terrain : herbe naturelle, muret, strates de roche, cascades, cristaux | v14 |
+| 4 | Chemins pavés, ponts en bois et pierre, escaliers, barrières | v15 |
+| 5 | 7 silhouettes d'arbres, buissons, fleurs, jardinières | v16 |
+| 6 | Tapis roulant, réacteur-collecteur, finition des machines | v17 |
+| 7 | Hall Céleste, grand bâtiment du hub | v18 |
+| 8 | Lampadaires, porches, panneaux, maisons, bancs, caisses | v19 |
+| 9 | Éclairage : saturation +20 % → −4 %, brume pastel, halo discret | v20, v21 |
+| 10 | Optimisation : contact au toucher et ombres retirés des petits décors | v22 |
+
+**Palette** : herbe `112,170,72`, pavés `222,200,160`, pierre `128,132,142`, bleu marine `40,52,92`, cyan `90,210,240`, bois `168,122,82`, violet `176,160,214`, doré `230,180,70`.
+
+## Extension du monde (v36)
+- **Hub Central** : île ronde, scène sous un cristal géant, château, fontaine, place des œufs, musée des pets.
+- **Village des Explorateurs** : auberge, 6 maisons, moulin, puits, étals.
+- **Observatoire Céleste** : dôme et télescope, annexes, portail décoratif.
+- **Jardins Célestes** : lac, kiosque, terrasses, cascade, grotte secrète.
+- **[[Arène Céleste]]** : refaite ensuite en v38.
+- **Connexions** : 4 ponts de pierre vers les zones, 8 passerelles suspendues et 4 îlots relais.
+- Les îles des joueurs sont intactes, éloignées de 60 studs.
+- 36 emplacements invisibles prêts pour PNJ, quêtes, boss, secrets et récompenses (aucun système derrière).
+- Les bâtiments sont des décors : on n'y entre pas.
+
+## Pancartes (v35)
+Le bout des pancartes est une vraie pointe de flèche alignée avec la planche, dans le modèle commun à toutes.
+
+## Performance
+Environ 30 000 pièces après la v36, 60 images/s sur le PC de test. Une île complète en ajoute 2 300 à 2 800 (mesure v22). À essayer sur téléphone avant publication.

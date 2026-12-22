@@ -1,6 +1,6 @@
 ---
 tags: [projet, outils, test]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Outils et astuces de test
 
@@ -44,3 +44,12 @@ Galerie client temporaire : `PetModels.Build(id, 1)` puis `PetAnimator.new(model
 
 ## Tester l'échelle mobile
 Les fenêtres utilisent un `UIScale` (`fitScale`). Forcer `UIScale.Scale = 0.56` simule un téléphone en paysage.
+
+## Astuces ajoutées (22 déc.)
+- **Captures noires ou blanches** : la fenêtre Studio est sans doute réduite dans la barre des tâches. La restaurer, même derrière une autre fenêtre.
+- Après Play, attendre environ 16 s (chargement) avant de tester.
+- Les modifications de scripts ne sont prises en compte qu'à la partie suivante. Arrêter Play avant de sauvegarder.
+- L'identifiant de Studio change d'une session à l'autre : relister les fenêtres ouvertes.
+- Golem : 10 s de compte à rebours, puis l'arrivée. Les coups ne comptent pas avant qu'il soit levé.
+- Œufs : utiliser `EggModelBuilder.GenerateOne`, **jamais** `GenerateAll` (les 18 modèles sont validés).
+- `Lighting.Technology` ne se change pas par script : à régler à la main dans Studio.

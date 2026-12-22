@@ -1,18 +1,18 @@
 ---
 tags: [accueil, iles-celestes]
 aliases: [Accueil, Index, Home]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Îles Célestes Tycoon : accueil
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 9** de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 38** (22 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
@@ -25,5 +25,14 @@ updated: 2026-12-21
 | Menus Améliorations, Duo, Îles (refonte brique, v7) | ✅ Terminé |
 | Menu Constructions et panneau Admin complet (v8) | ✅ Terminé |
 | Événements Golem des Nuages et Festival des Lanternes, potions (v9) | ✅ Terminé |
+| Plateformes de construction au sol (v12, v13) | ✅ Terminé |
+| Refonte visuelle de la map (v14 à v22) | ✅ Terminé |
+| Droppers et machines (v23 à v26) | ✅ Terminé |
+| Boutique Premium et 6 produits (v27 à v30) | ✅ Construite, vrai achat non testé |
+| Écran de chargement et interactions (v31) | ✅ Terminé |
+| Menu de gauche et pancartes (v32 à v35) | ✅ Terminé |
+| Extension du monde (v36) | ✅ Terminé |
+| 5 événements et menu Admin (v37) | ✅ Terminé, à tester à plusieurs |
+| Arène Céleste et bandeau du boss (v38) | ✅ Terminé, à tester à plusieurs |
 | Notifications (style) | ⏳ Ancien style, emojis retirés |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

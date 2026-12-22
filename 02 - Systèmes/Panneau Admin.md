@@ -1,6 +1,6 @@
 ---
 tags: [systeme, admin, securite]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Panneau Admin
 
@@ -51,3 +51,8 @@ Les actions dangereuses (tuer, expulser, bannir, retirer, réinitialiser, tous a
 ## À savoir
 - **Bannir** utilise `Players:BanAsync` : il faut activer `Players.BanningEnabled` dans les propriétés (Studio) avant publication.
 - Les deux DataStores admin ont besoin de l'accès API, comme la sauvegarde joueur.
+
+## Page Événements (v37)
+- Module `AdminController.EventsPage` : lancer, prolonger, modifier, relancer, terminer ou arrêter chaque événement.
+- Durée, réglages, sons, effets et message d'annonce au même endroit, avec historique.
+- Les réglages viennent de `EventConfig` et sont revérifiés par le serveur. Détails dans [[Événements et potions]].

@@ -1,10 +1,31 @@
 ---
 tags: [systeme, evenements, potions]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Événements et potions
 
 Retour à [[00 - Accueil]]. Voir aussi [[Panneau Admin]] (page Événements) et [[Interface style brique]].
+
+## Version actuelle (v37 et v38)
+Les 5 événements ont été refaits et se règlent depuis le [[Panneau Admin]].
+
+| Événement | Durée par défaut | Réglages | Effets |
+|---|---|---|---|
+| Double Monnaie | 15 min | ×2 à ×5 | symbole doré, onde sur les îles, halo des machines |
+| Chance Divine | 10 min | ×1,5 à ×10 (défaut ×3) | colonne violette, œuf géant, runes |
+| Pluie de Pièces | 3 min | rythme, nombre, valeur | ciel doré, 3 valeurs de pièces, bilan |
+| Golem des Nuages | 15 min | PV (0 = auto), récompenses | portail, 4 attaques à esquiver, coffres |
+| Festival des Lanternes | 20 min | bonus (défaut +50 %), feux, intensité | nuit, lanternes, feux d'artifice |
+
+- **Incompatibles** : le Golem avec la Pluie de Pièces et le Festival.
+- Serveur : `EventService`, `Events.Boss`, `Events.CoinRain`. Client : `EventFX.*` et `EventController`.
+- Ajouter un événement : une entrée dans `EventConfig`, un module serveur facultatif et un module d'effets.
+- Le combat a lieu dans l'[[Arène Céleste]] (plus au hub), avec une attaque à la souris, au tactile et à la manette (seule la souris est testée).
+- Vaincu : coffres et récompense selon les dégâts. Sinon, il s'enfuit.
+- Vérifié : retour exact à la normale après arrêt, refus d'un non-admin, 60 images/s avec trois événements.
+
+> [!note] Historique
+> La suite décrit la **première version (v9)**. Le principe serveur et les potions restent utiles, mais les chiffres et le déroulement ci-dessus font foi.
 
 ## Principe
 - Le serveur décide de tout : début, fin, durée, vie du Golem, dégâts, récompenses, bonus de production.

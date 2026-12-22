@@ -25,10 +25,20 @@ Retour à [[00 - Accueil]] · détail par étape dans [[Journal des étapes]].
    - sauvegarde v5.
 5. **Mémoire Obsidian** : création du coffre `celestial island tycoon` (10 notes reliées), puis push sur GitHub : https://github.com/hlemaire/celestial-island-tycoon.
 
+6. **Reprise après l'autre poste** : récupération des versions v6 à v9 depuis GitHub.
+7. **Plateformes de construction** (v12, v13) : [[Plateformes de construction]].
+8. **Refonte de la map en 10 étapes** (v14 à v22) : [[Monde et zones]].
+9. **Droppers et machines** (v23 à v26) : [[Droppers et machines]].
+10. **Boutique Premium** (v27 à v30) : [[Boutique Premium]].
+11. **Chargement, interactions, menu de gauche, pancartes** (v31 à v35) : [[Chargement et interactions]].
+12. **Extension du monde** (v36) : [[Monde et zones]].
+13. **Événements célestes et menu Admin** (v37) : [[Événements et potions]].
+14. **Refonte de l'Arène Céleste** (v38) : [[Arène Céleste]].
+
 ## Décisions et contraintes données
 - Aucun emoji dans les interfaces, aucune copie d'un jeu existant.
 - Ne pas toucher à la fenêtre Studio « Tycoon », aux modèles 3D des œufs (validés), ni aux sauvegardes et à l'économie en dehors des demandes.
 - Une étape à la fois, avec un périmètre strict.
 
-## Reprise demain
-Commencer par [[Reste à faire]] : menus Duo et Admin à restyler, test à 2 joueurs, publication et test du vrai DataStore.
+## Reprise
+Commencer par [[Reste à faire]] : test à 2 joueurs et sur téléphone, puis publication et vrai DataStore. Rien n'a été publié depuis le début de ces travaux.

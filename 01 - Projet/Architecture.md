@@ -1,6 +1,6 @@
 ---
 tags: [projet, architecture, roblox]
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 # Architecture du projet
 
@@ -32,3 +32,17 @@ Le kit `Components` fournit `UI.new`, `Corner`, `Stroke`, `Gradient`, `Label`, `
 ## Sauvegarde
 - `DataService` utilise le DataStore `IlesCelestes_Player_v1`.
 - En Studio sans accès API : bascule automatique sur un magasin en mémoire (`SaveMode = StudioMemory`). Le vrai DataStore n'est donc **pas encore testé** ([[Reste à faire]]).
+
+## Modules ajoutés (v12 à v38)
+| Emplacement | Modules |
+|---|---|
+| `Shared.Config` | `UpgradeConfig`, `PotionConfig`, `EventConfig`, `BuildPadConfig`, `PremiumConfig`, `InteractionConfig` |
+| `Server.World` | `Architecture`, `Props`, `Zones`, `Arena`, `Signs`, `Machines`, `Droppers`, `BuildPads` (voir [[Monde et zones]]) |
+| `Server.Systems` | `PremiumService`, `PotionService`, `IslandService`, `UpgradeService`, `EventService`, `Events.Boss`, `Events.CoinRain` |
+| `Client.Controllers` | `PremiumController`, `EventController`, `ArenaController`, `InteractionController`, `AdminController` (`Pages`, `EventsPage`) |
+| `Client.EventFX` | `Manager`, `FX`, `DoubleCash`, `LuckBoost`, `CoinRain`, `Boss`, `GolemModel`, `Festival` |
+| `ReplicatedFirst` | `LoadingScreen`, `LoadingConfig`, `LoadingStart` |
+
+- Le monde est **généré au lancement** : Workspace vide en mode édition.
+- `DevTools` est rangé dans `Server.Systems` et disponible dans `ServerStorage` pendant une partie.
+- Un nouveau contrôleur client s'ajoute à la table `order` du script `Client`.
