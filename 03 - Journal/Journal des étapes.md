@@ -107,5 +107,9 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Corrigé au passage : les panneaux se reconstruisaient à chaque mise à jour des données et perdaient les clics.
 - Voir [[Rebirth et îles]].
 
+## 22 déc. 2026 : nouvelle icône Rebirth (v40)
+- Tuile fournie détourée et importée ; elle remplace le fond du bouton de la barre latérale, aux mêmes dimensions que les autres boutons.
+- Survol et clic communs à tous les boutons, halo doré pulsant quand un Rebirth est possible. Système Rebirth inchangé.
+
 > [!success] Prochaine étape probable
 > Test à 2 joueurs et sur téléphone, puis publication. Voir [[Reste à faire]].

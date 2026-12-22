@@ -42,6 +42,13 @@ Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style briq
   - `UI.Icons` : `Rebirth` et `Island_<Id>` (images importées).
   - `DevTools` : `SetRebirths`.
 
+## Icône Rebirth (v40)
+- Nouvelle tuile fournie le 22 déc. : fond violet, flèches roses, cristal bleu, couronne dorée. Détourée (coins transparents) sans déformation, importée en `rbxassetid://72763659665549` (`UI.Icons.Ids.Rebirth`).
+- Dans la barre latérale, la tuile **remplace le fond du bouton** (fond et contour du bouton masqués) et fait 64 px visibles, comme les autres boutons (58 + contour). Même centre que les autres.
+- Survol et clic : effet commun à tous les boutons (`UI.Pressable` + bulle). La seconde échelle ajoutée en v39 est retirée (elle pouvait entrer en conflit).
+- Rebirth possible : halo doré tournant qui pulse doucement + pastille « ! ».
+- La même tuile s'affiche en titre et au centre du panneau Rebirth (design du panneau inchangé).
+
 ## Îlot thématique
 - Îlot de 40×40 à l'ouest de l'île (repère du plot : centre (-92, 0, -35)), relié par un pont à z = -35.
 - Les deux rails de clôture qui barraient le pont sont coupés en deux morceaux, le reste de la clôture est intact.
