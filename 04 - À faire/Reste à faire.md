@@ -11,6 +11,10 @@ Retour à [[00 - Accueil]].
 - [x] Menu **Constructions** et **panneau Admin** refaits (v8, voir [[Panneau Admin]]).
 - [x] Emojis retirés des notifications (niveau, objets, événements, duo, île) et des astuces du chargement.
 - [x] Événements Golem et Festival jouables, avec potions (v9, voir [[Événements et potions]]).
+- [x] HUD épuré : 4 menus, ressources, progression, Classement et Profil (v41).
+- [ ] Gemmes / monnaie premium : n'existent pas ; la barre du haut n'affiche que l'argent. À créer seulement si on leur donne un usage.
+- [ ] Classement global (tous serveurs, `OrderedDataStore`) : aujourd'hui le Classement ne montre que le serveur.
+- [ ] Quêtes et récompenses quotidiennes : prévues dans le menu Progression, pas encore créées.
 - [ ] Restyler les petites notifications (les grandes annonces d'événements sont faites).
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
 - [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.

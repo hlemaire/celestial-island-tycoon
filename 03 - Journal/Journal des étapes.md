@@ -111,5 +111,12 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Tuile fournie détourée et importée ; elle remplace le fond du bouton de la barre latérale, aux mêmes dimensions que les autres boutons.
 - Survol et clic communs à tous les boutons, halo doré pulsant quand un Rebirth est possible. Système Rebirth inchangé.
 
+## 22 déc. 2026 : HUD épuré (v41)
+- Barre latérale réduite à 4 menus (Boutique, Gestion, Progression, Social) avec sous-menus ; Admin à part pour les administrateurs.
+- Barre de ressources en haut, barre de progression en bas (Rebirth, niveau, XP, multiplicateur), encart d'événement en bas à gauche, boosts compacts en bas à droite.
+- Liste des joueurs Roblox masquée ; nouvelles fenêtres Classement (menu Social) et Profil (menu Progression).
+- Les 12 accès testés par vrais clics ; vu au simulateur sur iPhone 17 Pro et iPad.
+- Voir [[Interface style brique]].
+
 > [!success] Prochaine étape probable
 > Test à 2 joueurs et sur téléphone, puis publication. Voir [[Reste à faire]].

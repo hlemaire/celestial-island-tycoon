@@ -7,7 +7,7 @@ updated: 2026-12-22
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 40** (22 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 41** (22 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -35,5 +35,6 @@ updated: 2026-12-22
 | 5 événements et menu Admin (v37) | ✅ Terminé, à tester à plusieurs |
 | Arène Céleste et bandeau du boss (v38) | ✅ Terminé, à tester à plusieurs |
 | Rebirth et 6 îles débloquables (v39) | ✅ Terminé, rendu 3D à vérifier à l'œil |
+| HUD épuré : 4 menus, ressources, progression, Classement et Profil (v41) | ✅ Terminé, vu au simulateur iPhone/iPad |
 | Notifications (style) | ⏳ Ancien style, emojis retirés |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

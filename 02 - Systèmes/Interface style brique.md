@@ -52,5 +52,29 @@ Même `UI.BrickWindow`, en plus grand, avec un `UIScale` d'apparition par page.
 > [!todo] Pas encore au nouveau style
 > Notifications (voir [[Reste à faire]]).
 
+## HUD épuré (v41, 22 déc.)
+`HudController` réécrit. Le HUD permanent ne garde que :
+- **Barre de ressources** (haut centre, `TopBar`) : argent, revenus/s de sa propre île (attribut `Income` du plot), bouton vert « + » qui ouvre la boutique Robux. Pas de gemmes ni de monnaie premium : elles n'existent pas dans le jeu.
+- **Barre latérale** (`SideButtons`) : 4 tuiles violettes avec légende. Chacune ouvre un **sous-menu** (`MenuPopout`, bulle à droite) dont chaque entrée appelle `ctx.Controllers[clé].Toggle()` :
+  - **Boutique** : Robux (`Premium`), Œufs, Mes pets.
+  - **Gestion** : Constructions (`Shop`, décorations comprises), Améliorations.
+  - **Progression** : Rebirth, Îles, Profil.
+  - **Social** : Duo, Classement.
+  - Tuile **Admin** grise en dessous, visible pour les administrateurs seulement.
+  - Un clic hors de la bulle la ferme (`MenuCatcher`). Halo doré sur « Progression » et pastille sur l'entrée « Rebirth » quand un Rebirth est possible.
+- **Barre de progression** (bas centre, `ProgressBar`) : médaille Rebirth (clic : panneau Rebirth), niveau + barre d'XP, multiplicateur permanent (Rebirth × île, `RebirthConfig.IncomeMultiplier`). Un clic sur la barre ouvre le Profil.
+- **Événement actif** (bas gauche, `EventBadges`) : icône, nom, temps restant (ou « Dans 0:05 » avant le début). Les grandes cartes du haut (`EventController`) ne s'affichent plus que pour le Golem (barre de vie), sous la barre de ressources.
+- **Boosts** (bas droite, `EventController.buildPotionBar`) : petites tuiles avec multiplicateur, temps restant (« prêt » si en réserve) et nombre en réserve ; un clic boit la potion.
+- **Liste des joueurs Roblox** masquée (`LoadingScreen` : `CoreGuiType.PlayerList` désactivé) : remplacée par la fenêtre Classement.
+
+Nouvelles fenêtres `UI.BrickWindow` :
+- **Classement** (`LeaderboardController`, menu Social) : joueurs du serveur triés par Argent, Niveau ou Rebirths (onglets), avatar, nom affiché + @nom, médailles or/argent/bronze, votre ligne en vert, votre rang. Valeurs lues dans les `leaderstats` (serveur).
+- **Profil** (`ProfileController`, menu Progression) : avatar, nom, niveau, et 12 statistiques réelles (argent, revenus, niveau/XP, Rebirths, multiplicateur, île, pets, constructions, œufs éclos, pièces collectées, temps de jeu, potions). Boutons vers Classement et Rebirth.
+
+Écran tactile : barre latérale en haut à gauche (80 % de la hauteur au plus, tuiles ≥ 44 px sur iPhone), encart d'événement à sa droite, boosts en colonne à droite : le bas de l'écran reste libre pour le joystick et le bouton de saut. Vérifié au simulateur sur iPhone 17 Pro et iPad 10e génération.
+
+> [!note] Clés `ctx.HudButtons`
+> Boutique, Gestion, Progression, Social, Admin, les entrées (Premium, Eggs, Pets, Shop, Upgrades, Rebirth, Islands, Profile, Duo, Leaderboard), TopPlus, ProgressBar, RebirthMedal.
+
 ## Suite
 Chargement, panneau d'interaction et menu de gauche : [[Chargement et interactions]]. Boutique Robux : [[Boutique Premium]]. Bandeau du boss : [[Arène Céleste]].
