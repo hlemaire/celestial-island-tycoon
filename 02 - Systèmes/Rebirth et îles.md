@@ -1,0 +1,65 @@
+---
+tags: [systeme, rebirth, iles]
+updated: 2026-12-22
+---
+# Rebirth et îles débloquables (v39)
+
+Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style brique]], [[Plateformes de construction]].
+
+## Principe (choix validés le 22 déc. 2026)
+- **Le tycoon change d'île** : chaque joueur garde son plot ; l'île choisie l'habille (terrain, îlot, monument, accessoires des machines) et donne son propre bonus. « Voyager » = installer son tycoon sur cette île, sans remise à zéro.
+- **Condition** : avoir construit la **Statue du Gardien** et payer **500K**, doublé à chaque Rebirth (500K, 1M, 2M…).
+- **Bonus** : +50 % de revenus par Rebirth, pour toujours (x1,5, x2, x2,5…), multiplié par le bonus de l'île active.
+- **Remis à zéro** : argent (50), constructions (extensions Est et Nord comprises), améliorations à niveaux, collecteur.
+- **Conservés** : pets, potions, achats Premium, niveau, statistiques.
+- **Une île par Rebirth** : R1 Mines, R2 Chimique, R3 Énergie, R4 Stellaire, R5 Fusion, R6 Légendaire.
+
+| Île | Rebirth | Bonus île | Ressource | Monument |
+|---|---|---|---|---|
+| 1 Céleste | 0 | 0 | Cubes colorés | île d'origine |
+| 2 Mines | 1 | +5 % | Minerais et gemmes | entrée de mine, rails, wagonnet, cristaux bleus |
+| 3 Chimique | 2 | +10 % | Fioles d'élixir | grande cuve violette, cuves latérales, tuyaux |
+| 4 Énergie | 3 | +15 % | Cellules d'énergie | anneau tournant, éclair, bobines |
+| 5 Stellaire | 4 | +20 % | Éclats d'étoile | cristaux géants, anneau rose tournant |
+| 6 Fusion | 5 | +25 % | Plasma | réacteur sous dôme, cœur flottant |
+| 7 Légendaire | 6 | +30 % | Lingots d'or | palais de marbre et d'or, cerisiers |
+
+## Scripts
+- **Nouveaux**
+  - `ReplicatedStorage.Shared.Config.RebirthConfig` : îles, prix, bonus, `IncomeMultiplier`, `Sanitize`.
+  - `ServerScriptService.Server.Systems.RebirthService` : `RebirthAction` (« Rebirth », « SetIsland »), tout validé serveur, limité à 1 appel/s.
+  - `ServerScriptService.Server.World.IslandThemes` : `Apply(plot, id)` et `DressMachine`. Céleste restaure exactement l'île d'origine.
+  - `StarterPlayerScripts.Client.Controllers.RebirthController` : panneau Rebirth avec confirmation en deux clics.
+- **Réécrit** : `IslandsController` → menu « Îles Déblocables » (7 cartes sur 2 pages, voyage rapide Mon île / Est / Nord / Hub / Arène / Duo, progression).
+- **Modifiés**
+  - `DataService` : champs `Rebirths` et `Island` (ajoutés automatiquement aux anciens profils).
+  - `ProductionService` : multiplicateur Rebirth × île, `ResetStored`.
+  - `PurchaseService` : accessoire thématique des machines, `ResetTycoon`.
+  - `SyncService` : `Rebirths`, `Island`, `RebirthCost`, `RebirthReady`, colonne « Rebirths » du classement.
+  - `WorldService.IsOnPlot` : îlot thématique compté dans l'île.
+  - `Net` : fonction `RebirthAction`.
+  - `HudController` : bouton Rebirth (9 boutons), survol/clic animés, halo doré et pastille « ! » quand un Rebirth est possible.
+  - `UI.Icons` : `Rebirth` et `Island_<Id>` (images importées).
+  - `DevTools` : `SetRebirths`.
+
+## Îlot thématique
+- Îlot de 40×40 à l'ouest de l'île (repère du plot : centre (-92, 0, -35)), relié par un pont à z = -35.
+- Les deux rails de clôture qui barraient le pont sont coupés en deux morceaux, le reste de la clôture est intact.
+- Bannières à emblème à l'entrée de l'île principale et de l'îlot.
+
+## Tests faits (v39)
+| Test | Résultat |
+|---|---|
+| Rebirth au clic réel (2 clics) | 600K → 50, 0 construction, île Mines, Rebirth 1, indicateur éteint |
+| Revenus Rebirth 2 sur île Chimique | ×2,2 exact (2 × 1,10) |
+| 7 îles appliquées puis Céleste | 0,08 à 0,18 s chacune, herbe et clôture d'origine restaurées |
+| Passage du pont | aucun obstacle de la clôture jusqu'à l'îlot |
+| Reconnexion simulée | Rebirth 2 et île Chimique conservés |
+| Refus serveur | sans Statue, île non débloquée, requête invalide |
+| Menu Îles au clic | pages 1 et 2, « Voyager », voyage rapide vers le Hub |
+
+## Non testé
+- Rendu 3D des îles et des monuments (captures Studio blanches) : **à regarder à l'œil**.
+- Téléphone, et 2 joueurs (duo sur une île thématique).
+- Vrai DataStore.
+- Ressources thématiques des droppers (couleur des cubes) : pas encore faites, les machines gardent leurs cubes actuels.

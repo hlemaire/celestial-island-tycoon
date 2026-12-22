@@ -100,5 +100,12 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Scripts de combat, de récompenses et de classement inchangés. Victoire par vrais clics vérifiée.
 - Voir [[Arène Céleste]].
 
+## 22 déc. 2026 : Rebirth et îles débloquables (v39)
+- Nouveau système de Rebirth : Statue + 500K (doublé à chaque fois), +50 % de revenus par Rebirth, une île par Rebirth.
+- 6 îles thématiques (Mines, Chimique, Énergie, Stellaire, Fusion, Légendaire) : terrain, îlot relié par un pont, monument, bannières, accessoire sur chaque machine.
+- Bouton Rebirth dans la barre latérale (indicateur quand c'est possible), panneau Rebirth, menu « Îles Déblocables ».
+- Corrigé au passage : les panneaux se reconstruisaient à chaque mise à jour des données et perdaient les clics.
+- Voir [[Rebirth et îles]].
+
 > [!success] Prochaine étape probable
 > Test à 2 joueurs et sur téléphone, puis publication. Voir [[Reste à faire]].

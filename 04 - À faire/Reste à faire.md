@@ -49,6 +49,12 @@ Retour à [[00 - Accueil]].
 - [ ] Après publication : petit achat réel, puis reconnexion.
 - [ ] `Lighting > Technology` sur **Future** (à la main dans Studio).
 
+## Rebirth et îles (v39)
+- [ ] Regarder à l'œil les 6 îles thématiques et leurs monuments (captures Studio blanches).
+- [ ] Ressources propres à chaque île sur les droppers (couleur et forme des cubes).
+- [ ] Rebirth et changement d'île avec un partenaire duo présent.
+- [ ] Équilibrage du prix (500K doublé) et du bonus (+50 %) après quelques parties.
+
 ## Améliorations possibles
 - [ ] Palais de l'extension Nord : très blanc, à harmoniser avec la palette.
 - [ ] Systèmes pour les 36 emplacements prêts (PNJ, quêtes, secrets, récompenses).
