@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Reste à faire
 
@@ -27,6 +27,9 @@ Retour à [[00 - Accueil]].
 - [ ] Équilibrage des améliorations à niveaux (`UpgradeConfig` : bonus par niveau et prix) après quelques parties.
 - [x] Refus d'accès admin pour un joueur normal (testé via `DevTools AdminAs`).
 - [ ] Admin avec 2 vrais joueurs : expulser, bannir, amener, rang Modérateur.
+- [x] Sauvegardes (v42, magasin de test Studio) : sauvegardes groupées, 2 pannes puis réussite, NaN refusé, profil corrompu corrigé, pet inconnu conservé à part, verrou rendu au départ et si départ pendant le chargement, reconnexion pendant la sauvegarde de départ sans perte.
+- [ ] **Joueurs max = 8** dans Paramètres du jeu > Lieux (à faire par vous ; aujourd'hui 12 pour 8 îles).
+- [ ] Vrai DataStore après publication (activer l'accès aux API) : quota, verrou entre 2 serveurs, reçu Robux rejoué.
 - [ ] Panneau Admin et menu Constructions à l'échelle téléphone.
 - [ ] Vérifier : bouton « Y aller », fumée de cheminée, invites sur mobile, fondu du chargement, étiquettes d'œufs.
 - [ ] Parcourir à la caméra les plots 2 à 8 (seulement audités en code).

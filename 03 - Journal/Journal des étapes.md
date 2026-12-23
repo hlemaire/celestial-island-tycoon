@@ -118,5 +118,22 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Les 12 accès testés par vrais clics ; vu au simulateur sur iPhone 17 Pro et iPad.
 - Voir [[Interface style brique]].
 
+## 23 déc. 2026 : audit technique complet (v41, rien de modifié)
+- Lecture de tous les systèmes serveur, recherche automatique dans les 113 scripts, mesures en partie.
+- 3 problèmes critiques (joueurs max 12 pour 8 îles, sauvegardes fragiles sous quota, vrai DataStore jamais testé), 10 importants, 7 moyens.
+- Plan en 5 étapes (sauvegardes, anti-triche et optimisation, interface et tutoriel, nouveautés, validation).
+- Voir [[Audit technique]].
+
+## 23 déc. 2026 : étape 4, sauvegardes fiabilisées (v42)
+- `DataService` réécrit avec les mêmes fonctions (aucun autre système à changer) ; format de sauvegarde inchangé (version 2).
+- Sauvegardes regroupées : changement ordinaire écrit au plus tard 30 s après, Rebirth et achats Robux 4 s après, autosauvegarde étalée toutes les 2 min ; attente du quota DataStore au lieu d'échouer.
+- Départ : jusqu'à 7 essais espacés (~20 s). Verrou rendu si le joueur part pendant son chargement ; une reconnexion sur le même serveur attend la fin de la sauvegarde de départ.
+- Profil chargé contrôlé (types, bornes, NaN) ; migrations numérotées qui ne suppriment rien ; pet d'espèce inconnue mis de côté (`Orphans`), jamais effacé ; Rebirths jamais réduits.
+- `AddCash` / `TrySpend` refusent NaN et infini ; aucune valeur invalide n'est écrite ; UserId transmis à `UpdateAsync`.
+- Réglages ajoutés à `GameConfig` (`SaveDebounce`, `UrgentSaveDelay`, `FinalSaveAttempts`, `MaxCash`) ; sauvegardes urgentes dans Rebirth, Œufs (premium), Potions (boosts premium), Premium.
+- Nouvelles commandes de test `DevTools` : Raw, RawSet, FailWrites, SaveInfo, SaveNow, Reconcile, AbandonLoad, Leave, RejoinRace.
+- Tests en Play (magasin en mémoire de Studio) : tous réussis, console propre. Vrai DataStore et 2 serveurs non testés (jeu non publié).
+- Reste à faire par vous : Joueurs max = 8 (Paramètres du jeu > Lieux).
+
 > [!success] Prochaine étape probable
-> Test à 2 joueurs et sur téléphone, puis publication. Voir [[Reste à faire]].
+> Étape 5 de l'[[Audit technique]] : anti-triche sur les déplacements et décor allégé. Avant : régler Joueurs max = 8. Voir [[Reste à faire]].
