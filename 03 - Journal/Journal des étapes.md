@@ -1,6 +1,6 @@
 ---
 tags: [journal]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Journal des étapes
 
@@ -163,5 +163,15 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Non testé : vraie connexion lente, vrai téléphone, reconnexion réelle, serveur plein.
 - Voir [[Chargement et interactions]].
 
+## 23 déc. 2026 : rentabilité et fidélisation (v46)
+Demande : rendre le jeu rentable et attractif, développer la boutique et le jeu lui-même.
+- Boutique : onglet Avantages (4 pass permanents) et Pack de départ. Identifiants à 0 : rien n'est en vente tant qu'ils ne sont pas créés sur Roblox.
+- Jeu : guide de départ, fenêtre Cadeaux (5 onglets), gains hors ligne, collection, bonus d'amis, codes, événements automatiques, classement mondial, statistiques Roblox.
+- Tests serveur en Play : doubles réclamations refusées, reçu rejoué sans effet, profil abîmé réparé, cumul des bonus exact (31,57 puis 63,14 avec Revenus x2, 78,93 avec VIP, 94,71 avec deux amis).
+- Tests à l'écran : guide joué de bout en bout, onglets de Cadeaux et de la boutique sur ordinateur et iPhone simulé, aucun texte coupé. Console propre.
+- Corrections au passage : fins de texte perdues sur téléphone (minimum du kit), multiplicateur affiché sans le bonus d'amis, compteur de pets sur deux lignes.
+- Non testé : vrai achat, vrai DataStore, vrais amis, vrai téléphone.
+- Voir [[Récompenses et fidélisation]] et [[Boutique Premium]].
+
 > [!success] Prochaine étape probable
-> Étape 6 de l'[[Audit technique]] : notifications, tutoriel de départ, sons. À décider avant : `StreamingEnabled`. Voir [[Reste à faire]].
+> Créer les pass et le Pack de départ, publier, puis lire les statistiques. Ensuite : anglais et français, musique, notifications. Voir [[Reste à faire]].

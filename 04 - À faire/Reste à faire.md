@@ -6,6 +6,15 @@ updated: 2026-12-23
 
 Retour à [[00 - Accueil]].
 
+## Rentabilité (v46), dans cet ordre
+- [ ] Créer les 4 pass (Revenus x2, Collecte auto, VIP, Grand sac) et le Pack de départ, puis reporter leurs identifiants dans `PremiumConfig`.
+- [ ] Mettre une icône à chaque pass et produit.
+- [ ] Publier, puis faire un petit achat réel et une reconnexion.
+- [ ] Déclarer le classement `IlesCelestes_TotalCollecte_v1` dans le Creator Hub (facultatif).
+- [ ] Après une semaine : lire dans le Creator Dashboard où les nouveaux joueurs décrochent, puis régler prix et récompenses.
+- [ ] Vérifier avec de vrais joueurs : bonus d'amis, événements automatiques, titre VIP dans le tchat.
+- [ ] Musique d'ambiance avec bouton muet.
+
 ## Interface
 - [x] Menus **Améliorations**, **Duo** et **Îles** refaits (v7, voir [[Interface style brique]]).
 - [x] Menu **Constructions** et **panneau Admin** refaits (v8, voir [[Panneau Admin]]).
@@ -13,8 +22,8 @@ Retour à [[00 - Accueil]].
 - [x] Événements Golem et Festival jouables, avec potions (v9, voir [[Événements et potions]]).
 - [x] HUD épuré : 4 menus, ressources, progression, Classement et Profil (v41).
 - [ ] Gemmes / monnaie premium : n'existent pas ; la barre du haut n'affiche que l'argent. À créer seulement si on leur donne un usage.
-- [ ] Classement global (tous serveurs, `OrderedDataStore`) : aujourd'hui le Classement ne montre que le serveur.
-- [ ] Quêtes et récompenses quotidiennes : prévues dans le menu Progression, pas encore créées.
+- [x] Classement mondial : onglet « Monde » (v46, voir [[Récompenses et fidélisation]]).
+- [x] Quêtes et récompenses quotidiennes : fenêtre Cadeaux (v46).
 - [ ] Restyler les petites notifications (les grandes annonces d'événements sont faites).
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
 - [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.

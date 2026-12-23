@@ -1,6 +1,6 @@
 ---
 tags: [systeme, evenements, potions]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Événements et potions
 
@@ -23,6 +23,13 @@ Les 5 événements ont été refaits et se règlent depuis le [[Panneau Admin]].
 - Le combat a lieu dans l'[[Arène Céleste]] (plus au hub), avec une attaque à la souris, au tactile et à la manette (seule la souris est testée).
 - Vaincu : coffres et récompense selon les dégâts. Sinon, il s'enfuit.
 - Vérifié : retour exact à la normale après arrêt, refus d'un non-admin, 60 images/s avec trois événements.
+
+## Rotation automatique (v46)
+- Premier événement 4 min après l'ouverture du serveur, puis toutes les 12 min.
+- Ordre : Pluie de Pièces (2 min), Double Monnaie (5 min), Golem (8 min), Chance Divine (5 min), Festival (8 min).
+- Le prochain événement et son compte à rebours s'affichent en bas à gauche.
+- Un événement déjà en cours repousse la rotation d'une minute.
+- À couper dans le [[Panneau Admin]] : « Événements automatiques ».
 
 > [!note] Historique
 > La suite décrit la **première version (v9)**. Le principe serveur et les potions restent utiles, mais les chiffres et le déroulement ci-dessus font foi.

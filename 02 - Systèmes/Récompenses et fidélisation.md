@@ -1,0 +1,53 @@
+---
+tags: [systeme, recompenses, fidelisation]
+updated: 2026-12-23
+---
+# Récompenses et fidélisation
+
+Retour à [[00 - Accueil]]. Créé en **v46**. But : donner une raison de rester, puis de revenir. Voir aussi [[Boutique Premium]].
+
+## Guide de départ (`TutorialConfig`, `TutorialService`, `TutorialController`)
+Cinq étapes, validées par le serveur d'après l'état réel du profil :
+
+| Étape | Pièces offertes |
+|---|---|
+| Construire la Mini-Foreuse | 0 |
+| Récupérer ses pièces au collecteur | 150 |
+| Construire la Foreuse Cubique | 150 |
+| Ouvrir son premier œuf | 100 |
+| Récupérer son cadeau du jour | 0, puis une Potion de Production |
+
+- Les pièces paient l'étape suivante : jamais d'attente au début.
+- Carte sous la barre d'argent, bouton « Y aller », trait doré au sol et cristal doré au-dessus de la cible.
+
+## Fenêtre Cadeaux (`RewardConfig`, `RewardService`, `RewardsController`)
+Bouton à droite de la barre d'argent, avec le nombre de récompenses prêtes.
+
+- **Du jour** : cycle de 7 cadeaux. Un jour manqué ne fait rien perdre. Changement à minuit UTC.
+- **Temps de jeu** : 5, 10, 20, 30, 45 et 60 minutes, remis à zéro chaque jour.
+- **Quêtes** : 3 par jour tirées parmi 6, plus un Œuf Lagon quand les trois sont finies.
+- **Collection** : paliers à 3, 6, 10, 14 et 18 espèces, pour +5, +5, +10, +10 et +20 % de production permanente. Les pets de la boutique ne comptent pas.
+- **Amis et codes** : +10 % de production par ami présent, +30 % au maximum.
+
+Les montants en pièces suivent la production du joueur (exemple : 10 minutes, au moins 500).
+
+## Gains hors ligne
+- Après 5 minutes d'absence : la moitié de la production, sur 2 h au maximum (8 h avec le pass VIP).
+- Fenêtre « Bon retour ! » à la connexion.
+
+## Codes cadeaux
+- Liste dans `ServerStorage.Config.Codes`, jamais envoyée aux joueurs. Codes actuels : `BIENVENUE` et `NUAGES`.
+- Ajouter un code : une ligne en majuscules, date de fin facultative.
+
+## Événements automatiques (`EventRotation`)
+Le premier 4 minutes après l'ouverture du serveur, puis toutes les 12 minutes. Détails dans [[Événements et potions]].
+
+## Classement mondial (`LeaderboardService`)
+- Onglet « Monde » : les 50 plus gros totaux de pièces collectées, tous serveurs.
+- DataStore ordonné `IlesCelestes_TotalCollecte_v1`. Dans Studio, il montre seulement les joueurs présents.
+
+## Statistiques (`Analytics`)
+Envoyées à Roblox depuis le serveur : étapes du guide, passage en boutique, entrées et sorties de pièces, récompenses. Visibles dans le Creator Dashboard une fois le jeu publié. Rien n'est envoyé depuis Studio.
+
+## Tester (`ServerStorage.DevTools`)
+`Pass`, `Friends`, `Reward`, `Clock`, `RewardSet`, `Analytics`, `NextEvent` (voir [[Outils et astuces de test]]).

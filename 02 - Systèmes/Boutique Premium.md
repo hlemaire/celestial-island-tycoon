@@ -1,10 +1,10 @@
 ---
 tags: [systeme, boutique, robux]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Boutique Premium
 
-Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en **v29 et v30**.
+Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en **v29 et v30**, pass permanents et Pack de départ en **v46**.
 
 ## Produits (configuration : `Shared.Config.PremiumConfig`)
 | Produit | Prix (Robux) | ProductId |
@@ -16,6 +16,22 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 | x2 Production | 199 | 3749688874 |
 | x2 Monnaie | 149 | 3749688781 |
 
+
+### Avantages permanents (Game Passes, v46)
+| Pass | Prix conseillé (Robux) | Effet | PassId |
+|---|---|---|---|
+| Revenus x2 | 349 | production doublée | 0, à créer |
+| Collecte auto | 249 | collecteur vidé toutes les 5 s, même de loin | 0, à créer |
+| VIP | 499 | +25 % de production, cadeau du jour doublé, 8 h hors ligne, titre doré dans le tchat | 0, à créer |
+| Grand sac | 99 | +50 places de pets | 0, à créer |
+
+**Pack de départ** : 79 Robux, un seul par joueur, un boost Production et un boost Monnaie de 30 min. `ProductId = 0`, à créer.
+
+- Tant qu'un identifiant vaut 0, la boutique affiche « Bientôt » et l'achat est refusé.
+- La possession d'un pass est demandée à Roblox à chaque connexion, jamais sauvegardée.
+- Choix : aucune vente de pièces contre des Robux, car les pièces ouvrent des œufs au hasard.
+
+### Détails
 - Le vrai prix est celui du Creator Dashboard : la boutique l'affiche automatiquement.
 - **Pack Premium** : Œuf Stellaire, Chat Stellaire, boost Chance, boost Production.
 - **Œuf Stellaire** : Tortue Céleste 45 %, Méduse Astrale 30 %, Licorne Nébuleuse 18 %, Dragon Cosmique 7 % (`ServerStorage.Config.EggOdds`).
@@ -33,7 +49,7 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 - Œuf, pack et boost Chance touchent au hasard payant : chances affichées, blocage par pays (`PolicyService`).
 
 ## Interface (`PremiumController`)
-- Onglets : À la une, Œufs, Pets, Boosts. Visuels découpés dans l'image de l'utilisateur.
+- Onglets : À la une, Avantages, Œufs, Pets, Boosts. Le « + » du compteur de pets ouvre Avantages. Visuels découpés dans l'image de l'utilisateur.
 - Le compteur montre les pièces, car Roblox ne donne pas accès au solde de Robux.
 - Le Chat Stellaire 3D reprend les couleurs de l'image : ailes cyan, yeux blancs, pelage noir violacé.
 - L'ancien menu « Boutique » s'appelle maintenant « Constructions ».

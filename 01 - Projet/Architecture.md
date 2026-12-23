@@ -43,6 +43,18 @@ Le kit `Components` fournit `UI.new`, `Corner`, `Stroke`, `Gradient`, `Label`, `
 | `Client.EventFX` | `Manager`, `FX`, `DoubleCash`, `LuckBoost`, `CoinRain`, `Boss`, `GolemModel`, `Festival` |
 | `ReplicatedFirst` | `LoadingScreen`, `LoadingConfig`, `LoadingStart` |
 
+## Modules ajoutés (v46)
+| Emplacement | Modules |
+|---|---|
+| `Shared.Config` | `RewardConfig`, `TutorialConfig` |
+| `ServerStorage.Config` | `Codes` |
+| `Server.Systems` | `RewardService`, `TutorialService`, `PassService`, `FriendService`, `EventRotation`, `LeaderboardService`, `Progress`, `Analytics` |
+| `Client.Controllers` | `RewardsController`, `TutorialController`, `ChatController` |
+
+- Multiplicateur permanent : toujours passer par `Bonus.Permanent` (Rebirth, île, pass, collection).
+- Texte minimal du kit d'interface : 6 au lieu de 8, sinon les fins de texte disparaissent sur téléphone.
+- Voir [[Récompenses et fidélisation]].
+
 ## Règles ajoutées en v43
 - **Téléportation côté serveur** : toujours l'annoncer avec `MovementGuard.Teleported(player, départ, arrivée)` avant `PivotTo`, sinon le joueur est pris pour un tricheur. Poussée : `MovementGuard.Pushed`. Récompense liée à la position : vérifier `MovementGuard.Trusted(player)`.
 - **Fenêtres à la demande** : table `LAZY` du script `Client`. Une fenêtre qui doit réagir avant d'être ouverte déclare ses écoutes dans `Wire(ctx, wake)`. Toujours passer par `ctx.Controllers`.
