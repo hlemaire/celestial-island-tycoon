@@ -37,6 +37,9 @@ Retour à [[00 - Accueil]].
 - [ ] Équilibrage du Golem (PV, récompenses) et durée des potions après quelques parties.
 - [ ] Ajouter une ambiance sonore festive (aucun son importé pour l'instant).
 
+## Écran de chargement (v44)
+- [ ] Sur le jeu publié : « Se reconnecter », connexion lente, serveur plein, vrai téléphone.
+
 ## Anti-triche et optimisation (v43)
 - [x] Contrôle des déplacements, décor allégé, fenêtres à la demande, synchronisation partielle.
 - [ ] Vérifier avec du vrai lag et plusieurs joueurs qu'aucun joueur honnête n'est bloqué (historique Admin, lignes « Déplacement suspect »).

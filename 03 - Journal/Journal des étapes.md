@@ -146,5 +146,13 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Non testé : vrai lag réseau, plusieurs joueurs, vrai téléphone.
 - Voir [[Audit technique]].
 
+## 23 déc. 2026 : écran de chargement refait (v44)
+- Nouvelle composition, nouveau panorama et logo mieux détouré (images importées), barre fine, conseils en fondu, nuages sur deux plans.
+- Progression réelle en 7 étapes : plus de durée minimale de 7 s ni d'entrée forcée automatique après 90 s.
+- Tests en Play : chargement normal (environ 3,5 s de barre), étape secondaire bloquée, données bloquées, boutons de secours, nettoyage complet, HUD jamais visible trop tôt.
+- Affichage vérifié au simulateur : iPhone 17 Pro, iPad 10, 640x480, plus un format portrait.
+- Non testé : vraie connexion lente, vrai téléphone, reconnexion réelle (Studio la refuse), serveur plein, fenêtre en erreur.
+- Voir [[Chargement et interactions]].
+
 > [!success] Prochaine étape probable
 > Étape 6 de l'[[Audit technique]] : notifications, tutoriel de départ, sons. À décider avant : `StreamingEnabled`. Voir [[Reste à faire]].
