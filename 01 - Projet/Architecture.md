@@ -1,6 +1,6 @@
 ---
 tags: [projet, architecture, roblox]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Architecture du projet
 
@@ -42,6 +42,12 @@ Le kit `Components` fournit `UI.new`, `Corner`, `Stroke`, `Gradient`, `Label`, `
 | `Client.Controllers` | `PremiumController`, `EventController`, `ArenaController`, `InteractionController`, `AdminController` (`Pages`, `EventsPage`) |
 | `Client.EventFX` | `Manager`, `FX`, `DoubleCash`, `LuckBoost`, `CoinRain`, `Boss`, `GolemModel`, `Festival` |
 | `ReplicatedFirst` | `LoadingScreen`, `LoadingConfig`, `LoadingStart` |
+
+## Règles ajoutées en v43
+- **Téléportation côté serveur** : toujours l'annoncer avec `MovementGuard.Teleported(player, départ, arrivée)` avant `PivotTo`, sinon le joueur est pris pour un tricheur. Poussée : `MovementGuard.Pushed`. Récompense liée à la position : vérifier `MovementGuard.Trusted(player)`.
+- **Fenêtres à la demande** : table `LAZY` du script `Client`. Une fenêtre qui doit réagir avant d'être ouverte déclare ses écoutes dans `Wire(ctx, wake)`. Toujours passer par `ctx.Controllers`.
+- **`DataUpdate`** : premier message `{ Full }`, puis `{ Set, Clear, Pets, Gone }`. Lire les données par `Client.State`, jamais directement par l'événement.
+- **Décor** : `WorldService.optimizeStatic` coupe `CanQuery` sur les pièces sans collision. Test : `DevTools ("Guard", nom)`.
 
 - Le monde est **généré au lancement** : Workspace vide en mode édition.
 - `DevTools` est rangé dans `Server.Systems` et disponible dans `ServerStorage` pendant une partie.

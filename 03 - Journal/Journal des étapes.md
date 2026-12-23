@@ -135,5 +135,16 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Tests en Play (magasin en mémoire de Studio) : tous réussis, console propre. Vrai DataStore et 2 serveurs non testés (jeu non publié).
 - Reste à faire par vous : Joueurs max = 8 (Paramètres du jeu > Lieux).
 
+## 23 déc. 2026 : étape 5, anti-triche et optimisation (v43)
+- Nouveau service `MovementGuard` : la distance parcourue en trop devient un temps d'attente (30 s maximum) pendant lequel collecte, pièces de la Pluie et coups au Golem sont refusés. Le joueur n'est jamais repoussé. Écarts de 60 studs ou plus notés dans l'historique Admin (« Anti-triche »), une fois par minute et par joueur au plus.
+- Distance revérifiée pour les pièces de la Pluie (14 studs) ; portée des coups au Golem ramenée à l'île de l'arène (78 studs du centre au lieu de 150 du Golem).
+- Décor sans collision ignoré par les rayons ; dessous des îles sans collision. Un joueur qui tombe au bord ne peut plus rester sur certains rebords rocheux sous l'île.
+- 11 fenêtres construites à leur première ouverture ; invitation duo, éclosion et achat Robux réveillent leur fenêtre.
+- `SyncService` n'envoie que ce qui change ; `Client.State` recompose l'état.
+- Tests en Play : tricheur 0 pièce pour 49 téléportations, 0 dégât au Golem, collecte refusée environ 16 s ; joueur honnête 24 pièces en 25 s, 270 studs à pied par le pont sans incident, coups au Golem comptés après un voyage et après une poussée. Les 11 fenêtres ouvertes par vrais clics (pire image 58 ms). État du client identique à celui du serveur. Console sans nouvelle erreur.
+- Limite connue : 2 s après un voyage, l'endroit quitté reste accepté (un retour triché y est toléré).
+- Non testé : vrai lag réseau, plusieurs joueurs, vrai téléphone.
+- Voir [[Audit technique]].
+
 > [!success] Prochaine étape probable
-> Étape 5 de l'[[Audit technique]] : anti-triche sur les déplacements et décor allégé. Avant : régler Joueurs max = 8. Voir [[Reste à faire]].
+> Étape 6 de l'[[Audit technique]] : notifications, tutoriel de départ, sons. À décider avant : `StreamingEnabled`. Voir [[Reste à faire]].

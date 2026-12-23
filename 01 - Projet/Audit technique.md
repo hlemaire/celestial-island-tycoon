@@ -90,12 +90,28 @@ Chaque étape : modifications, tests en Play, console, sauvegarde Studio, note d
 4. Contrôle complet du profil chargé (types, NaN, bornes) ; garde-fous dans `AddCash` / `TrySpend` ; migrations numérotées qui ne remettent jamais rien à zéro ; UserId transmis à `UpdateAsync`.
 5. **Tests** : nouveau joueur, sauvegarde existante, ancienne sauvegarde (v1), départ pendant une sauvegarde, reconnexion, reçu Robux rejoué.
 
-### Étape 5 : anti-triche et optimisation
+### Étape 5 : anti-triche et optimisation : faite en v43 (points 1 à 4), point 5 à décider
 1. Contrôle serveur des déplacements (vitesse, téléportation) pour la collecte, les pièces de la Pluie et le Golem ; journal des actions suspectes.
 2. Décor : couper collision, détection et contact sur les pièces purement décoratives ; mesurer avant et après.
 3. Fenêtres d'interface construites à la première ouverture.
 4. Synchronisation partielle des données.
 5. Étude de `StreamingEnabled` (gros gain sur mobile, mais il faut adapter les scripts du client) : proposée, pas faite sans votre accord.
+
+#### Résultat mesuré (Studio, 1 joueur, partie neuve)
+| Mesure | Avant (v42) | Après (v43) |
+|---|---|---|
+| Pièces 3D | 32 512 | 32 512 |
+| Avec collision | 8 768 | **8 280** |
+| Détectables par les rayons | 26 016 | **12 105** |
+| Touchables | 1 601 | 1 601 |
+| Éléments d'interface au démarrage | 8 915 | **1 267** |
+| Données envoyées par mise à jour | environ 0,8 Ko | **72 à 276 octets** relevés |
+
+Le nombre de pièces ne change pas : la mémoire sur téléphone reste le point faible. Seul `StreamingEnabled` peut vraiment l'améliorer.
+
+> [!question] Proposé, pas fait
+> - `StreamingEnabled` : ne charger que les îles proches. Les scripts du client qui cherchent des objets dans le monde (`WorldController`, `ArenaController`, `EventController`, `InteractionController`, `PetFollowController`) doivent d'abord accepter qu'ils soient absents.
+> - **Server Authority** (contrôle des déplacements intégré à Roblox) : à activer à la main, avec conversion des scripts de jeu. Remplacerait `MovementGuard`.
 
 ### Étape 6 : interface et expérience joueur
 1. Notifications au style brique, plus aucun emoji.

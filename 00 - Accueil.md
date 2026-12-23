@@ -1,13 +1,13 @@
 ---
 tags: [accueil, iles-celestes]
 aliases: [Accueil, Index, Home]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 # Îles Célestes Tycoon : accueil
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 42** (23 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 43** (23 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -37,5 +37,6 @@ updated: 2026-12-22
 | Rebirth et 6 îles débloquables (v39) | ✅ Terminé, rendu 3D à vérifier à l'œil |
 | HUD épuré : 4 menus, ressources, progression, Classement et Profil (v41) | ✅ Terminé, vu au simulateur iPhone/iPad |
 | Audit technique et sauvegardes fiabilisées (v42) | ✅ Étape 4 faite, vrai DataStore à tester |
+| Anti-triche et optimisation (v43) | ✅ Étape 5 faite, à tester à plusieurs et sur téléphone |
 | Notifications (style) | ⏳ Ancien style, emojis retirés |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

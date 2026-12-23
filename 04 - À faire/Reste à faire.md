@@ -37,6 +37,11 @@ Retour à [[00 - Accueil]].
 - [ ] Équilibrage du Golem (PV, récompenses) et durée des potions après quelques parties.
 - [ ] Ajouter une ambiance sonore festive (aucun son importé pour l'instant).
 
+## Anti-triche et optimisation (v43)
+- [x] Contrôle des déplacements, décor allégé, fenêtres à la demande, synchronisation partielle.
+- [ ] Vérifier avec du vrai lag et plusieurs joueurs qu'aucun joueur honnête n'est bloqué (historique Admin, lignes « Déplacement suspect »).
+- [ ] Décider : `StreamingEnabled` (gros gain attendu sur téléphone, scripts du client à adapter).
+
 ## Sauvegarde et publication
 - [ ] Publier le jeu et activer « Autoriser l'accès Studio aux services API ».
 - [ ] Tester le **vrai DataStore** (pets, niveaux, favoris, équipés après reconnexion).
