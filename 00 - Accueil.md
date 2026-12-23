@@ -38,6 +38,6 @@ updated: 2026-12-23
 | HUD épuré : 4 menus, ressources, progression, Classement et Profil (v41) | ✅ Terminé, vu au simulateur iPhone/iPad |
 | Audit technique et sauvegardes fiabilisées (v42) | ✅ Étape 4 faite, vrai DataStore à tester |
 | Anti-triche et optimisation (v43) | ✅ Étape 5 faite, à tester à plusieurs et sur téléphone |
-| Pass permanents, cadeaux, quêtes, guide de départ, événements automatiques, classement mondial (v46) | ✅ Terminé ; pass et Pack de départ à créer sur Roblox |
+| Pass permanents, cadeaux, quêtes, guide de départ, événements automatiques, classement mondial (v46) | ✅ Terminé ; pass et Pack de départ créés et reliés (v47), vrai achat non testé |
 | Notifications (style) | ⏳ Ancien style, emojis retirés |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

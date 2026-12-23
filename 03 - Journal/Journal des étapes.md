@@ -173,5 +173,11 @@ Demande : rendre le jeu rentable et attractif, développer la boutique et le jeu
 - Non testé : vrai achat, vrai DataStore, vrais amis, vrai téléphone.
 - Voir [[Récompenses et fidélisation]] et [[Boutique Premium]].
 
+## 23 déc. 2026 : pass et Pack de départ créés (v47)
+- Créés sur Roblox et mis en vente : Revenus x2 (349), Collecte auto (249), VIP (499), Grand sac (99), Pack de départ (79). Identifiants reportés dans `PremiumConfig`.
+- Vérifié en Play : prix affichés pour un joueur sans pass, « Activé » pour le créateur, qui possède d'office ses pass. Console propre.
+- Non testé : vrai achat. Icônes encore par défaut. Jeu non publié.
+- Voir [[Boutique Premium]].
+
 > [!success] Prochaine étape probable
-> Créer les pass et le Pack de départ, publier, puis lire les statistiques. Ensuite : anglais et français, musique, notifications. Voir [[Reste à faire]].
+> Icônes des pass et produits, publier, puis lire les statistiques. Ensuite : anglais et français, musique, notifications. Voir [[Reste à faire]].

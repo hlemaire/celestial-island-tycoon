@@ -4,7 +4,7 @@ updated: 2026-12-23
 ---
 # Boutique Premium
 
-Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en **v29 et v30**, pass permanents et Pack de départ en **v46**.
+Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en **v29 et v30**, pass permanents et Pack de départ en **v46**, créés sur Roblox et reliés en **v47**.
 
 ## Produits (configuration : `Shared.Config.PremiumConfig`)
 | Produit | Prix (Robux) | ProductId |
@@ -18,17 +18,19 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 
 
 ### Avantages permanents (Game Passes, v46)
-| Pass | Prix conseillé (Robux) | Effet | PassId |
+| Pass | Prix (Robux) | Effet | PassId |
 |---|---|---|---|
-| Revenus x2 | 349 | production doublée | 0, à créer |
-| Collecte auto | 249 | collecteur vidé toutes les 5 s, même de loin | 0, à créer |
-| VIP | 499 | +25 % de production, cadeau du jour doublé, 8 h hors ligne, titre doré dans le tchat | 0, à créer |
-| Grand sac | 99 | +50 places de pets | 0, à créer |
+| Revenus x2 | 349 | production doublée | 2131003909 |
+| Collecte auto | 249 | collecteur vidé toutes les 5 s, même de loin | 2132263976 |
+| VIP | 499 | +25 % de production, cadeau du jour doublé, 8 h hors ligne, titre doré dans le tchat | 2132683682 |
+| Grand sac | 99 | +50 places de pets | 2130319735 |
 
-**Pack de départ** : 79 Robux, un seul par joueur, un boost Production et un boost Monnaie de 30 min. `ProductId = 0`, à créer.
+**Pack de départ** : 79 Robux, un seul par joueur, un boost Production et un boost Monnaie de 30 min. `ProductId = 3750924802`.
 
 - Tant qu'un identifiant vaut 0, la boutique affiche « Bientôt » et l'achat est refusé.
 - La possession d'un pass est demandée à Roblox à chaque connexion, jamais sauvegardée.
+- Le créateur du jeu possède d'office ses propres pass : il voit « Activé » et profite des bonus (multiplicateur x2.50 dès le départ). Pour voir les prix ou tester un vrai achat de pass, utiliser un autre compte.
+- Un pass ou un produit ne se supprime pas sur Roblox : le retirer de la vente à la place.
 - Choix : aucune vente de pièces contre des Robux, car les pièces ouvrent des œufs au hasard.
 
 ### Détails
