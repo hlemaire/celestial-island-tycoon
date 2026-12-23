@@ -154,5 +154,14 @@ Les 5 événements refaits et réglables par l'admin. Attaque du Golem refaite, 
 - Non testé : vraie connexion lente, vrai téléphone, reconnexion réelle (Studio la refuse), serveur plein, fenêtre en erreur.
 - Voir [[Chargement et interactions]].
 
+## 23 déc. 2026 : écran de chargement redessiné (v45)
+- Retour sur la v44 : jugée presque identique à l'ancienne, à raison. Elle réutilisait la même illustration recadrée, et le logo contenait encore sa petite île et le ruban du slogan.
+- Nouveau décor modélisé dans Blender et découpé en images séparées ; logo seul sur fond transparent ; slogan, pourcentage et conseils en textes Roblox.
+- Hiérarchie de l'interface reconstruite, nouvelle barre, panneau de conseils, anciennes images retirées des scripts. Moteur de progression de la v44 conservé.
+- Tests en Play : chargement normal, étape Pets bloquée (entrée après 8,5 s), données bloquées, les deux boutons de secours, nettoyage, HUD jamais visible trop tôt. Une seule image longue (0,2 à 0,6 s) à 0 %, à l'arrivée du monde.
+- Affichage vérifié : 1080p, iPhone 17 Pro, iPad 10, 640x480 au simulateur, portrait par redimensionnement. Aucun texte coupé, aucun débordement.
+- Non testé : vraie connexion lente, vrai téléphone, reconnexion réelle, serveur plein.
+- Voir [[Chargement et interactions]].
+
 > [!success] Prochaine étape probable
 > Étape 6 de l'[[Audit technique]] : notifications, tutoriel de départ, sons. À décider avant : `StreamingEnabled`. Voir [[Reste à faire]].

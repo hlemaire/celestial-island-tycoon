@@ -37,7 +37,7 @@ Retour à [[00 - Accueil]].
 - [ ] Équilibrage du Golem (PV, récompenses) et durée des potions après quelques parties.
 - [ ] Ajouter une ambiance sonore festive (aucun son importé pour l'instant).
 
-## Écran de chargement (v44)
+## Écran de chargement (v45)
 - [ ] Sur le jeu publié : « Se reconnecter », connexion lente, serveur plein, vrai téléphone.
 
 ## Anti-triche et optimisation (v43)

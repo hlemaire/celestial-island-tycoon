@@ -4,10 +4,24 @@ updated: 2026-12-23
 ---
 # Chargement et interactions
 
-Retour à [[00 - Accueil]]. Créés en **v31**, chargement refait en **v44**. Style général : [[Interface style brique]].
+Retour à [[00 - Accueil]]. Créés en **v31**, chargement refait en v44 (progression) puis entièrement redessiné en **v45**. Style général : [[Interface style brique]].
 
-## Écran de chargement (`ReplicatedFirst.LoadingScreen`), refait en v44
-Logo en haut, île principale au centre, bloc de progression compact en bas. Réglages, textes et images dans `LoadingConfig`.
+## Écran de chargement (`ReplicatedFirst.LoadingScreen`), redessiné en v45
+Logo en haut, île principale au centre, zone de chargement bleu nuit formée par les nuages en bas. Réglages, textes et images dans `LoadingConfig`.
+
+Décor entièrement nouveau, modélisé dans Blender pour ce jeu. Une image par élément, aucun texte dans le décor.
+
+| Interface | Éléments indépendants, du fond vers l'avant |
+|---|---|
+| `LoadingGui.Scene` | ciel (dégradé), lueur, Village, Arène, Observatoire, nuages du fond, montgolfière, `MainIsland`, rochers gauche et droit, 3 rangs de nuages, `CloudFloor`, poussières |
+| `LoadingContent.Content.Brand` | `Logo` (image transparente), `SloganRow` (texte et deux traits) |
+| `LoadingContent.Content.Dock` | `Status`, `Bar` (rail, remplissage, reflet, halo, `Percent`), `TipCard`, boutons de secours |
+
+- `MainIsland` est faite de 4 tuiles : Roblox réduit toute image à 1024 px de côté, une seule image était floue.
+- Placement et taille de chaque élément : lignes `add(...)` de `buildScene`. Proportions verrouillées par `UIAspectRatioConstraint`.
+- `Brand` et `Dock` ont une taille fixe mise à l'échelle par `UIScale`. Le slogan garde environ 13 px au minimum.
+- Sur ordinateur, léger effet de profondeur qui suit la souris.
+- À la fin, le décor est placé dans un `CanvasGroup` pour s'effacer d'un bloc. Sans lui, on voyait les calques les uns à travers les autres.
 
 La barre additionne 7 étapes réelles, dans l'ordre. Le script `Client` fournit chaque vérification avec `Loading.SetCheck(id, fn)` (0 à 1).
 

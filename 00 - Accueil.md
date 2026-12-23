@@ -7,7 +7,7 @@ updated: 2026-12-23
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 44** (23 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 45** (23 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -29,7 +29,7 @@ updated: 2026-12-23
 | Refonte visuelle de la map (v14 à v22) | ✅ Terminé |
 | Droppers et machines (v23 à v26) | ✅ Terminé |
 | Boutique Premium et 6 produits (v27 à v30) | ✅ Construite, vrai achat non testé |
-| Écran de chargement (refait en v44) et interactions (v31) | ✅ Terminé |
+| Écran de chargement (redessiné en v45) et interactions (v31) | ✅ Terminé |
 | Menu de gauche et pancartes (v32 à v35) | ✅ Terminé |
 | Extension du monde (v36) | ✅ Terminé |
 | 5 événements et menu Admin (v37) | ✅ Terminé, à tester à plusieurs |
