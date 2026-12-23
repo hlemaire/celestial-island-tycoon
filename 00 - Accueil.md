@@ -1,18 +1,18 @@
 ---
 tags: [accueil, iles-celestes]
 aliases: [Accueil, Index, Home]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Îles Célestes Tycoon : accueil
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 46** (23 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 49** (24 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]] · [[Audit technique]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
@@ -39,5 +39,6 @@ updated: 2026-12-23
 | Audit technique et sauvegardes fiabilisées (v42) | ✅ Étape 4 faite, vrai DataStore à tester |
 | Anti-triche et optimisation (v43) | ✅ Étape 5 faite, à tester à plusieurs et sur téléphone |
 | Pass permanents, cadeaux, quêtes, guide de départ, événements automatiques, classement mondial (v46) | ✅ Terminé ; pass et Pack de départ créés et reliés (v47), vrai achat non testé |
+| Anglais par défaut, français avec le drapeau du menu (v49) | ✅ Terminé, vu sur ordinateur et iPhone simulé ; logo encore en français |
 | Notifications (style) | ⏳ Ancien style, emojis retirés |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

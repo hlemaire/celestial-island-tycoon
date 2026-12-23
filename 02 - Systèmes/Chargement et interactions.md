@@ -1,6 +1,6 @@
 ---
 tags: [systeme, interface, interactions]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Chargement et interactions
 
@@ -19,7 +19,7 @@ Décor entièrement nouveau, modélisé dans Blender pour ce jeu. Une image par 
 
 - `MainIsland` est faite de 4 tuiles : Roblox réduit toute image à 1024 px de côté, une seule image était floue.
 - Placement et taille de chaque élément : lignes `add(...)` de `buildScene`. Proportions verrouillées par `UIAspectRatioConstraint`.
-- `Brand` et `Dock` ont une taille fixe mise à l'échelle par `UIScale`. Le slogan garde environ 13 px au minimum.
+- `Brand` et `Dock` ont une taille fixe mise à l'échelle par `UIScale`. Le slogan garde environ 13 px au minimum, et ses deux traits se placent selon sa longueur dans chaque langue (v49, voir [[Langues]]).
 - Sur ordinateur, léger effet de profondeur qui suit la souris.
 - À la fin, le décor est placé dans un `CanvasGroup` pour s'effacer d'un bloc. Sans lui, on voyait les calques les uns à travers les autres.
 

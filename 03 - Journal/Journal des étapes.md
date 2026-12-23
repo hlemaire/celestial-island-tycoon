@@ -179,5 +179,15 @@ Demande : rendre le jeu rentable et attractif, développer la boutique et le jeu
 - Non testé : vrai achat. Icônes encore par défaut. Jeu non publié.
 - Voir [[Boutique Premium]].
 
+## 24 déc. 2026 : anglais et français (v49)
+Demande : anglais comme langue principale, français avec un bouton drapeau à la suite du menu de gauche.
+- Un seul mécanisme : le code reste en français, le client affiche la traduction. Environ 1 200 textes traduits (fenêtres, notifications, erreurs, panneaux 3D, événements, admin, chargement).
+- Langue du compte au premier lancement, puis choix mémorisé dans le profil. Bascule immédiate.
+- Tests en Play : toutes les fenêtres et pages Admin en anglais, événements, combat et victoire du Golem, éclosion, construction, invitation duo, panneaux 3D ; 9 appuis rapides sur le drapeau ; choix conservé après reconnexion (magasin de test).
+- iPhone 13 simulé : fenêtres mesurées dans les deux langues, aucun texte coupé (Admin : page d'accueil seulement). Écran de chargement vu dans les deux langues, avec bascule en direct. Console propre.
+- Corrections au passage : traits du slogan placés selon le texte ; trois textes français raccourcis car coupés sur téléphone (« Équipé : ses bonus sont actifs », « Perdus : argent... », « tous vos bonus réunis »).
+- Non testé : vrai téléphone, vrai DataStore, deux joueurs de langues différentes, messages d'expulsion à l'écran.
+- Voir [[Langues]].
+
 > [!success] Prochaine étape probable
-> Icônes des pass et produits, publier, puis lire les statistiques. Ensuite : anglais et français, musique, notifications. Voir [[Reste à faire]].
+> Icônes des pass et produits, publier, puis lire les statistiques. Ensuite : logo anglais, musique, notifications. Voir [[Reste à faire]].

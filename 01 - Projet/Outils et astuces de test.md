@@ -1,6 +1,6 @@
 ---
 tags: [projet, outils, test]
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 # Outils et astuces de test
 
@@ -41,6 +41,11 @@ Espèces : Renard, Chien, Panda, Poussin, Lapin, Abeille, Grenouille, Requin, Ax
 
 ## Tester les animations de pets
 Galerie client temporaire : `PetModels.Build(id, 1)` puis `PetAnimator.new(model)`, `:Step(dt, {Base, Move})` à chaque `Heartbeat`, `:PlayEquip()` pour le saut. Caméra `Scriptable` forcée via `BindToRenderStep` (le script de caméra du jeu la réinitialise sinon). Nettoyer après.
+
+## Tester les langues
+- Textes oubliés : dossier `ReplicatedFirst.Locale.Missing` du client, en Play et en anglais. Règles dans [[Langues]].
+- Changer de langue sans cliquer : `LocalPlayer:SetAttribute("Lang", "fr")` côté client.
+- Au simulateur iPhone, les clics de `user_mouse_input` sont peu fiables. Donner `GuiService.SelectedObject = bouton` puis presser Entrée. Ne jamais le faire sur un bouton `Buy_*`.
 
 ## Tester l'échelle mobile
 Les fenêtres utilisent un `UIScale` (`fitScale`). Forcer `UIScale.Scale = 0.56` simule un téléphone en paysage.

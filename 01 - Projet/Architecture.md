@@ -1,6 +1,6 @@
 ---
 tags: [projet, architecture, roblox]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Architecture du projet
 
@@ -54,6 +54,17 @@ Le kit `Components` fournit `UI.new`, `Corner`, `Stroke`, `Gradient`, `Label`, `
 - Multiplicateur permanent : toujours passer par `Bonus.Permanent` (Rebirth, île, pass, collection).
 - Texte minimal du kit d'interface : 6 au lieu de 8, sinon les fins de texte disparaissent sur téléphone.
 - Voir [[Récompenses et fidélisation]].
+
+## Modules ajoutés (v49)
+| Emplacement | Modules |
+|---|---|
+| `ReplicatedFirst` | `Locale` (moteur de langue), `Locale.LoadingTexts` |
+| `Shared.Localization` | `Content`, `Interface`, `Messages`, `Admin` (français = anglais) |
+| `Server.Systems` | `LanguageService` |
+| `Client.Controllers` | `LanguageController` |
+
+- **Tout nouveau texte** s'écrit en français dans le code, avec sa ligne anglaise dans `Shared.Localization`. Voir [[Langues]].
+- Sauvegarde : champ facultatif `Lang` (`en` ou `fr`), format toujours en version 2.
 
 ## Règles ajoutées en v43
 - **Téléportation côté serveur** : toujours l'annoncer avec `MovementGuard.Teleported(player, départ, arrivée)` avant `PivotTo`, sinon le joueur est pris pour un tricheur. Poussée : `MovementGuard.Pushed`. Récompense liée à la position : vérifier `MovementGuard.Trusted(player)`.

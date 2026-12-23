@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Reste à faire
 
@@ -28,7 +28,9 @@ Retour à [[00 - Accueil]].
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
 - [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).
-- [ ] Mettre le jeu principalement en Anglais mais avec la traduction possible en Français à la suite du menu avec un drapeau Français qui se transforme en anglais en meme temp que la traduction
+- [x] Mettre le jeu principalement en Anglais mais avec la traduction possible en Français à la suite du menu avec un drapeau Français qui se transforme en anglais en meme temp que la traduction (v49, voir [[Langues]]).
+- [ ] Logo de l'écran de chargement : décider si les joueurs anglais voient un logo traduit (nom anglais à choisir).
+- [ ] Creator Dashboard, au moment de publier : langue source sur **anglais**, puis nom, description, pass et produits en anglais et en français.
 
 ## Tests
 - [ ] Duo avec 2 vrais joueurs (Test > Clients et serveurs > 2 joueurs) : invitation depuis la liste du nouveau menu Duo, « Retirer », avatar et statut du partenaire.
