@@ -47,5 +47,6 @@ La traduction automatique de Roblox suit la langue du compte, qu'un script ne pe
 
 ## Points ouverts
 - Le logo de l'écran de chargement est une image avec « ÎLES CÉLESTES TYCOON » : il reste en français dans les deux langues. Voir [[Reste à faire]].
-- Noms des pass, produits et du jeu sur la page Roblox : à traduire dans le Creator Dashboard.
+- Pass et produits : en anglais sur Roblox. Un joueur français voit donc le nom anglais dans la fenêtre d'achat de Roblox ; une traduction française peut y être ajoutée.
+- Nom et description du jeu sur la page Roblox : à traduire dans le Creator Dashboard.
 - Codes cadeaux `BIENVENUE` et `NUAGES` : mots français, identiques pour tous.

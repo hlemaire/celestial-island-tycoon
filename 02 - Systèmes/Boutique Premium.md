@@ -33,6 +33,25 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 - Un pass ou un produit ne se supprime pas sur Roblox : le retirer de la vente à la place.
 - Choix : aucune vente de pièces contre des Robux, car les pièces ouvrent des œufs au hasard.
 
+### Noms et icônes sur Roblox
+Noms et descriptions en anglais sur Roblox depuis le 24 déc. 2026 (langue source du jeu). Les textes dans le jeu suivent [[Langues]].
+
+| Dans le jeu | Sur Roblox | Icône (`05 - Images/Icônes Roblox`) |
+|---|---|---|
+| Revenus x2 | Income x2 | ![[Pass_IncomeX2.png\|60]] |
+| Collecte auto | Auto Collect | ![[Pass_AutoCollect.png\|60]] |
+| VIP | VIP | ![[Pass_VIP.png\|60]] |
+| Grand sac | Big Bag | ![[Pass_BigBag.png\|60]] |
+| Pack de départ | Starter Pack | ![[Product_StarterPack.png\|60]] |
+| Pack Premium | Premium Pack | ![[Product_PremiumPack.png\|60]] |
+| Œuf Stellaire | Stellar Egg | ![[Product_StellarEgg.png\|60]] |
+| Chat Stellaire | Stellar Cat | ![[Product_StellarCat.png\|60]] |
+| x2 Monnaie | x2 Cash | ![[Product_CashX2.png\|60]] |
+| x2 Production | x2 Production | ![[Product_ProductionX2.png\|60]] |
+| x2 Chance | x2 Luck | ![[Product_LuckX2.png\|60]] |
+
+- Si les chances de l'Œuf Stellaire changent, corriger aussi les descriptions de Stellar Egg et Premium Pack sur Roblox.
+
 ### Détails
 - Le vrai prix est celui du Creator Dashboard : la boutique l'affiche automatiquement.
 - **Pack Premium** : Œuf Stellaire, Chat Stellaire, boost Chance, boost Production.

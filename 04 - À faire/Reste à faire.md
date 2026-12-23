@@ -8,7 +8,8 @@ Retour à [[00 - Accueil]].
 
 ## Rentabilité (v46), dans cet ordre
 - [x] Créer les 4 pass (Revenus x2, Collecte auto, VIP, Grand sac) et le Pack de départ, puis reporter leurs identifiants dans `PremiumConfig` (v47).
-- [ ] Mettre une icône à chaque pass et produit.
+- [x] Créer une icône pour chaque pass et produit (11 images, voir [[Boutique Premium]]).
+- [ ] Mettre ces 11 icônes en ligne sur Roblox : partager d'abord leur dossier avec l'assistant dans Studio.
 - [ ] Publier, puis faire un petit achat réel et une reconnexion. Avec un second compte pour les pass : le créateur les possède d'office.
 - [ ] Déclarer le classement `IlesCelestes_TotalCollecte_v1` dans le Creator Hub (facultatif).
 - [ ] Après une semaine : lire dans le Creator Dashboard où les nouveaux joueurs décrochent, puis régler prix et récompenses.
