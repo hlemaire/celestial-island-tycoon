@@ -50,6 +50,7 @@ Noms et descriptions en anglais sur Roblox depuis le 24 déc. 2026 (langue sourc
 | x2 Production | x2 Production | ![[Product_ProductionX2.png\|60]] |
 | x2 Chance | x2 Luck | ![[Product_LuckX2.png\|60]] |
 
+- Les 11 icônes sont en ligne depuis le 24 déc. 2026. Pour en changer une, remplacer le fichier dans ce dossier, partagé avec l'assistant dans Studio (**Local file access**), puis la renvoyer.
 - Si les chances de l'Œuf Stellaire changent, corriger aussi les descriptions de Stellar Egg et Premium Pack sur Roblox.
 
 ### Détails
