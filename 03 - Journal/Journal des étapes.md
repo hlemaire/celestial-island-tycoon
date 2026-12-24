@@ -192,6 +192,7 @@ Demande : anglais comme langue principale, français avec un bouton drapeau à l
 ## 24 déc. 2026 : icônes et textes anglais des articles
 - 11 icônes de 512 x 512 créées dans le style de la boutique. Pièces, aimant, couronne et sac modélisés en 3D ; œuf, chat, coffre et fioles repris des visuels existants.
 - Noms et descriptions des 4 pass et 7 produits passés en anglais sur Roblox, relus ensuite : prix et mise en vente inchangés.
+- Français ajouté aux langues du jeu sur Roblox, sans traduction automatique, puis noms et descriptions des 11 articles traduits. Les deux langues ont été relues.
 - Icônes mises en ligne, puis contrôlées sur les miniatures publiques de Roblox : 11 sur 11 affichées, chacune sur le bon article.
 - Aucun script modifié, version toujours v49. Voir [[Boutique Premium]].
 

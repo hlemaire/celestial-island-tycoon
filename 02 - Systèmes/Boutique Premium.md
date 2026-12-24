@@ -34,7 +34,7 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 - Choix : aucune vente de pièces contre des Robux, car les pièces ouvrent des œufs au hasard.
 
 ### Noms et icônes sur Roblox
-Noms et descriptions en anglais sur Roblox depuis le 24 déc. 2026 (langue source du jeu). Les textes dans le jeu suivent [[Langues]].
+Noms et descriptions en anglais (langue source du jeu) et en français sur Roblox depuis le 24 déc. 2026. Les textes dans le jeu suivent [[Langues]].
 
 | Dans le jeu | Sur Roblox | Icône (`05 - Images/Icônes Roblox`) |
 |---|---|---|
@@ -51,7 +51,7 @@ Noms et descriptions en anglais sur Roblox depuis le 24 déc. 2026 (langue sourc
 | x2 Chance | x2 Luck | ![[Product_LuckX2.png\|60]] |
 
 - Les 11 icônes sont en ligne depuis le 24 déc. 2026. Pour en changer une, remplacer le fichier dans ce dossier, partagé avec l'assistant dans Studio (**Local file access**), puis la renvoyer.
-- Si les chances de l'Œuf Stellaire changent, corriger aussi les descriptions de Stellar Egg et Premium Pack sur Roblox.
+- Si les chances de l'Œuf Stellaire changent, corriger aussi les descriptions de Stellar Egg et Premium Pack sur Roblox, dans les deux langues.
 
 ### Détails
 - Le vrai prix est celui du Creator Dashboard : la boutique l'affiche automatiquement.
