@@ -13,7 +13,7 @@ Les 5 événements ont été refaits et se règlent depuis le [[Panneau Admin]].
 |---|---|---|---|
 | Double Monnaie | 15 min | ×2 à ×5 | symbole doré, onde sur les îles, halo des machines |
 | Chance Divine | 10 min | ×1,5 à ×10 (défaut ×3) | colonne violette, œuf géant, runes |
-| Pluie de Pièces | 3 min | rythme, nombre, valeur | ciel doré, 3 valeurs de pièces, bilan |
+| Pluie de Pièces | 3 min | rythme, nombre, valeur | ciel doré, 3 pièces sculptées (voir [[Bâtiments des pets]]), bilan |
 | Golem des Nuages | 15 min | PV (0 = auto), récompenses | portail, 3 phases, 6 attaques à esquiver, coffres |
 | Festival des Lanternes | 20 min | bonus (défaut +50 %), feux, intensité | nuit, lanternes, feux d'artifice |
 

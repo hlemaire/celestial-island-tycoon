@@ -213,5 +213,11 @@ Demande : progression trop rapide (Rebirth en 5 minutes), cadeaux mal dosés, Re
 - Le compteur « COMBO » ne reste plus affiché si un dernier coup touche après la fin du combat.
 - Vérifié en battant le Golem en jeu, console propre.
 
+## 24 déc. 2026 : bâtiments des pets, île du Gardien et pièces (v60)
+Demande : les maisons des pets, l'île du fond (statue, temple) et les pièces de l'événement étaient en dessous du reste.
+- Niche, Palais des Pets, Statue du Gardien et Maison du Jardinier entièrement refaits ; extension Nord réaménagée.
+- Trois vraies pièces sculptées pour la Pluie de Pièces, réutilisées à la collecte et dans le décor.
+- Prix, bonus et emplacements inchangés. Vérifié en jeu, console propre. Voir [[Bâtiments des pets]].
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

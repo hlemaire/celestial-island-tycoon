@@ -92,7 +92,7 @@ Retour à [[00 - Accueil]].
 - [x] Équilibrage des prix de Rebirth (v50, voir [[Économie et progression]]) ; à confirmer avec de vraies parties.
 
 ## Améliorations possibles
-- [ ] Palais de l'extension Nord : très blanc, à harmoniser avec la palette.
+- [x] Palais de l'extension Nord refait, comme toute l'île (v60, voir [[Bâtiments des pets]]).
 - [ ] Systèmes pour les 36 emplacements prêts (PNJ, quêtes, secrets, récompenses).
 
 ## Tranché
