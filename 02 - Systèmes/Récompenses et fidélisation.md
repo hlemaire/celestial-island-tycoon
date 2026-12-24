@@ -1,6 +1,6 @@
 ---
 tags: [systeme, recompenses, fidelisation]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Récompenses et fidélisation
 
@@ -12,9 +12,9 @@ Cinq étapes, validées par le serveur d'après l'état réel du profil :
 | Étape | Pièces offertes |
 |---|---|
 | Construire la Mini-Foreuse | 0 |
-| Récupérer ses pièces au collecteur | 150 |
-| Construire la Foreuse Cubique | 150 |
-| Ouvrir son premier œuf | 100 |
+| Récupérer ses pièces au collecteur | 60 |
+| Construire la Foreuse Cubique | 100 |
+| Ouvrir son premier œuf | 50 |
 | Récupérer son cadeau du jour | 0, puis une Potion de Production |
 
 - Les pièces paient l'étape suivante : jamais d'attente au début.
@@ -29,7 +29,7 @@ Bouton à droite de la barre d'argent, avec le nombre de récompenses prêtes.
 - **Collection** : paliers à 3, 6, 10, 14 et 18 espèces, pour +5, +5, +10, +10 et +20 % de production permanente. Les pets de la boutique ne comptent pas.
 - **Amis et codes** : +10 % de production par ami présent, +30 % au maximum.
 
-Les montants en pièces suivent la production du joueur (exemple : 10 minutes, au moins 500).
+Les montants en pièces suivent la production **et le niveau** du joueur (v50) : 40 pièces le premier jour pour un débutant, 10 minutes de production pour un joueur avancé. Voir [[Économie et progression]].
 
 ## Gains hors ligne
 - Après 5 minutes d'absence : la moitié de la production, sur 2 h au maximum (8 h avec le pass VIP).

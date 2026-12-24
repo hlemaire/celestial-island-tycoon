@@ -6,6 +6,15 @@ updated: 2026-12-24
 
 Retour à [[00 - Accueil]].
 
+## Avant de publier : à faire par toi
+- [ ] **Questionnaire de contenu** : déclarer le hasard payant (Œuf Stellaire, Pack Premium, x2 Chance, et les œufs, car les pièces s'achètent en Robux). Déclarer aussi les combats à l'épée, sans sang.
+- [ ] **Joueurs max = 8** dans les paramètres du lieu.
+- [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
+- [ ] Petit achat réel avec un **second compte**, puis reconnexion.
+- [ ] Une partie à deux vrais joueurs : arène, Golem, duo.
+- [ ] Une partie sur un vrai téléphone.
+- [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]].
+
 ## Rentabilité (v46), dans cet ordre
 - [x] Créer les 4 pass (Revenus x2, Collecte auto, VIP, Grand sac) et le Pack de départ, puis reporter leurs identifiants dans `PremiumConfig` (v47).
 - [x] Créer une icône pour chaque pass et produit (11 images, voir [[Boutique Premium]]).
@@ -25,7 +34,7 @@ Retour à [[00 - Accueil]].
 - [ ] Gemmes / monnaie premium : n'existent pas ; la barre du haut n'affiche que l'argent. À créer seulement si on leur donne un usage.
 - [x] Classement mondial : onglet « Monde » (v46, voir [[Récompenses et fidélisation]]).
 - [x] Quêtes et récompenses quotidiennes : fenêtre Cadeaux (v46).
-- [ ] Restyler les petites notifications (les grandes annonces d'événements sont faites).
+- [x] Restyler les petites notifications (v52).
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
 - [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).
@@ -42,7 +51,7 @@ Retour à [[00 - Accueil]].
 - [x] Sauvegardes (v42, magasin de test Studio) : sauvegardes groupées, 2 pannes puis réussite, NaN refusé, profil corrompu corrigé, pet inconnu conservé à part, verrou rendu au départ et si départ pendant le chargement, reconnexion pendant la sauvegarde de départ sans perte.
 - [ ] **Joueurs max = 8** dans Paramètres du jeu > Lieux (à faire par vous ; aujourd'hui 12 pour 8 îles).
 - [ ] Vrai DataStore après publication (activer l'accès aux API) : quota, verrou entre 2 serveurs, reçu Robux rejoué.
-- [ ] Panneau Admin et menu Constructions à l'échelle téléphone.
+- [ ] Menu Constructions à l'échelle téléphone (Admin : tableau de bord vu sur iPhone 13 simulé, v53).
 - [ ] Vérifier : bouton « Y aller », fumée de cheminée, invites sur mobile, fondu du chargement, étiquettes d'œufs.
 - [ ] Parcourir à la caméra les plots 2 à 8 (seulement audités en code).
 - [ ] Golem et Festival à 2 vrais joueurs ; regarder à l'œil le Golem (animation, attaques) et les lanternes (captures Studio blanches).
@@ -72,15 +81,15 @@ Retour à [[00 - Accueil]].
 - [ ] Achat test de « x2 Monnaie » dans Studio (la fenêtre doit indiquer un achat test, sinon annuler).
 - [ ] Questionnaire de contenu : déclarer Œuf Stellaire, Pack Premium et x2 Chance.
 - [ ] Garder ces trois produits hors de la vente externe.
-- [ ] Mettre une icône aux 6 produits dans le Creator Dashboard.
+- [x] Mettre une icône à tous les pass et produits (16 icônes en ligne).
 - [ ] Après publication : petit achat réel, puis reconnexion.
 - [ ] `Lighting > Technology` sur **Future** (à la main dans Studio).
 
 ## Rebirth et îles (v39)
 - [ ] Regarder à l'œil les 6 îles thématiques et leurs monuments (captures Studio blanches).
-- [ ] Ressources propres à chaque île sur les droppers (couleur et forme des cubes).
+- [x] Contenu propre à chaque Rebirth : une terre et quatre constructions (v50).
 - [ ] Rebirth et changement d'île avec un partenaire duo présent.
-- [ ] Équilibrage du prix (500K doublé) et du bonus (+50 %) après quelques parties.
+- [x] Équilibrage des prix de Rebirth (v50, voir [[Économie et progression]]) ; à confirmer avec de vraies parties.
 
 ## Améliorations possibles
 - [ ] Palais de l'extension Nord : très blanc, à harmoniser avec la palette.

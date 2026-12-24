@@ -1,6 +1,6 @@
 ---
 tags: [systeme, interface, ui]
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 # Interface style brique
 
@@ -49,8 +49,8 @@ Même `UI.BrickWindow`, en plus grand, avec un `UIScale` d'apparition par page.
 > [!tip] Piège du ZIndex
 > `UI.Art` utilise un ZIndex global croissant : un voile ou un cadenas posé sur une illustration doit prendre (ZIndex max des descendants + 1).
 
-> [!todo] Pas encore au nouveau style
-> Notifications (voir [[Reste à faire]]).
+> [!success] Notifications refaites (v52)
+> Voir plus bas.
 
 ## HUD épuré (v41, 22 déc.)
 `HudController` réécrit. Le HUD permanent ne garde que :
@@ -75,6 +75,13 @@ Nouvelles fenêtres `UI.BrickWindow` :
 
 > [!note] Clés `ctx.HudButtons`
 > Boutique, Gestion, Progression, Social, Admin, les entrées (Premium, Eggs, Pets, Shop, Upgrades, Rebirth, Islands, Profile, Duo, Leaderboard), TopPlus, ProgressBar, RebirthMedal.
+
+## Refontes du 24 déc. (v51 et v52)
+- **Notifications** (`NotifyController`) : cartes nuit en haut à droite, icône de l'objet concerné, barre de temps, messages identiques regroupés (x2), quatre au maximum.
+- **Profil** (`ProfileController`) : bandeau avec l'image de la terre la plus avancée, avatar, niveau et XP, trois fiches (Mon île, Ma collection, Mes exploits), badges.
+- **Événement à venir ou en cours** : en haut à gauche, à l'écart du menu.
+- **Médaille Rebirth** : cristal et flèches, à la place du soleil.
+- **Guide de départ** : se cache quand une fenêtre ou un combat occupe l'écran.
 
 ## Suite
 Chargement, panneau d'interaction et menu de gauche : [[Chargement et interactions]]. Boutique Robux : [[Boutique Premium]]. Bandeau du boss : [[Arène Céleste]].

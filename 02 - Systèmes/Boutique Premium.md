@@ -1,6 +1,6 @@
 ---
 tags: [systeme, boutique, robux]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Boutique Premium
 
@@ -31,7 +31,20 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 - La possession d'un pass est demandée à Roblox à chaque connexion, jamais sauvegardée.
 - Le créateur du jeu possède d'office ses propres pass : il voit « Activé » et profite des bonus (multiplicateur x2.50 dès le départ). Pour voir les prix ou tester un vrai achat de pass, utiliser un autre compte.
 - Un pass ou un produit ne se supprime pas sur Roblox : le retirer de la vente à la place.
-- Choix : aucune vente de pièces contre des Robux, car les pièces ouvrent des œufs au hasard.
+
+### Packs de pièces (v52)
+Onglet « Pièces », ouvert par le « + » de la barre d'argent. Le montant suit la production du joueur : il reste utile à tous les niveaux.
+
+| Pack | Prix (Robux) | Contenu | ProductId | Icône |
+|---|---|---|---|---|
+| Poignée de pièces | 49 | 15 min de production | 3751056215 | ![[Product_Coins1.png\|60]] |
+| Sac de pièces | 129 | 45 min | 3751056393 | ![[Product_Coins2.png\|60]] |
+| Caisse de pièces | 299 | 2 h | 3751056423 | ![[Product_Coins3.png\|60]] |
+| Coffre de pièces | 599 | 5 h | 3751056449 | ![[Product_Coins4.png\|60]] |
+| Coffre-fort royal | 1199 | 12 h | 3751056470 | ![[Product_Coins5.png\|60]] |
+
+> [!warning] Hasard payant
+> Les pièces ouvrent des œufs au hasard : pour Roblox, ces œufs deviennent du hasard payant. Dans les pays où c'est restreint, les packs de pièces sont donc **bloqués** (v54) et les œufs s'ouvrent avec les pièces gagnées en jouant. Garder `Random = true` sur ces cinq produits.
 
 ### Noms et icônes sur Roblox
 Noms et descriptions en anglais (langue source du jeu) et en français sur Roblox depuis le 24 déc. 2026. Les textes dans le jeu suivent [[Langues]].
@@ -68,15 +81,16 @@ Noms et descriptions en anglais (langue source du jeu) et en français sur Roblo
 - Reçus mémorisés (200 par joueur) : un reçu rejoué ne redonne rien.
 - L'achat n'est validé qu'une fois la sauvegarde réussie.
 - Inventaire plein : le pet attend dans la boutique.
-- Œuf, pack et boost Chance touchent au hasard payant : chances affichées, blocage par pays (`PolicyService`).
+- Œuf, pack, boost Chance et packs de pièces touchent au hasard payant : chances affichées, blocage par pays (`PolicyService`).
 
 ## Interface (`PremiumController`)
-- Onglets : À la une, Avantages, Œufs, Pets, Boosts. Le « + » du compteur de pets ouvre Avantages. Visuels découpés dans l'image de l'utilisateur.
+- Onglets : À la une, Pièces, Avantages, Œufs, Pets, Boosts. Le « + » du compteur de pets ouvre Avantages.
+- Les pets et l'œuf exclusifs sont montrés avec leur **vrai modèle 3D**. Couronne, aimant, sac et fioles refaits (voir [[Badges et icônes]]).
 - Le compteur montre les pièces, car Roblox ne donne pas accès au solde de Robux.
 - Le Chat Stellaire 3D reprend les couleurs de l'image : ailes cyan, yeux blancs, pelage noir violacé.
 - L'ancien menu « Boutique » s'appelle maintenant « Constructions ».
 
 > [!warning] Avant d'ouvrir la boutique
 > - Aucun vrai achat n'a été fait : tests simulés seulement.
-> - Déclarer les objets aléatoires payants dans le questionnaire de contenu.
+> - Déclarer les objets aléatoires payants dans le questionnaire de contenu : Œuf Stellaire, Pack Premium, x2 Chance et œufs ouverts avec des pièces.
 > - Ne pas vendre l'œuf, le pack et le boost Chance hors du jeu.

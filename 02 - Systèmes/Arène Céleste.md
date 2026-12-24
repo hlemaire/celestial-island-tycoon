@@ -1,6 +1,6 @@
 ---
 tags: [systeme, map, arene, boss]
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 # Arène Céleste
 
@@ -32,6 +32,9 @@ Visuel seulement, aucune règle de jeu. Les objets animés portent le tag `Arena
 | Victoire | doré |
 
 Les cascades ont 40 traînées d'écume locales. L'animation s'arrête quand la caméra est loin.
+
+> [!important] Combat refait
+> Épée, esquive, onde, ultime, phases du Golem et manches entre joueurs : voir [[Combat et arène entre joueurs]]. Le bandeau décrit ci-dessous est l'ancien.
 
 ## Bandeau du boss (`EventController`, `buildBossCard`)
 - Cadre doré, cristal ailé, icône du Golem (`EventArt.Golem`), « Boss mondial », top 3, chrono, vie, dégâts du joueur, « Y aller ».

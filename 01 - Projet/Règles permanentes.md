@@ -1,6 +1,6 @@
 ---
 tags: [projet, regles]
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 # Règles permanentes
 
@@ -16,7 +16,8 @@ Retour à [[00 - Accueil]].
 
 > [!danger] Publication et argent réel
 > - Ne jamais publier le jeu ni finaliser un achat Robux à la place de l'utilisateur.
-> - Les 18 modèles d'œufs d'origine sont validés : ne pas les régénérer.
+> - Les 18 œufs ont été refaits le 24 déc. 2026 (v51) à la demande de l'utilisateur.
+> - Garder `Random = true` sur les packs de pièces (règle Roblox du hasard payant, voir [[Boutique Premium]]).
 
 ## Admin
 - UserId `4199479226` dans `AdminUserIds` (à confirmer).

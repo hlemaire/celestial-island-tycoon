@@ -196,5 +196,17 @@ Demande : anglais comme langue principale, français avec un bouton drapeau à l
 - Icônes mises en ligne, puis contrôlées sur les miniatures publiques de Roblox : 11 sur 11 affichées, chacune sur le bon article.
 - Aucun script modifié, version toujours v49. Voir [[Boutique Premium]].
 
+## 24 déc. 2026 : grande mise à jour après le test de l'utilisateur (v50 à v54)
+Demande : progression trop rapide (Rebirth en 5 minutes), cadeaux mal dosés, Rebirth sans contenu, combat ennuyeux, icônes et œufs à refaire, packs d'argent, combats entre joueurs, HUD, Profil, notifications, Admin, icônes des produits et badges.
+- **Économie** : prix et production refaits, premier Rebirth estimé à 50 min. Cadeaux selon le niveau. Voir [[Économie et progression]].
+- **Rebirth** : une vraie terre reliée par un pont à chaque fois, quatre constructions et un cristal. Voir [[Rebirth et îles]].
+- **Combat** : épée, esquive, onde, ultime ; Golem en trois phases ; arène entre joueurs. Voir [[Combat et arène entre joueurs]].
+- **Images** : 18 œufs refaits, icônes tirées des vrais modèles, pets exclusifs en 3D. Voir [[Badges et icônes]].
+- **Boutique** : cinq packs de pièces créés sur Roblox avec icônes et textes en deux langues, cinq badges.
+- **Interface** : événement déplacé en haut à gauche, Profil, notifications et Admin refaits.
+- **Règle Roblox (v54)** : packs de pièces bloqués dans les pays où le hasard payant est restreint, chances des œufs plus précises.
+- **Vérifié en jeu** : parcours d'un nouveau joueur, Rebirth réel, Golem, manche à deux joueurs simulés, reçu rejoué sans effet, pays restreint simulé, anglais et français, 1080p et iPhone 13 simulé. Console propre.
+- **Non testé** : vrai achat, vrai DataStore, vrais joueurs, vrai téléphone, attribution réelle des badges.
+
 > [!success] Prochaine étape probable
-> Publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique, notifications. Voir [[Reste à faire]].
+> Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

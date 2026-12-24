@@ -1,12 +1,33 @@
 ---
 tags: [systeme, rebirth, iles]
-updated: 2026-12-22
+updated: 2026-12-24
 ---
-# Rebirth et îles débloquables (v39)
+# Rebirth et îles débloquables
 
 Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style brique]], [[Plateformes de construction]].
 
-## Principe (choix validés le 22 déc. 2026)
+## Version actuelle (v50) : chaque Rebirth agrandit l'île
+> [!important] Remplace le principe v39 ci-dessous
+> Avant, une petite île à droite changeait seulement d'apparence. Maintenant, chaque Rebirth **ajoute une vraie terre** reliée par un pont, où l'on marche, construit et récolte.
+
+| Rebirth | Terre gagnée | Prix du Rebirth | Construction exigée |
+|---|---|---|---|
+| 1 | Mines | 2,5M | Statue du Gardien |
+| 2 | Chimique | 65M | dernière des Mines |
+| 3 | Énergie | 700M | dernière de la terre Chimique |
+| 4 | Stellaire | 3,5B | dernière de la terre d'Énergie |
+| 5 | Fusion | 18B | dernière de la terre Stellaire |
+| 6 | Légendaire | 85B | dernière de la terre de Fusion |
+| 7 et plus | bonus seulement | 550B, puis x1,35 | dernière de la terre Légendaire |
+
+- Les terres font le tour de l'île et restent **pour toujours**. Chacune a 4 constructions à racheter et un cristal à récolter toutes les 5 minutes.
+- Bonus : +50 % de revenus par Rebirth, plus celui de la terre la plus avancée (+5 à +30 %).
+- Le « style » (couleurs d'une terre sur l'île principale) est seulement décoratif.
+- Scripts : `RebirthConfig`, `World.Lands`, `World.LandMachines`, `Systems.LandService`, `Controllers.LandsController`.
+- Vérifié le 24 déc. : Rebirth réel au clic, argent remis à 50, terre ajoutée, badge mérité, console propre.
+- Voir [[Économie et progression]].
+
+## Historique : principe v39 (22 déc. 2026)
 - **Le tycoon change d'île** : chaque joueur garde son plot ; l'île choisie l'habille (terrain, îlot, monument, accessoires des machines) et donne son propre bonus. « Voyager » = installer son tycoon sur cette île, sans remise à zéro.
 - **Condition** : avoir construit la **Statue du Gardien** et payer **500K**, doublé à chaque Rebirth (500K, 1M, 2M…).
 - **Bonus** : +50 % de revenus par Rebirth, pour toujours (x1,5, x2, x2,5…), multiplié par le bonus de l'île active.

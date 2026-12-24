@@ -1,10 +1,15 @@
 ---
 tags: [systeme, admin, securite]
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 # Panneau Admin
 
 Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**.
+
+## Apparence (v52)
+- Style nuit et violet : navigation à icônes, contour doré sur la page ouverte, tuiles de statistiques, icônes des vraies constructions et des événements.
+- Tableau de bord : raccourcis « Tous au Hub », « Double Monnaie », « Golem », « Tout arrêter ».
+- Les huit pages ont été revues à l'écran en 1080p ; le tableau de bord aussi sur iPhone 13 simulé. Actions et sécurité inchangées.
 
 ## Sécurité (côté serveur)
 - Une seule remote `AdminAction` (RemoteFunction), gérée par `AdminService`.

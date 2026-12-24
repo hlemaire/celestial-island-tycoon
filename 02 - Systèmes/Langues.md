@@ -36,7 +36,7 @@ La traduction automatique de Roblox suit la langue du compte, qu'un script ne pe
 |---|---|---|
 | `#` | un nombre (12, 1.5K, 0:45) | `["Niveau #"] = "Level #"` |
 | `#1`, `#2` | nombres dans un autre ordre | |
-| `{1}` | morceau variable, traduit lui aussi | `["{1} construit !"] = "{1} built!"` |
+| `{1}` | morceau variable, traduit lui aussi | `["{1} en place !"] = "{1} built!"` |
 | `{1!}` | morceau gardé tel quel (nom de joueur) | `["{1} (vous)"] = "{1!} (you)"` |
 
 - Les textes assemblés avec un retour à la ligne, « • », « · » ou plusieurs espaces sont traduits morceau par morceau.
@@ -44,6 +44,9 @@ La traduction automatique de Roblox suit la langue du compte, qu'un script ne pe
 - Texte utilisé dans un calcul ou une recherche côté client : `Locale.T(texte)`. La recherche de pets accepte les deux langues.
 - Tester l'anglais sur un compte français : attribut `TestLocale` = `en-us` sur `ReplicatedFirst.Locale` (Studio seulement). Le retirer ensuite.
 - Le tchat de Roblox n'est jamais traduit par le jeu.
+
+## Suivi
+- 24 déc. (v53) : environ 170 textes ajoutés pour les terres, le combat, l'arène, les packs de pièces, les badges, le Profil et l'Admin. Plus aucun texte manquant dans les fenêtres ouvertes.
 
 ## Points ouverts
 - Le logo de l'écran de chargement est une image avec « ÎLES CÉLESTES TYCOON » : il reste en français dans les deux langues. Voir [[Reste à faire]].

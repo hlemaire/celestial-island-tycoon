@@ -1,6 +1,6 @@
 ---
 tags: [systeme, evenements, potions]
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 # Événements et potions
 
@@ -14,20 +14,20 @@ Les 5 événements ont été refaits et se règlent depuis le [[Panneau Admin]].
 | Double Monnaie | 15 min | ×2 à ×5 | symbole doré, onde sur les îles, halo des machines |
 | Chance Divine | 10 min | ×1,5 à ×10 (défaut ×3) | colonne violette, œuf géant, runes |
 | Pluie de Pièces | 3 min | rythme, nombre, valeur | ciel doré, 3 valeurs de pièces, bilan |
-| Golem des Nuages | 15 min | PV (0 = auto), récompenses | portail, 4 attaques à esquiver, coffres |
+| Golem des Nuages | 15 min | PV (0 = auto), récompenses | portail, 3 phases, 6 attaques à esquiver, coffres |
 | Festival des Lanternes | 20 min | bonus (défaut +50 %), feux, intensité | nuit, lanternes, feux d'artifice |
 
 - **Incompatibles** : le Golem avec la Pluie de Pièces et le Festival.
 - Serveur : `EventService`, `Events.Boss`, `Events.CoinRain`. Client : `EventFX.*` et `EventController`.
 - Ajouter un événement : une entrée dans `EventConfig`, un module serveur facultatif et un module d'effets.
-- Le combat a lieu dans l'[[Arène Céleste]] (plus au hub), avec une attaque à la souris, au tactile et à la manette (seule la souris est testée).
+- Le combat a lieu dans l'[[Arène Céleste]] (plus au hub), à l'épée. Règles et touches : [[Combat et arène entre joueurs]].
 - Vaincu : coffres et récompense selon les dégâts. Sinon, il s'enfuit.
 - Vérifié : retour exact à la normale après arrêt, refus d'un non-admin, 60 images/s avec trois événements.
 
 ## Rotation automatique (v46)
 - Premier événement 4 min après l'ouverture du serveur, puis toutes les 12 min.
 - Ordre : Pluie de Pièces (2 min), Double Monnaie (5 min), Golem (8 min), Chance Divine (5 min), Festival (8 min).
-- Le prochain événement et son compte à rebours s'affichent en bas à gauche.
+- Le prochain événement et son compte à rebours s'affichent en haut à gauche, à l'écart du menu (v51).
 - Un événement déjà en cours repousse la rotation d'une minute.
 - À couper dans le [[Panneau Admin]] : « Événements automatiques ».
 

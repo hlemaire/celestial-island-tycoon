@@ -7,12 +7,12 @@ updated: 2026-12-24
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 49** (24 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 54** (24 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]] · [[Audit technique]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
@@ -40,5 +40,8 @@ updated: 2026-12-24
 | Anti-triche et optimisation (v43) | ✅ Étape 5 faite, à tester à plusieurs et sur téléphone |
 | Pass permanents, cadeaux, quêtes, guide de départ, événements automatiques, classement mondial (v46) | ✅ Terminé ; pass et Pack de départ créés et reliés (v47), vrai achat non testé |
 | Anglais par défaut, français avec le drapeau du menu (v49) | ✅ Terminé, vu sur ordinateur et iPhone simulé ; logo encore en français |
-| Notifications (style) | ⏳ Ancien style, emojis retirés |
+| Économie ralentie, cadeaux selon le niveau (v50) | ✅ Terminé, à confirmer avec de vraies parties |
+| Terres de Rebirth, combat à l'épée, arène entre joueurs (v50 à v52) | ✅ Terminé, à tester à plusieurs |
+| Œufs, icônes, Profil, notifications, Admin refaits (v51, v52) | ✅ Terminé |
+| Packs de pièces et 5 badges (v52) | ✅ Créés sur Roblox, actifs après publication |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |
