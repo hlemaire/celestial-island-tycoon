@@ -208,5 +208,10 @@ Demande : progression trop rapide (Rebirth en 5 minutes), cadeaux mal dosés, Re
 - **Vérifié en jeu** : parcours d'un nouveau joueur, Rebirth réel, Golem, manche à deux joueurs simulés, reçu rejoué sans effet, pays restreint simulé, anglais et français, 1080p et iPhone 13 simulé. Console propre.
 - **Non testé** : vrai achat, vrai DataStore, vrais joueurs, vrai téléphone, attribution réelle des badges.
 
+## 24 déc. 2026 : récompenses du Golem (v55)
+- Fenêtre « VICTOIRE ! » : vraie pile de pièces, fioles plus grandes et vrai œuf Lagon en 3D qui bouge, à la place des anciens dessins.
+- Le compteur « COMBO » ne reste plus affiché si un dernier coup touche après la fin du combat.
+- Vérifié en battant le Golem en jeu, console propre.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
