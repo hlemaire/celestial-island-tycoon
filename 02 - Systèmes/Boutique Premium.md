@@ -46,6 +46,9 @@ Onglet « Pièces », ouvert par le « + » de la barre d'argent. Le montant sui
 > [!warning] Hasard payant
 > Les pièces ouvrent des œufs au hasard : pour Roblox, ces œufs deviennent du hasard payant. Dans les pays où c'est restreint, les packs de pièces sont donc **bloqués** (v54) et les œufs s'ouvrent avec les pièces gagnées en jouant. Garder `Random = true` sur ces cinq produits.
 
+### Tours de roue (v66)
+Trois produits prévus à 29, 119 et 199 Robux, vendus dans Cadeaux > Roue. Pas encore créés sur Roblox : la fenêtre affiche « Bientôt ». Voir [[Roue de la chance]].
+
 ### Noms et icônes sur Roblox
 Noms et descriptions en anglais (langue source du jeu) et en français sur Roblox depuis le 24 déc. 2026. Les textes dans le jeu suivent [[Langues]].
 

@@ -7,12 +7,12 @@ updated: 2026-12-24
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 60** (24 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 66** (24 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]] · [[Audit technique]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
@@ -45,4 +45,5 @@ updated: 2026-12-24
 | Œufs, icônes, Profil, notifications, Admin refaits (v51, v52) | ✅ Terminé |
 | Packs de pièces et 5 badges (v52) | ✅ Créés sur Roblox, actifs après publication |
 | Niche, palais, gardien, maison du jardinier, extension Nord et pièces en 3D (v60) | ✅ Terminé |
+| Fontaines refaites, roue de la chance et Kitsune Céleste (v66) | ✅ Terminé ; 3 produits « tours de roue » à créer sur Roblox |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

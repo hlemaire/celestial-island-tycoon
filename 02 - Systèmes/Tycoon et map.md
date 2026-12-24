@@ -43,3 +43,11 @@ Retour à [[00 - Accueil]].
 
 > [!question] Non traité
 > Cristaux sous les îles (supposés voulus). Plots 2 à 8 contrôlés seulement par audit en code.
+
+## Fontaines (v66)
+Refaites à la demande de l'utilisateur, dans `Server.World.Fountains` :
+- **Hub** (`Sky`) : une petite île volante verse ses cascades dans une vasque, entourée de baleines et de lanternes.
+- **Fontaine Étoilée** à acheter (`Star`) : bassin en étoile, carpes, cristaux, croissant et grande étoile dorée.
+- **Jardin** (`Lotus`) : petit bassin avec un lotus rose, dans le jardin à acheter et la zone Jardins.
+
+Prix, bonus et emplacements inchangés. Les icônes des menus montrent les nouveaux modèles. Le jardin à acheter ne passe plus par la « finition » automatique de `Machines`, qui le rendait gris.

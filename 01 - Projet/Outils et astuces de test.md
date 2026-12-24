@@ -7,7 +7,7 @@ updated: 2026-12-24
 Retour à [[00 - Accueil]].
 
 ## Studio MCP
-- Studio de travail : le `studio_id` change à chaque ouverture (dernier : `26767383-88fc-4975-938a-c7b02fcb3f3d`). Toujours le revérifier avec `list_roblox_studios`.
+- Studio de travail : le `studio_id` change à chaque ouverture (dernier : `b879ac14-ca62-4d52-b58e-a039de0fe3cd`). Toujours le revérifier avec `list_roblox_studios`.
 - `execute_luau` exige `datamodel_type` (Edit / Client / Server).
 - `screen_capture` peut rendre la 3D en blanc (ViewportFrame compris) : se rabattre sur des mesures numériques.
 - **Éditer un script** : `execute_luau` en datamodel *Edit*, avec `ScriptEditorService:UpdateSourceAsync(inst, function() return src end)`. Utiliser un helper `rep(ancien, nouveau)` basé sur `string.find(..., 1, true)` avec des `assert`, puis `assert(loadstring(src))` avant d'écrire.

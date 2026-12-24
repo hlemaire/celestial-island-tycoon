@@ -219,5 +219,13 @@ Demande : les maisons des pets, l'île du fond (statue, temple) et les pièces d
 - Trois vraies pièces sculptées pour la Pluie de Pièces, réutilisées à la collecte et dans le décor.
 - Prix, bonus et emplacements inchangés. Vérifié en jeu, console propre. Voir [[Bâtiments des pets]].
 
+## 24 déc. 2026 : fontaines et roue de la chance (v66)
+Demande : retravailler les fontaines, ajouter une roue aléatoire avec un tour gratuit, un œuf payant et un pet spécial très rares, et des tours en Robux.
+- Trois fontaines refaites (hub, Fontaine Étoilée, jardins). Le jardin à acheter a retrouvé ses couleurs. Voir [[Tycoon et map]].
+- Onglet « Roue » dans Cadeaux : 12 lots, chances affichées, tirage par le serveur, tour gratuit toutes les 24 h. Voir [[Roue de la chance]].
+- Nouveau pet Kitsune Céleste, 0,2 % à la roue.
+- Vérifié en jeu en français et en anglais, achats simulés, console propre.
+- Reste : créer les trois produits « tours de roue » sur Roblox.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

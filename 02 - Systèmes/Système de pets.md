@@ -1,6 +1,6 @@
 ---
 tags: [systeme, pets]
-updated: 2026-12-21
+updated: 2026-12-24
 ---
 # Système de pets
 
@@ -12,6 +12,8 @@ Retour à [[00 - Accueil]] · voir aussi [[Système d'œufs]], [[Interface style
 | Commun | Renard, Chien, Panda, Poussin, Lapin, Abeille |
 | Rare | Grenouille, Requin, Axolotl, Hibou, Mouton, Golem de pierre |
 | Épique | Dragon de feu, Dragon de glace, Chauve-souris magique, Lion solaire, Phénix, Dragon électrique |
+
+Pets exclusifs, hors Collection : cinq dans la [[Boutique Premium]] et le Kitsune Céleste, à gagner seulement à la [[Roue de la chance]] (v66).
 
 Chaque pet a son propre modèle 3D (pas de recoloration), des yeux qui clignent, une animation d'attente, de déplacement, de flottement et d'équipement, et des effets adaptés.
 

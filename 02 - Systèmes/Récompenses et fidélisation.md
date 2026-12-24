@@ -24,6 +24,7 @@ Cinq étapes, validées par le serveur d'après l'état réel du profil :
 Bouton à droite de la barre d'argent, avec le nombre de récompenses prêtes.
 
 - **Du jour** : cycle de 7 cadeaux. Un jour manqué ne fait rien perdre. Changement à minuit UTC.
+- **Roue** : un tour gratuit toutes les 24 h, puis des tours en Robux (v66). Voir [[Roue de la chance]].
 - **Temps de jeu** : 5, 10, 20, 30, 45 et 60 minutes, remis à zéro chaque jour.
 - **Quêtes** : 3 par jour tirées parmi 6, plus un Œuf Lagon quand les trois sont finies.
 - **Collection** : paliers à 3, 6, 10, 14 et 18 espèces, pour +5, +5, +10, +10 et +20 % de production permanente. Les pets de la boutique ne comptent pas.
