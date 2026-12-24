@@ -225,7 +225,12 @@ Demande : retravailler les fontaines, ajouter une roue aléatoire avec un tour g
 - Onglet « Roue » dans Cadeaux : 12 lots, chances affichées, tirage par le serveur, tour gratuit toutes les 24 h. Voir [[Roue de la chance]].
 - Nouveau pet Kitsune Céleste, 0,2 % à la roue.
 - Vérifié en jeu en français et en anglais, achats simulés, console propre.
-- Reste : créer les trois produits « tours de roue » sur Roblox.
+
+## 24 déc. 2026 : tours de roue en vente (v68)
+- Trois produits créés sur Roblox (29, 119 et 199 Robux), avec icônes et textes en deux langues, puis reliés à la roue.
+- Correction : la roue redemande les prix et la région à chaque ouverture de l'onglet, et plus seulement la première fois.
+- Vérifié en jeu : prix affichés, 16 tours crédités par achats simulés, reçu rejoué sans effet, pays restreint simulé, console propre.
+- Non testé : vrai achat. Voir [[Roue de la chance]].
 
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

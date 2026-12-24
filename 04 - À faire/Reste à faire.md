@@ -7,7 +7,7 @@ updated: 2026-12-24
 Retour à [[00 - Accueil]].
 
 ## Avant de publier : à faire par toi
-- [ ] **Tours de roue** : créer les trois produits (29, 119 et 199 Robux) et reporter leurs identifiants. L'assistant peut le faire après accord, voir [[Roue de la chance]].
+- [x] **Tours de roue** : trois produits créés et reliés (v68, voir [[Roue de la chance]]).
 - [ ] **Questionnaire de contenu** : déclarer le hasard payant (Œuf Stellaire, Pack Premium, x2 Chance, tours de roue, et les œufs, car les pièces s'achètent en Robux). Déclarer aussi les combats à l'épée, sans sang.
 - [ ] **Joueurs max = 8** dans les paramètres du lieu.
 - [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.

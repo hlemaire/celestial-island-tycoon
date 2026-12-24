@@ -35,11 +35,15 @@ Retour à [[00 - Accueil]]. Créée en **v66** à la demande de l'utilisateur. V
 - Les deux lots rares sont annoncés à tout le serveur.
 
 ## Tours vendus (`PremiumConfig`, onglet `Wheel`)
-| Produit | Prix prévu (Robux) | ProductId |
-|---|---|---|
-| Tour1 : 1 tour | 29 | 0 (à créer) |
-| Tour5 : 5 tours | 119 | 0 (à créer) |
-| Tour10 : 10 tours | 199 | 0 (à créer) |
+Créés sur Roblox le 24 déc. 2026 (v68), avec icônes et textes en anglais et en français.
+
+| Produit | Sur Roblox | Prix (Robux) | ProductId | Icône |
+|---|---|---|---|---|
+| Tour1 : 1 tour | 1 Wheel Spin | 29 | 3751453977 | ![[Product_Spin1.png\|60]] |
+| Tour5 : 5 tours | 5 Wheel Spins | 119 | 3751454109 | ![[Product_Spin5.png\|60]] |
+| Tour10 : 10 tours | 10 Wheel Spins | 199 | 3751454131 | ![[Product_Spin10.png\|60]] |
+
+Les descriptions renvoient aux chances affichées dans le jeu : rien à corriger sur Roblox si les chances changent.
 
 > [!warning] Hasard payant
 > Garder `Random = true` : les tours sont bloqués dans les pays où le hasard payant est restreint. Le tour gratuit y reste disponible. À déclarer dans le questionnaire de contenu.
@@ -61,5 +65,6 @@ Renard des neiges à neuf queues, croissant d'or et feux follets. +200 % monnaie
 ## Vérifié en jeu
 - Tour gratuit, attente de 24 h, tours en réserve, les 12 lots, 200 000 tirages conformes aux chances.
 - Achats simulés, reçu rejoué sans effet, inventaire plein, lot gardé après reconnexion.
+- Pays restreint simulé : boutons d'achat gris « Indisponible », achat bloqué par le serveur, tour gratuit toujours possible. Prix et région redemandés à chaque ouverture de l'onglet (v68).
 - Français et anglais, taille téléphone simulée, 60 images par seconde, console propre.
 - Non testé : vrai achat, vrai téléphone, vrai DataStore.
