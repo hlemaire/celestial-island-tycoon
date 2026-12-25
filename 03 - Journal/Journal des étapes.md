@@ -267,5 +267,13 @@ Audit, île de départ, sons, sprint, paramètres et crédits, pouvoirs Super Ad
 - Trouvé, non corrigé : pas de bouton pour quitter l'Arène sur téléphone.
 - Non testé : écoute des sons, vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs. Voir [[Page Roblox et réglages]].
 
+## 25 décembre 2026 : HUD mobile, map et relecture avant sortie (v101)
+Demande : préparer le jeu comme s'il sortait juste après, avec un très beau HUD sur téléphone, après recherches, et un contrôle de toute la map.
+- **HUD mobile** refait, bouton « Quitter » en combat. Voir [[Interface style brique]].
+- **Map** contrôlée en entier et corrigée. Voir [[Monde et zones]].
+- **Arène** : la caméra ne se bloque plus dans la porte à l'arrivée.
+- Vérifié en jeu : téléphone simulé (Galaxy A16, en anglais), tablette simulée, ordinateur ; 14 fenêtres sans texte coupé, achat d’une foreuse, éclosion, Golem, bouton « Quitter » (retour sur l’île), prix des 15 produits. 60 images par seconde sur ordinateur, console sans erreur du jeu.
+- Non testé : écoute des sons, vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs. Voir [[Page Roblox et réglages]].
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

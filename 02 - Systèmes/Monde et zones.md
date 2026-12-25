@@ -56,5 +56,15 @@ L'assemblage est fait par `Server.Systems.WorldService`.
 ## Pancartes (v35)
 Le bout des pancartes est une vraie pointe de flèche alignée avec la planche, dans le modèle commun à toutes.
 
+## Contrôle complet de la map (v101)
+Tour de toute la map à la caméra : hub, 4 zones et entrée de l'Arène, îlots relais, ponts, île vide, île complète (44 constructions) et les 6 terres.
+- **Scintillements** : `settle` dans `Build.Part` décale les surfaces superposées (527 cas ramenés à 61).
+- **Nuages** : refaits en boules qui se chevauchent, avec une mer de nuages jusqu'à l'horizon (`buildSky`) et des nuages au pied des piliers de pont.
+- **Cascades** : le bas se fond dans la brume au lieu de s'arrêter net (`WaterFade`).
+- **Musée** : les pets sont posés sur leur socle (ils flottaient).
+- **Pancartes du hub** : poteau plus haut, flèches espacées, elles ne se chevauchent plus.
+- **Plantes** : `tidyPlants` déplace ou retire celles qui poussaient sur les pavés ; rochers retirés de l'allée Est.
+- **Arène** : arrivée avancée de 10 studs (`IslandService`), car la caméra de combat finissait dans un pilier de la porte.
+
 ## Performance
 Environ 30 000 pièces après la v36, 60 images/s sur le PC de test. Une île complète en ajoute 2 300 à 2 800 (mesure v22). À essayer sur téléphone avant publication.

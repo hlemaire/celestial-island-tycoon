@@ -9,7 +9,7 @@ Retour à [[00 - Accueil]].
 ## Avant de publier : à faire par toi
 - [x] **Tours de roue** : trois produits créés et reliés (v68, voir [[Roue de la chance]]).
 - [ ] **Questionnaire de contenu** : déclarer le hasard payant (Œuf Stellaire, Pack Premium, x2 Chance, tours de roue, et les œufs, car les pièces s'achètent en Robux). Déclarer aussi les combats à l'épée, sans sang.
-- [ ] **Joueurs max = 8** dans les paramètres du lieu.
+- [x] **Joueurs max = 8** dans les paramètres du lieu (voir [[Page Roblox et réglages]]).
 - [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
 - [ ] Une partie à deux vrais joueurs : arène, Golem, duo.
@@ -27,6 +27,7 @@ Retour à [[00 - Accueil]].
 - [ ] Musique d'ambiance avec bouton muet.
 
 ## Interface
+- [x] **HUD mobile** refait et bouton « Quitter » en combat (v101, voir [[Interface style brique]]).
 - [x] HUD replacé sur les bords et menu **Admin** redessiné avec don de Rebirths (v80, voir [[Panneau Admin]]).
 - [x] Fenêtre **Cadeaux** redessinée, roue à droite, bouton cadeau sans texte (v73, voir [[Interface style brique]]).
 - [x] Menus **Améliorations**, **Duo** et **Îles** refaits (v7, voir [[Interface style brique]]).
@@ -52,7 +53,7 @@ Retour à [[00 - Accueil]].
 - [x] Refus d'accès admin pour un joueur normal (testé via `DevTools AdminAs`).
 - [ ] Admin avec 2 vrais joueurs : expulser, bannir, amener, donner des Rebirths, rang Modérateur.
 - [x] Sauvegardes (v42, magasin de test Studio) : sauvegardes groupées, 2 pannes puis réussite, NaN refusé, profil corrompu corrigé, pet inconnu conservé à part, verrou rendu au départ et si départ pendant le chargement, reconnexion pendant la sauvegarde de départ sans perte.
-- [ ] **Joueurs max = 8** dans Paramètres du jeu > Lieux (à faire par vous ; aujourd'hui 12 pour 8 îles).
+- [x] **Joueurs max = 8** dans Paramètres du jeu > Lieux.
 - [ ] Vrai DataStore après publication (activer l'accès aux API) : quota, verrou entre 2 serveurs, reçu Robux rejoué.
 - [ ] Menu Constructions à l'échelle téléphone (Admin : tableau de bord vu sur iPhone 13 simulé, v53).
 - [ ] Vérifier : bouton « Y aller », fumée de cheminée, invites sur mobile, fondu du chargement, étiquettes d'œufs.
@@ -72,7 +73,7 @@ Retour à [[00 - Accueil]].
 ## Sauvegarde et publication
 - [ ] Publier le jeu et activer « Autoriser l'accès Studio aux services API ».
 - [ ] Tester le **vrai DataStore** (pets, niveaux, favoris, équipés après reconnexion).
-- [ ] Régler le maximum de joueurs à 8.
+- [x] Régler le maximum de joueurs à 8.
 - [ ] Activer `Players.BanningEnabled` (propriétés de Players) pour que « Bannir » fonctionne.
 - [ ] Vérifier les DataStores admin (`IlesCelestes_AdminRoles_v1`, `IlesCelestes_AdminLog_v1`) une fois l'accès API activé.
 

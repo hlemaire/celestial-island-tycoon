@@ -52,6 +52,20 @@ Même `UI.BrickWindow`, en plus grand, avec un `UIScale` d'apparition par page.
 > [!success] Notifications refaites (v52)
 > Voir plus bas.
 
+## HUD mobile (v101, 25 déc.)
+Demande : une très belle interface pour les joueurs sur téléphone, après recherches. Remplace la colonne « Téléphone et tablette » de la v80 ci-dessous. L'ordinateur ne change pas.
+
+- **Haut centre** : argent, cadeau, Rebirth et niveau sur une seule ligne, dans la barre de Roblox.
+- **Haut gauche** : 6 tuiles en 3 x 2 (Boutique, Gestion, Progression, Social, Options, Langue), plus la tuile Admin pour les administrateurs.
+- **Haut droite** : événement en cours ou prochain, avec « Y aller ».
+- **Bas centre** : guide de départ. Le joystick et le bouton de saut restent libres.
+- **Combat** : épée, esquive, onde et ultime en arc autour du bouton de saut, vie et énergie en bas au centre, bouton rouge **Quitter** en haut à gauche (`LeaveFight` dans `PvpController`) qui ramène sur l'île.
+- **Fenêtres** : plus grandes, petits textes agrandis de 30 %, noms des badges du Profil sur deux lignes.
+- **Éclosion** : les rayons vont jusqu'aux bords sur les écrans à encoche (`OverlayGui.ClipToDeviceSafeArea = false`). Roblox étend déjà seul les voiles unis : ne pas ajouter de bandes.
+- Règle retenue : zones à toucher d'au moins 44 px.
+- `UI.Components` : `UI.IsTouch()`, `UI.JumpSpot()`, `UI.OnJumpMoved(fn)`, `UI.TouchFit`, `UI.TouchArea`.
+- Sources : [Roblox, position et taille](https://create.roblox.com/docs/ui/position-and-size), [Roblox, design adaptatif](https://create.roblox.com/docs/production/publishing/adaptive-design), [Fortnite, conception mobile](https://dev.epicgames.com/documentation/fortnite/designing-for-mobile-in-fortnite).
+
 ## HUD actuel (v80, 25 déc.)
 Demande : placer les boutons comme dans les tycoons récents, pour avoir un grand espace de jeu. Remplace les positions de la v41 ci-dessous.
 
