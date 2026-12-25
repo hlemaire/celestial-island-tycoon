@@ -27,6 +27,7 @@ Retour à [[00 - Accueil]].
 - [ ] Musique d'ambiance avec bouton muet.
 
 ## Interface
+- [x] HUD replacé sur les bords et menu **Admin** redessiné avec don de Rebirths (v80, voir [[Panneau Admin]]).
 - [x] Fenêtre **Cadeaux** redessinée, roue à droite, bouton cadeau sans texte (v73, voir [[Interface style brique]]).
 - [x] Menus **Améliorations**, **Duo** et **Îles** refaits (v7, voir [[Interface style brique]]).
 - [x] Menu **Constructions** et **panneau Admin** refaits (v8, voir [[Panneau Admin]]).
@@ -49,7 +50,7 @@ Retour à [[00 - Accueil]].
 - [ ] Menus Améliorations / Duo / Îles sur un vrai téléphone (échelle 0,6 calculée, pas vue à l'écran).
 - [ ] Équilibrage des améliorations à niveaux (`UpgradeConfig` : bonus par niveau et prix) après quelques parties.
 - [x] Refus d'accès admin pour un joueur normal (testé via `DevTools AdminAs`).
-- [ ] Admin avec 2 vrais joueurs : expulser, bannir, amener, rang Modérateur.
+- [ ] Admin avec 2 vrais joueurs : expulser, bannir, amener, donner des Rebirths, rang Modérateur.
 - [x] Sauvegardes (v42, magasin de test Studio) : sauvegardes groupées, 2 pannes puis réussite, NaN refusé, profil corrompu corrigé, pet inconnu conservé à part, verrou rendu au départ et si départ pendant le chargement, reconnexion pendant la sauvegarde de départ sans perte.
 - [ ] **Joueurs max = 8** dans Paramètres du jeu > Lieux (à faire par vous ; aujourd'hui 12 pour 8 îles).
 - [ ] Vrai DataStore après publication (activer l'accès aux API) : quota, verrou entre 2 serveurs, reçu Robux rejoué.

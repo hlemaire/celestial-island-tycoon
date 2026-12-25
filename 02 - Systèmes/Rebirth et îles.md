@@ -1,6 +1,6 @@
 ---
 tags: [systeme, rebirth, iles]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Rebirth et îles débloquables
 
@@ -24,6 +24,7 @@ Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style briq
 - Bonus : +50 % de revenus par Rebirth, plus celui de la terre la plus avancée (+5 à +30 %).
 - Le « style » (couleurs d'une terre sur l'île principale) est seulement décoratif.
 - Scripts : `RebirthConfig`, `World.Lands`, `World.LandMachines`, `Systems.LandService`, `Controllers.LandsController`.
+- Un administrateur peut donner, retirer ou fixer les Rebirths d'un joueur (v80, voir [[Panneau Admin]]).
 - Vérifié le 24 déc. : Rebirth réel au clic, argent remis à 50, terre ajoutée, badge mérité, console propre.
 - Voir [[Économie et progression]].
 

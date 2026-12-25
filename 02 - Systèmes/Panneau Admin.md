@@ -1,12 +1,26 @@
 ---
 tags: [systeme, admin, securite]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Panneau Admin
 
 Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**.
 
-## Apparence (v52)
+## Rebirths (v80, 25 déc.)
+Page **Joueurs**, carte violette « Rebirth » de la fiche du joueur.
+- **Donner**, **Retirer** ou **Définir** le nombre tapé dans la case, ou boutons rapides +1, +5, +10 et +50.
+- La carte montre le nombre actuel, le multiplicateur de revenus et les terres gagnées.
+- Retirer et Définir demandent une confirmation : le joueur perd les terres au-dessus de son nouveau nombre, avec leurs constructions.
+- Donner ne remet rien à zéro : argent et constructions restent, les terres gagnées apparaissent tout de suite.
+- Limites : 9999 Rebirths donnés au maximum ; en jouant, le plafond reste 99. Nombres entiers seulement.
+- Rang Administrateur, joueur connecté seulement. Le joueur est prévenu et l'action va dans l'historique.
+- Serveur : `ACTIONS.Rebirths` dans `AdminService`, puis `RebirthService.SetCount`.
+
+## Apparence (v80)
+- Même style que la fenêtre Cadeaux : ruban doré « ADMINISTRATION », bouclier, violet et bleu nuit, page ouverte en doré. Briques communes dans `UI.Look`.
+- Les actions existantes, les rangs et la sécurité n'ont pas changé.
+
+## Apparence (v52), remplacée
 - Style nuit et violet : navigation à icônes, contour doré sur la page ouverte, tuiles de statistiques, icônes des vraies constructions et des événements.
 - Tableau de bord : raccourcis « Tous au Hub », « Double Monnaie », « Golem », « Tout arrêter ».
 - Les huit pages ont été revues à l'écran en 1080p ; le tableau de bord aussi sur iPhone 13 simulé. Actions et sécurité inchangées.
@@ -43,7 +57,7 @@ Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**
 
 ## Pages
 - **Tableau de bord** : joueurs, constructions, événements actifs, infos serveur, dernières actions, raccourcis, historique complet.
-- **Joueurs** : recherche, fiche (avatar, Name, DisplayName, UserId, argent, niveau, île, statut), aller vers, amener, soigner, tuer, expulser, bannir, niveau, réinitialiser. Compte hors ligne par UserId (lecture seule + bannir/débannir).
+- **Joueurs** : recherche, fiche (avatar, Name, DisplayName, UserId, argent, niveau, île, statut), aller vers, amener, soigner, tuer, expulser, bannir, niveau, Rebirths, réinitialiser. Compte hors ligne par UserId (lecture seule + bannir/débannir).
 - **Économie** : +1K à +100M, montant libre (2500, 15K, 3M), donner, retirer, définir, réinitialiser, à tous, bonus de revenus ×1 à ×10 pendant 1 à 240 min.
 - **Pets** : grille des 18 vrais pets, filtre de rareté, niveau 1-30, quantité 1-20, inventaire avec niveau et retrait.
 - **Constructions** : donner / retirer chaque objet (prérequis et dépendants gérés), tout débloquer, réinitialiser, niveaux des 3 améliorations.

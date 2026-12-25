@@ -52,7 +52,25 @@ Même `UI.BrickWindow`, en plus grand, avec un `UIScale` d'apparition par page.
 > [!success] Notifications refaites (v52)
 > Voir plus bas.
 
-## HUD épuré (v41, 22 déc.)
+## HUD actuel (v80, 25 déc.)
+Demande : placer les boutons comme dans les tycoons récents, pour avoir un grand espace de jeu. Remplace les positions de la v41 ci-dessous.
+
+| Élément | Ordinateur | Téléphone et tablette |
+|---|---|---|
+| Argent, cadeau, Rebirth et niveau | bas gauche | haut centre |
+| 4 menus, puis Admin et langue en petit | colonne à gauche, sans fond | carré de 2 x 2 en haut à gauche |
+| Événement en cours ou prochain | bas droite | haut droite (tablette : à côté des menus) |
+| Boosts | juste au-dessus de l'événement | sous l'événement |
+| Guide de départ | haut centre | bas centre, entre joystick et saut |
+
+- Le centre et le bas au milieu restent vides. Observé dans Steal a Brainrot, Steal an Egg, Grow a Garden et Cash Tycoon : petites icônes à gauche à mi-hauteur, argent en petit, minuteurs dans un coin.
+- **En combat** : la ligne de progression et l'événement disparaissent ; sur téléphone, l'argent et les menus aussi.
+- **Fenêtre ouverte au tactile** : argent, menus et événements se cachent, et la fenêtre prend presque tout l'écran. Tout revient à la fermeture.
+- `HudController` place tout (`fitSide`, `placeWallet`, `applyVisibility`). Un autre script suit la disposition avec `ctx.OnHudLayout(fn)`, `ctx.TopY()` et `ctx.CornerHeight`.
+- `UI.Components` : `UI.SideSpace()` (place réservée aux menus), `UI.WindowMargin()` (marge en hauteur) et l'événement `UI.WindowsChanged`.
+- `UI.Look` : briques visuelles communes aux fenêtres Cadeaux et Administration (avant sous `RewardsController`).
+
+## HUD épuré (v41, 22 déc.), positions remplacées en v80
 `HudController` réécrit. Le HUD permanent ne garde que :
 - **Barre de ressources** (haut centre, `TopBar`) : argent, revenus/s de sa propre île (attribut `Income` du plot), bouton vert « + » qui ouvre la boutique Robux. Pas de gemmes ni de monnaie premium : elles n'existent pas dans le jeu.
 - **Barre latérale** (`SideButtons`) : 4 tuiles violettes avec légende. Chacune ouvre un **sous-menu** (`MenuPopout`, bulle à droite) dont chaque entrée appelle `ctx.Controllers[clé].Toggle()` :
@@ -79,7 +97,7 @@ Nouvelles fenêtres `UI.BrickWindow` :
 ## Refontes du 24 déc. (v51 et v52)
 - **Notifications** (`NotifyController`) : cartes nuit en haut à droite, icône de l'objet concerné, barre de temps, messages identiques regroupés (x2), quatre au maximum.
 - **Profil** (`ProfileController`) : bandeau avec l'image de la terre la plus avancée, avatar, niveau et XP, trois fiches (Mon île, Ma collection, Mes exploits), badges.
-- **Événement à venir ou en cours** : en haut à gauche, à l'écart du menu.
+- **Événement à venir ou en cours** : en haut à gauche (déplacé en v80, voir plus haut).
 - **Médaille Rebirth** : cristal et flèches, à la place du soleil.
 - **Guide de départ** : se cache quand une fenêtre ou un combat occupe l'écran.
 
@@ -91,7 +109,7 @@ Refaite à la demande de l'utilisateur, qui n'aimait pas le fond des cases. Styl
 
 | Module (sous `RewardsController`) | Rôle |
 |---|---|
-| `Look` | Briques visuelles : cases colorées avec rayons de lumière, états prêt / fait / plus tard, boutons, barres, ruban, onglets, fenêtre 1140×612 et petites fenêtres |
+| `UI.Look` (déplacé en v80) | Briques visuelles : cases colorées avec rayons de lumière, états prêt / fait / plus tard, boutons, barres, ruban, onglets, fenêtre 1140×612 et petites fenêtres |
 | `Pages` | Les cinq onglets : Du jour, Temps de jeu, Quêtes, Collection, Amis et codes |
 | `WheelPage` | Le panneau de la roue, à droite |
 

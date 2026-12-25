@@ -241,5 +241,14 @@ Demande : revoir toute la fenêtre Cadeaux, sortir la roue de son onglet pour la
 - Vérifié en jeu : tous les onglets, tour gratuit, tours en réserve, lot rare, achat simulé, pays restreint simulé, accès depuis la boutique, français et anglais, téléphone et tablette simulés. 60 images par seconde, console sans erreur.
 - Non testé : vrai achat, vrai téléphone.
 
+## 25 déc. 2026 : HUD replacé, menu Admin et don de Rebirths (v80)
+Demande : pouvoir donner le nombre de Rebirths voulu à un joueur, revoir le look du menu Admin, comparer avec les tycoons récents et replacer le HUD pour laisser un grand espace de jeu.
+- **HUD** : argent en bas à gauche, menus en colonne sans fond, événement et boosts en bas à droite, centre vide. Au tactile, tout se cache quand une fenêtre est ouverte. Voir [[Interface style brique]].
+- **Admin** : fenêtre au style des Cadeaux, carte « Rebirth » pour donner, retirer ou définir. Voir [[Panneau Admin]].
+- **Fenêtres sur téléphone** : Constructions, Œufs, Pets et les autres sont plus grandes.
+- Corrections : multiplicateur trop long écrit « x409 », annonce du Golem sur une seule ligne.
+- Vérifié en jeu : don, retrait et valeur fixée au clic et au doigt, refus des nombres invalides, français et anglais, ordinateur 1280 x 720 et plus, téléphone et tablette simulés, Golem, manche d'arène, guide de départ, cadeaux et roue. Console sans erreur.
+- Non testé : vrai téléphone, don à un autre joueur réel.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
