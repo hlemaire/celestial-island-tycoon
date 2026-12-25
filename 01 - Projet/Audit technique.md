@@ -58,7 +58,7 @@ Retour à [[00 - Accueil]]. Voir aussi [[Architecture]] et [[Reste à faire]].
 | I2 | Le profil chargé n'est pas contrôlé (argent, XP, objets, statistiques) et `TrySpend` / `AddCash` acceptent NaN. Un argent NaN ferait échouer **toutes** les sauvegardes suivantes. Aucun chemin actuel ne le provoque, mais rien ne l'empêche | `DataService.reconcile`, `AddCash`, `TrySpend` |
 | I3 | Pas de migrations versionnées (version toujours 2) ; les UserId ne sont pas transmis à `UpdateAsync` (suppression automatique RGPD de Roblox) | `DataService` |
 | I4 | La position du personnage n'est pas contrôlée : un tricheur qui se téléporte peut ramasser toutes les pièces de la Pluie, collecter à distance ou frapper le Golem de loin (150 studs autorisés) | `CoinRain`, `ProductionService.Collect`, `Boss` |
-| I5 | En duo, le partenaire qui collecte encaisse **tout** le collecteur du propriétaire | `ProductionService.Collect` (à trancher) |
+| I5 | En duo, le partenaire qui collecte encaisse **tout** le collecteur du propriétaire | **Corrigé (v92)** : partage 50/50, `GameConfig.DuoCollectShare` |
 | I6 | 32 000 pièces chargées d'un coup, 26 000 détectables par les rayons, 8 800 avec collision : lourd sur téléphone (mémoire, physique) | `World/*`, `WorldService` |
 | I7 | 9 066 éléments d'interface créés au démarrage, même pour les fenêtres jamais ouvertes | Contrôleurs du client |
 | I8 | Aucun tutoriel : rien n'indique quoi faire en arrivant | — |
@@ -72,7 +72,7 @@ Retour à [[00 - Accueil]]. Voir aussi [[Architecture]] et [[Reste à faire]].
 - **M4. Progression** : le prix du Rebirth double à chaque fois alors que le bonus n'augmente que de +50 % ; après le Rebirth 6, plus aucune nouvelle île. Mur de progression en fin de jeu.
 - **M5. Pas de mesures** (`AnalyticsService`) : impossible de savoir où les joueurs abandonnent après la sortie.
 - **M6. Pas de traduction** : le jeu est en français seulement (anglais par défaut demandé).
-- **M7.** Le contenu du collecteur est perdu quand le propriétaire quitte le jeu.
+- **M7.** Le contenu du collecteur est perdu quand le propriétaire quitte le jeu. **Corrigé (v92)** : versé au propriétaire juste avant la sauvegarde de départ.
 
 ### Faible (confort)
 - Avertissement « Player:Move called » au lancement.

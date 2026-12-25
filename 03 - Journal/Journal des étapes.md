@@ -260,5 +260,12 @@ Question : avec tous les Rebirths, les îles voisines se gênent-elles, et peut-
 ## 25 décembre 2026 : préparation du lancement (v83 à v91)
 Audit, île de départ, sons, sprint, paramètres et crédits, pouvoirs Super Admin, chargement bilingue, réglages et page Roblox. Détail et reste à faire : [[Page Roblox et réglages]].
 
+## 25 décembre 2026 : deux défauts corrigés et dernière passe de test (v92)
+- Collecteur : son contenu n'est plus perdu quand le propriétaire quitte le jeu.
+- Duo : le partenaire qui collecte partage à parts égales, au lieu de tout garder. Texte du jeu mis à jour en français et en anglais.
+- Vérifié en jeu : réglages après reconnexion, éclosion, roue, cadeau du jour, foreuse et collecte, achat simulé (reçu rejoué sans effet), bouton PvP, téléphone simulé en anglais sans texte manquant, console propre.
+- Trouvé, non corrigé : pas de bouton pour quitter l'Arène sur téléphone.
+- Non testé : écoute des sons, vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs. Voir [[Page Roblox et réglages]].
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

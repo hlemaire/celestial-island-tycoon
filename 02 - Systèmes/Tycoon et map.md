@@ -12,6 +12,8 @@ Retour à [[00 - Accueil]].
 ## Tycoon
 - 20 constructions dans l'ordre de progression, achetées par dalles physiques sur l'île.
 - Collecteur physique, convoyeur animé, mode duo avec droits, sauvegarde.
+- Duo (v92) : quand le partenaire collecte, chacun reçoit la moitié ; quand le propriétaire collecte, il garde tout. Réglage : `GameConfig.DuoCollectShare` (0,5).
+- Départ du propriétaire (v92) : le contenu du collecteur lui est versé avant la sauvegarde.
 - 8 plots de joueurs, hub central en croix, îles flottantes et ponts.
 - Affichages 3D réduits (portée 18 studs, invites à 10–12 studs). Écran de chargement avec avatar, barre et fondu.
 - HUD : icônes importées (marteau/brique, patte, œuf, deux joueurs, île, bouclier, pièce). La barre du bas n'affiche que l'argent. La boutique s'appelle « Constructions ».

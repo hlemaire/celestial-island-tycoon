@@ -1,9 +1,9 @@
 ---
 tags: [systeme, roblox, page, lancement]
 ---
-# Page Roblox et réglages (25 décembre 2026, version Studio 91)
+# Page Roblox et réglages (25 décembre 2026, version Studio 92)
 
-Le jeu est toujours **privé** et la version 91 n'est **pas publiée**.
+Le jeu est toujours **privé** et la version 92 n'est **pas publiée**.
 
 ## Page du jeu
 - Nom : « Celestial Islands Tycoon » (langue source, anglais) et « Îles Célestes Tycoon » (français).
@@ -25,9 +25,10 @@ Le jeu est toujours **privé** et la version 91 n'est **pas publiée**.
 - Écran de chargement en anglais ou en français, logo compris.
 
 ## Reste à faire
-- [ ] Genre « Tycoon » à choisir sur le Creator Hub.
+- [ ] Genre « Tycoon » à choisir sur le Creator Hub (Claude n'y a pas accès : Chrome non connecté).
 - [ ] Questionnaire de contenu (objets aléatoires payants, combat à l'épée).
 - [ ] Vérification d'âge. Pour les moins de 16 ans : 2FA, abonnement ou frais, évaluation.
-- [ ] Dernière passe de test : réglages gardés après reconnexion, sons d'éclosion, de roue et d'achat, bouton PvP.
+- [x] Dernière passe de test (v92) : réglages gardés après reconnexion, sons d'éclosion, de roue et de collecte, achat simulé, cadeau du jour, bouton PvP, téléphone simulé en anglais.
+- [ ] Sur téléphone, aucun bouton pour quitter l'Arène : le menu est caché en combat, il faut marcher jusqu'à la porte. Bouton « Quitter » proposé, non ajouté (refusé pour l'instant).
 - [ ] Vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs.
 - [ ] Publier.
