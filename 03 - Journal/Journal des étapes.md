@@ -250,5 +250,12 @@ Demande : pouvoir donner le nombre de Rebirths voulu à un joueur, revoir le loo
 - Vérifié en jeu : don, retrait et valeur fixée au clic et au doigt, refus des nombres invalides, français et anglais, ordinateur 1280 x 720 et plus, téléphone et tablette simulés, Golem, manche d'arène, guide de départ, cadeaux et roue. Console sans erreur.
 - Non testé : vrai téléphone, don à un autre joueur réel.
 
+## 25 déc. 2026 : espace entre les îles et murs invisibles (v82)
+Question : avec tous les Rebirths, les îles voisines se gênent-elles, et peut-on sauter de l'une à l'autre ?
+- Mesuré avec les 8 îles complètes : 5,5 studs seulement entre voisins, et l'Arène touchait deux îles. Corrigé : îles écartées, 37,5 studs partout.
+- Un mur invisible entre chaque paire d'îles. Voir [[Monde et zones]].
+- Vérifié en jeu : sauts forcés à grande vitesse (jamais traversé), pont à pied dans les deux sens, 12 voyages, pets équipés, console propre.
+- Non testé : deux vrais joueurs côte à côte.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

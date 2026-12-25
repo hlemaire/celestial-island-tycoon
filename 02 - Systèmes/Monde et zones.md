@@ -1,6 +1,6 @@
 ---
 tags: [systeme, map, monde]
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 # Monde et zones
 
@@ -41,9 +41,17 @@ L'assemblage est fait par `Server.Systems.WorldService`.
 - **Jardins Célestes** : lac, kiosque, terrasses, cascade, grotte secrète.
 - **[[Arène Céleste]]** : refaite ensuite en v38.
 - **Connexions** : 4 ponts de pierre vers les zones, 8 passerelles suspendues et 4 îlots relais.
-- Les îles des joueurs sont intactes, éloignées de 60 studs.
+- Les îles des joueurs sont intactes, éloignées de 60 studs (encore 45 de plus en v82).
 - 36 emplacements invisibles prêts pour PNJ, quêtes, boss, secrets et récompenses (aucun système derrière).
 - Les bâtiments sont des décors : on n'y entre pas.
+
+## Espace entre les îles (v82)
+- Avant, deux îles voisines complètes n'étaient séparées que de **5,5 studs** (extension Est contre terre des Mines) : on pouvait sauter chez le voisin. L'Arène touchait aussi les îles 6 et 7.
+- `GameConfig.PlotRingRadius` passe de 320 à **365** : 37,5 studs entre voisins, au moins 48 studs entre une zone et une île. Ne pas réduire.
+- **8 murs invisibles** (`World.IslandWalls`, `buildWalls` dans `WorldService`), un à mi-chemin entre chaque paire d'îles. Ils ne touchent aucune île, ni les ponts, ni les zones.
+- Un joueur qui saute contre un mur tombe et revient sur son île. Voyages et duo ne sont pas gênés.
+- Le pont vers le hub se traverse en 14 s à pied, environ 3 s de plus qu'avant.
+- Les lanternes du Festival et les petites îles du décor suivent `PlotRingRadius`.
 
 ## Pancartes (v35)
 Le bout des pancartes est une vraie pointe de flèche alignée avec la planche, dans le modèle commun à toutes.
