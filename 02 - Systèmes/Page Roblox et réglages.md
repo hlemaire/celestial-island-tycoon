@@ -26,7 +26,7 @@ Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
 
 ## Reste à faire
 - [ ] Genre « Tycoon » à choisir sur le Creator Hub (Claude n'y a pas accès : Chrome non connecté).
-- [ ] Questionnaire de contenu (objets aléatoires payants, combat à l'épée).
+- [ ] Questionnaire de contenu (objets aléatoires payants, combat à l'épée, échanges de pets entre joueurs).
 - [ ] Vérification d'âge. Pour les moins de 16 ans : 2FA, abonnement ou frais, évaluation.
 - [x] Dernière passe de test (v92) : réglages gardés après reconnexion, sons d'éclosion, de roue et de collecte, achat simulé, cadeau du jour, bouton PvP, téléphone simulé en anglais.
 - [x] Bouton « Quitter » en combat sur téléphone (v101).

@@ -1,6 +1,6 @@
 ---
 tags: [journal]
-updated: 2026-12-23
+updated: 2026-12-25
 ---
 # Journal des étapes
 
@@ -274,6 +274,14 @@ Demande : préparer le jeu comme s'il sortait juste après, avec un très beau H
 - **Arène** : la caméra ne se bloque plus dans la porte à l'arrivée.
 - Vérifié en jeu : téléphone simulé (Galaxy A16, en anglais), tablette simulée, ordinateur ; 14 fenêtres sans texte coupé, achat d’une foreuse, éclosion, Golem, bouton « Quitter » (retour sur l’île), prix des 15 produits. 60 images par seconde sur ordinateur, console sans erreur du jeu.
 - Non testé : écoute des sons, vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs. Voir [[Page Roblox et réglages]].
+
+## 25 décembre 2026 : échanges, podium, classement sur la carte et skills (v106)
+Demande : échanger des pets entre joueurs, afficher les trois meilleurs au centre du hub, mettre le classement sur la carte, et garder le savoir-faire pour d'autres jeux.
+- **Échanges** de pets, avec valeur indicative et double validation. Voir [[Échanges de pets]].
+- **Podium et tableaux** au hub ; le classement quitte le menu Social. Voir [[Podium et classement]].
+- **Sept skills** et un socle de jeu réutilisable. Voir [[Skills pour les prochains jeux]].
+- Vérifié : ordinateur et téléphone simulé, français et anglais, 176 scripts sans erreur de syntaxe, console propre.
+- Non testé : deux vrais joueurs, vrai téléphone, vraie sauvegarde.
 
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

@@ -1,6 +1,6 @@
 ---
 tags: [projet, outils, test]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Outils et astuces de test
 
@@ -65,3 +65,9 @@ Pendant un Play, dans le datamodel **Client** :
 - Toujours finir par `StopSimulationAsync()`.
 
 Tester l'anglais : attribut `TestLocale = "en-us"` sur `ReplicatedFirst.Locale` avant le Play. Le retirer avant de sauvegarder.
+
+## Astuces ajoutées (v106)
+- **Capture noire** : si la fenêtre Studio est réduite, la restaurer depuis PowerShell avec `ShowWindow(hwnd, 4)`.
+- **Second joueur simulé** pour les échanges, **classement imposé** pour le podium : voir [[Échanges de pets]] et [[Podium et classement]].
+- **Exporter les scripts en fichiers** ou construire une place à partir de fichiers : skill `roblox-base-code`, voir [[Skills pour les prochains jeux]].
+- Après `close_place` ou `open_place`, le `studio_id` change : attendre quelques secondes et relister.

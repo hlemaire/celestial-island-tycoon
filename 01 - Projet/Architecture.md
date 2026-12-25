@@ -1,6 +1,6 @@
 ---
 tags: [projet, architecture, roblox]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Architecture du projet
 
@@ -65,6 +65,17 @@ Le kit `Components` fournit `UI.new`, `Corner`, `Stroke`, `Gradient`, `Label`, `
 
 - **Tout nouveau texte** s'écrit en français dans le code, avec sa ligne anglaise dans `Shared.Localization`. Voir [[Langues]].
 - Sauvegarde : champ facultatif `Lang` (`en` ou `fr`), format toujours en version 2.
+
+## Modules ajoutés (v106)
+| Emplacement | Modules |
+|---|---|
+| `Shared.Config` | `TradeConfig` |
+| `Server.World` | `Podium` |
+| `Server.Systems` | `TradeService`, `HallOfFameService` |
+| `Client.Controllers` | `TradeController` |
+
+- Réseau : `TradeAction` (demandes du client), `TradeUpdate` (état envoyé aux deux joueurs).
+- Voir [[Échanges de pets]] et [[Podium et classement]].
 
 ## Règles ajoutées en v43
 - **Téléportation côté serveur** : toujours l'annoncer avec `MovementGuard.Teleported(player, départ, arrivée)` avant `PivotTo`, sinon le joueur est pris pour un tricheur. Poussée : `MovementGuard.Pushed`. Récompense liée à la position : vérifier `MovementGuard.Trusted(player)`.

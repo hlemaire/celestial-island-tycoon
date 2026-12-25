@@ -91,7 +91,7 @@ Demande : placer les boutons comme dans les tycoons récents, pour avoir un gran
   - **Boutique** : Robux (`Premium`), Œufs, Mes pets.
   - **Gestion** : Constructions (`Shop`, décorations comprises), Améliorations.
   - **Progression** : Rebirth, Îles, Profil.
-  - **Social** : Duo, Classement.
+  - **Social** : Duo, Arène, Échanges (v106 ; le Classement est passé sur la carte, voir [[Podium et classement]]).
   - Tuile **Admin** grise en dessous, visible pour les administrateurs seulement.
   - Un clic hors de la bulle la ferme (`MenuCatcher`). Halo doré sur « Progression » et pastille sur l'entrée « Rebirth » quand un Rebirth est possible.
 - **Barre de progression** (bas centre, `ProgressBar`) : médaille Rebirth (clic : panneau Rebirth), niveau + barre d'XP, multiplicateur permanent (Rebirth × île, `RebirthConfig.IncomeMultiplier`). Un clic sur la barre ouvre le Profil.

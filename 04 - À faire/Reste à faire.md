@@ -8,11 +8,12 @@ Retour à [[00 - Accueil]].
 
 ## Avant de publier : à faire par toi
 - [x] **Tours de roue** : trois produits créés et reliés (v68, voir [[Roue de la chance]]).
-- [ ] **Questionnaire de contenu** : déclarer le hasard payant (Œuf Stellaire, Pack Premium, x2 Chance, tours de roue, et les œufs, car les pièces s'achètent en Robux). Déclarer aussi les combats à l'épée, sans sang.
+- [ ] **Questionnaire de contenu** : déclarer le hasard payant (Œuf Stellaire, Pack Premium, x2 Chance, tours de roue, et les œufs, car les pièces s'achètent en Robux). Déclarer aussi les combats à l'épée, sans sang, et les **échanges de pets** entre joueurs.
 - [x] **Joueurs max = 8** dans les paramètres du lieu (voir [[Page Roblox et réglages]]).
 - [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
-- [ ] Une partie à deux vrais joueurs : arène, Golem, duo.
+- [ ] Une partie à deux vrais joueurs : arène, Golem, duo, **échange de pets**.
+- [ ] Regarder le podium du hub avec de vrais classements, après publication.
 - [ ] Une partie sur un vrai téléphone.
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]].
 
