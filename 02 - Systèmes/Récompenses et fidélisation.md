@@ -1,6 +1,6 @@
 ---
 tags: [systeme, recompenses, fidelisation]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Récompenses et fidélisation
 
@@ -21,14 +21,16 @@ Cinq étapes, validées par le serveur d'après l'état réel du profil :
 - Carte sous la barre d'argent, bouton « Y aller », trait doré au sol et cristal doré au-dessus de la cible.
 
 ## Fenêtre Cadeaux (`RewardConfig`, `RewardService`, `RewardsController`)
-Bouton à droite de la barre d'argent, avec le nombre de récompenses prêtes.
+Bouton à droite de la barre d'argent : l'image du cadeau seule, sans texte (v73), avec le nombre de récompenses prêtes.
+
+Fenêtre entièrement redessinée en **v73** : cinq onglets à gauche, la roue à droite. Voir [[Interface style brique]].
 
 - **Du jour** : cycle de 7 cadeaux. Un jour manqué ne fait rien perdre. Changement à minuit UTC.
-- **Roue** : un tour gratuit toutes les 24 h, puis des tours en Robux (v66). Voir [[Roue de la chance]].
 - **Temps de jeu** : 5, 10, 20, 30, 45 et 60 minutes, remis à zéro chaque jour.
 - **Quêtes** : 3 par jour tirées parmi 6, plus un Œuf Lagon quand les trois sont finies.
 - **Collection** : paliers à 3, 6, 10, 14 et 18 espèces, pour +5, +5, +10, +10 et +20 % de production permanente. Les pets de la boutique ne comptent pas.
 - **Amis et codes** : +10 % de production par ami présent, +30 % au maximum.
+- **Roue**, à droite de tous les onglets : un tour gratuit toutes les 24 h, puis des tours en Robux. Voir [[Roue de la chance]].
 
 Les montants en pièces suivent la production **et le niveau** du joueur (v50) : 40 pièces le premier jour pour un débutant, 10 minutes de production pour un joueur avancé. Voir [[Économie et progression]].
 

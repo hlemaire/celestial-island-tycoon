@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Reste à faire
 
@@ -27,6 +27,7 @@ Retour à [[00 - Accueil]].
 - [ ] Musique d'ambiance avec bouton muet.
 
 ## Interface
+- [x] Fenêtre **Cadeaux** redessinée, roue à droite, bouton cadeau sans texte (v73, voir [[Interface style brique]]).
 - [x] Menus **Améliorations**, **Duo** et **Îles** refaits (v7, voir [[Interface style brique]]).
 - [x] Menu **Constructions** et **panneau Admin** refaits (v8, voir [[Panneau Admin]]).
 - [x] Emojis retirés des notifications (niveau, objets, événements, duo, île) et des astuces du chargement.

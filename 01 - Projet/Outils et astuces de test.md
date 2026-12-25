@@ -7,7 +7,7 @@ updated: 2026-12-24
 Retour à [[00 - Accueil]].
 
 ## Studio MCP
-- Studio de travail : le `studio_id` change à chaque ouverture (dernier : `b879ac14-ca62-4d52-b58e-a039de0fe3cd`). Toujours le revérifier avec `list_roblox_studios`.
+- Studio de travail : le `studio_id` change à chaque ouverture (dernier : `74d5b7cd-2c4d-437e-961b-49d2c2c58150`). Toujours le revérifier avec `list_roblox_studios`.
 - `execute_luau` exige `datamodel_type` (Edit / Client / Server).
 - `screen_capture` peut rendre la 3D en blanc (ViewportFrame compris) : se rabattre sur des mesures numériques.
 - **Éditer un script** : `execute_luau` en datamodel *Edit*, avec `ScriptEditorService:UpdateSourceAsync(inst, function() return src end)`. Utiliser un helper `rep(ancien, nouveau)` basé sur `string.find(..., 1, true)` avec des `assert`, puis `assert(loadstring(src))` avant d'écrire.
@@ -58,3 +58,10 @@ Les fenêtres utilisent un `UIScale` (`fitScale`). Forcer `UIScale.Scale = 0.56`
 - Golem : 10 s de compte à rebours, puis l'arrivée. Les coups ne comptent pas avant qu'il soit levé.
 - Œufs : utiliser `EggModelBuilder.GenerateOne`, **jamais** `GenerateAll` (les 18 modèles sont validés).
 - `Lighting.Technology` ne se change pas par script : à régler à la main dans Studio.
+
+## Simuler un téléphone ou une tablette (v73)
+Pendant un Play, dans le datamodel **Client** :
+- `StudioDeviceSimulatorService:SetDeviceAsync("samsung_galaxy_a16")` (petit téléphone) ou `"ipad_9th_generation"`, puis `SetOrientationAsync(Enum.ScreenOrientation.LandscapeLeft)`.
+- Toujours finir par `StopSimulationAsync()`.
+
+Tester l'anglais : attribut `TestLocale = "en-us"` sur `ReplicatedFirst.Locale` avant le Play. Le retirer avant de sauvegarder.

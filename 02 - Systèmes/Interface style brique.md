@@ -1,6 +1,6 @@
 ---
 tags: [systeme, interface, ui]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Interface style brique
 
@@ -85,3 +85,23 @@ Nouvelles fenêtres `UI.BrickWindow` :
 
 ## Suite
 Chargement, panneau d'interaction et menu de gauche : [[Chargement et interactions]]. Boutique Robux : [[Boutique Premium]]. Bandeau du boss : [[Arène Céleste]].
+
+## Fenêtre Cadeaux (v73, 25 déc.)
+Refaite à la demande de l'utilisateur, qui n'aimait pas le fond des cases. Style proche de la boutique : violet, bleu nuit et or.
+
+| Module (sous `RewardsController`) | Rôle |
+|---|---|
+| `Look` | Briques visuelles : cases colorées avec rayons de lumière, états prêt / fait / plus tard, boutons, barres, ruban, onglets, fenêtre 1140×612 et petites fenêtres |
+| `Pages` | Les cinq onglets : Du jour, Temps de jeu, Quêtes, Collection, Amis et codes |
+| `WheelPage` | Le panneau de la roue, à droite |
+
+- La couleur d'une case dépend du lot : orange pour les pièces, bleu ou violet pour les potions, vert pour les œufs.
+- Case prête : contour doré et bouton vert. Case prise : assombrie avec une coche.
+- « Bon retour ! » et les gains de la roue utilisent la même petite fenêtre (`Look.Popup`).
+
+| Image | Identifiant |
+|---|---|
+| ![[Gift_ribbon.png\|120]] ruban | 90309132654819 |
+| ![[Gift_burst.png\|60]] rayons | 96118528387561 |
+| ![[Gift_glow.png\|60]] lueur | 120139242758600 |
+| ![[Gift_pattern.png\|60]] motif de fond | 86311102972586 |

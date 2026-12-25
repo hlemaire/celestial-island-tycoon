@@ -1,13 +1,13 @@
 ---
 tags: [accueil, iles-celestes]
 aliases: [Accueil, Index, Home]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Îles Célestes Tycoon : accueil
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 68** (24 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 73** (25 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -46,4 +46,5 @@ updated: 2026-12-24
 | Packs de pièces et 5 badges (v52) | ✅ Créés sur Roblox, actifs après publication |
 | Niche, palais, gardien, maison du jardinier, extension Nord et pièces en 3D (v60) | ✅ Terminé |
 | Fontaines refaites, roue de la chance et Kitsune Céleste (v66, v68) | ✅ Terminé ; 3 produits « tours de roue » créés et reliés, vrai achat non testé |
+| Fenêtre Cadeaux redessinée, roue toujours visible à droite, bouton cadeau sans texte (v73) | ✅ Terminé, vu sur ordinateur, téléphone et tablette simulés |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

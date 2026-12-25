@@ -1,6 +1,6 @@
 ---
 tags: [systeme, recompenses, boutique, roue]
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 # Roue de la chance
 
@@ -9,7 +9,8 @@ Retour à [[00 - Accueil]]. Créée en **v66** à la demande de l'utilisateur. V
 ![[Wheel.png|120]]
 
 ## Pour le joueur
-- Onglet **Roue** de la fenêtre Cadeaux. Un bouton « Roue » dans la boutique y mène aussi.
+- Toujours visible **à droite de la fenêtre Cadeaux**, quel que soit l'onglet (v73, avant : un onglet Roue). Un bouton « Roue » dans la boutique y mène aussi.
+- De haut en bas : la roue, le bouton « Tourner » avec le minuteur, les trois achats, puis le petit bouton « Voir les chances ».
 - **Un tour gratuit toutes les 24 h**. Ensuite, des tours vendus en Robux, sans limite.
 - Les tours achetés ou gagnés restent en réserve. Le tour gratuit est toujours utilisé en premier.
 
@@ -30,7 +31,7 @@ Retour à [[00 - Accueil]]. Créée en **v66** à la demande de l'utilisateur. V
 | Pièces : 5 min | 24 % |
 
 - La somme doit faire 100 : sinon le jeu affiche une erreur au démarrage.
-- Les chances sont affichées à côté de la roue. Les boosts de chance ne les changent pas.
+- Les chances ne sont plus affichées en permanence (demande de l'utilisateur, v73) : elles s'ouvrent avec « Voir les chances ». Les boosts de chance ne les changent pas.
 - L'ordre des lots suit les couleurs de l'image : ne pas le changer sans refaire l'image.
 - Les deux lots rares sont annoncés à tout le serveur.
 
@@ -46,6 +47,7 @@ Créés sur Roblox le 24 déc. 2026 (v68), avec icônes et textes en anglais et 
 Les descriptions renvoient aux chances affichées dans le jeu : rien à corriger sur Roblox si les chances changent.
 
 > [!warning] Hasard payant
+> Garder le bouton « Voir les chances » : Roblox impose que les pourcentages soient lisibles avant l'achat.
 > Garder `Random = true` : les tours sont bloqués dans les pays où le hasard payant est restreint. Le tour gratuit y reste disponible. À déclarer dans le questionnaire de contenu.
 
 ## Fonctionnement (`RewardService`)
@@ -65,6 +67,6 @@ Renard des neiges à neuf queues, croissant d'or et feux follets. +200 % monnaie
 ## Vérifié en jeu
 - Tour gratuit, attente de 24 h, tours en réserve, les 12 lots, 200 000 tirages conformes aux chances.
 - Achats simulés, reçu rejoué sans effet, inventaire plein, lot gardé après reconnexion.
-- Pays restreint simulé : boutons d'achat gris « Indisponible », achat bloqué par le serveur, tour gratuit toujours possible. Prix et région redemandés à chaque ouverture de l'onglet (v68).
+- Pays restreint simulé : boutons d'achat gris « Indisponible », achat bloqué par le serveur, tour gratuit toujours possible. Prix et région redemandés à chaque ouverture de la fenêtre.
 - Français et anglais, taille téléphone simulée, 60 images par seconde, console propre.
 - Non testé : vrai achat, vrai téléphone, vrai DataStore.

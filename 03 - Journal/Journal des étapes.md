@@ -232,5 +232,14 @@ Demande : retravailler les fontaines, ajouter une roue aléatoire avec un tour g
 - Vérifié en jeu : prix affichés, 16 tours crédités par achats simulés, reçu rejoué sans effet, pays restreint simulé, console propre.
 - Non testé : vrai achat. Voir [[Roue de la chance]].
 
+## 25 déc. 2026 : fenêtre Cadeaux redessinée (v73)
+Demande : revoir toute la fenêtre Cadeaux, sortir la roue de son onglet pour la mettre à droite sans les pourcentages, et ne garder que l'image du cadeau à côté de l'argent.
+- Cinq onglets refaits, nouvelles cases, ruban en 3D, fenêtre « Bon retour ! » assortie. Voir [[Interface style brique]].
+- Roue visible en permanence, avec « Tourner » et son minuteur, puis les trois achats. Voir [[Roue de la chance]].
+- Les pourcentages restent accessibles par « Voir les chances » : règle de Roblox pour le hasard payant.
+- Récompenses, prix et chances inchangés.
+- Vérifié en jeu : tous les onglets, tour gratuit, tours en réserve, lot rare, achat simulé, pays restreint simulé, accès depuis la boutique, français et anglais, téléphone et tablette simulés. 60 images par seconde, console sans erreur.
+- Non testé : vrai achat, vrai téléphone.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
