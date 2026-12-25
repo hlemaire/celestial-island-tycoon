@@ -100,3 +100,6 @@ Retour à [[00 - Accueil]].
 
 ## Tranché
 - [x] Cristaux sous les îles : remplacés par des cristaux encastrés dans la roche (v14).
+
+## Avant publication
+Voir la liste dans [[Page Roblox et réglages]].

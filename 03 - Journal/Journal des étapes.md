@@ -257,5 +257,8 @@ Question : avec tous les Rebirths, les îles voisines se gênent-elles, et peut-
 - Vérifié en jeu : sauts forcés à grande vitesse (jamais traversé), pont à pied dans les deux sens, 12 voyages, pets équipés, console propre.
 - Non testé : deux vrais joueurs côte à côte.
 
+## 25 décembre 2026 : préparation du lancement (v83 à v91)
+Audit, île de départ, sons, sprint, paramètres et crédits, pouvoirs Super Admin, chargement bilingue, réglages et page Roblox. Détail et reste à faire : [[Page Roblox et réglages]].
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
