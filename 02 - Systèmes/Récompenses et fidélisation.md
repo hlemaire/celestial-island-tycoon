@@ -46,7 +46,7 @@ Les montants en pièces suivent la production **et le niveau** du joueur (v50) :
 Le premier 4 minutes après l'ouverture du serveur, puis toutes les 12 minutes. Détails dans [[Événements et potions]].
 
 ## Classement mondial (`LeaderboardService`)
-- Depuis la v106, il s'affiche aussi au centre du hub : [[Podium et classement]].
+- Depuis la v106, il s'affiche aussi au hub : [[Podium et classement]].
 - Onglet « Monde » : les 50 plus gros totaux de pièces collectées, tous serveurs.
 - DataStore ordonné `IlesCelestes_TotalCollecte_v1`. Dans Studio, il montre seulement les joueurs présents.
 

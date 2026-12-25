@@ -283,5 +283,12 @@ Demande : échanger des pets entre joueurs, afficher les trois meilleurs au cent
 - Vérifié : ordinateur et téléphone simulé, français et anglais, 176 scripts sans erreur de syntaxe, console propre.
 - Non testé : deux vrais joueurs, vrai téléphone, vraie sauvegarde.
 
+## 25 décembre 2026 : podium déplacé et page Duo (v110)
+Demande : on voyait le dos du podium en arrivant, les tableaux étaient à moitié dans le vide, la page Duo était trop serrée et la couronne du propriétaire laide.
+- **Podium** au bord du hub, face à la place ; la **fontaine** prend le centre. Terrasse unique sous le podium et les tableaux. Voir [[Podium et classement]].
+- **Page Duo** redessinée, invitation reçue comprise. Voir [[Interface style brique]].
+- Vérifié en jeu : arrivée au hub, vues depuis plusieurs côtés, ouverture du classement au tableau, page Duo (seul, propriétaire, invité), verrouillage, départ avec confirmation, invitation refusée, français et anglais, ordinateur et téléphone simulé, console sans erreur.
+- Non testé : une vraie invitation acceptée entre deux joueurs ; la liste des joueurs a été vue avec des lignes d'essai.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

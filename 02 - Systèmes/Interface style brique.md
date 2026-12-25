@@ -25,7 +25,7 @@ Cubique, inspirée des briques : relief et profondeur, bordures **bleu nuit** é
 - Les deux utilisent un `UIScale` (`fitScale`) pour s'adapter à l'écran. La structure n'a pas changé, seulement l'apparence.
 
 ## Fenêtre brique commune (v7, 21 déc.)
-Utilisée par **Améliorations**, **Duo** et **Îles** (maquette fournie par l'utilisateur, reconstruite en vrais éléments, sans image de fond).
+Utilisée par **Améliorations** et **Îles** ; Duo l'a quittée en v110, voir plus bas (maquette fournie par l'utilisateur, reconstruite en vrais éléments, sans image de fond).
 | Fonction | Rôle |
 |---|---|
 | `UI.BrickWindow(props)` | Fenêtre 880×470 bleu-violet : grande icône PNG qui déborde en haut à gauche, titre blanc contour bleu nuit, croix rouge, cubes d'herbe aux coins, `Body` 840×352. Ouverture `Back` depuis 0,72, fermeture `Quad`. `UI.OpenExclusive`, mise à l'échelle à droite de la barre latérale (0,6 sur mobile 812×375). `OnOpen` / `OnClose` |
@@ -33,9 +33,9 @@ Utilisée par **Améliorations**, **Duo** et **Îles** (maquette fournie par l'u
 | `UI.InkLabel(props)` | Texte bleu nuit sans contour pour les cartes crème |
 
 Module `UI.Art` (client) : illustrations dessinées en Frame/UICorner/UIStroke/UIGradient, animables par `Art.Step(anims, t)` :
-- `Art.Factory` (forge, convoyeur, engrenages qui tournent, fumée), `Art.Friends` (deux personnages cubiques bleu/rouge, cœur qui bat), `Art.BigIsland` (île flottante avec cascade).
+- `Art.Factory` (forge, convoyeur, engrenages qui tournent, fumée), `Art.BigIsland` (île flottante avec cascade).
 - `Art.Island(parent, cx, top, w, variant, cascade)` avec variantes `main`, `east` (moulin), `north` (arbres roses), `hub`, `partner`.
-- Petits éléments : `Cloud`, `Tree`, `Gear`, `Heart`, `Buddy`, `Chest`, `Lock`, `Crown`, icônes de cartes `ConveyorIcon`, `CubesIcon`, `CoinsIcon`.
+- Petits éléments : `Cloud`, `Tree`, `Gear`, `Chest`, `Lock`, icônes de cartes `ConveyorIcon`, `CubesIcon`, `CoinsIcon`.
 
 > [!note] Astuce
 > Les illustrations sont en 2D (pas de ViewportFrame) : elles s'affichent dans les captures Studio, contrairement à la 3D.
@@ -137,3 +137,14 @@ Refaite à la demande de l'utilisateur, qui n'aimait pas le fond des cases. Styl
 | ![[Gift_burst.png\|60]] rayons | 96118528387561 |
 | ![[Gift_glow.png\|60]] lueur | 120139242758600 |
 | ![[Gift_pattern.png\|60]] motif de fond | 86311102972586 |
+
+## Page Duo (v110, 25 déc.)
+Refaite à la demande de l'utilisateur : éléments trop collés, et une couronne dessinée en blocs. Même style que Cadeaux et Échanges (`Look.Window`, 1000 x 548).
+- **Deux grandes cartes** face à face : le propriétaire (vraie couronne 3D, `Icons.Ids.Crown`) et le partenaire, reliés par un cœur qui bat quand le duo est formé.
+- Place libre : bouton « Inviter un ami », qui ouvre la liste des joueurs du serveur.
+- « Quitter » et « Retirer » demandent un **second appui** (« Confirmer ? »).
+- En bas, une carte à part pour verrouiller ou ouvrir l'île. Invité chez un autre joueur, on passe de son île à celle du duo.
+- L'invitation reçue est une petite carte en haut de l'écran, qui ne bloque plus le jeu.
+- Zones tactiles d'au moins 44 px, y compris la croix de toutes les fenêtres `Look.Window`.
+- `Look.Avatar` : portrait rond commun à Duo et Échanges.
+- Côté serveur, rien n'a changé (`PlotService.HandleDuo`).

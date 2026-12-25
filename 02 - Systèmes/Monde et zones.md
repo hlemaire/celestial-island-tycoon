@@ -35,7 +35,7 @@ L'assemblage est fait par `Server.Systems.WorldService`.
 **Palette** : herbe `112,170,72`, pavés `222,200,160`, pierre `128,132,142`, bleu marine `40,52,92`, cyan `90,210,240`, bois `168,122,82`, violet `176,160,214`, doré `230,180,70`.
 
 ## Extension du monde (v36)
-- **Hub Central** : île ronde, scène sous un cristal géant, château, fontaine, place des œufs, musée des pets.
+- **Hub Central** : île ronde, fontaine au centre sous un cristal géant, château, place des œufs, musée des pets, podium au bord (v110, voir [[Podium et classement]]).
 - **Village des Explorateurs** : auberge, 6 maisons, moulin, puits, étals.
 - **Observatoire Céleste** : dôme et télescope, annexes, portail décoratif.
 - **Jardins Célestes** : lac, kiosque, terrasses, cascade, grotte secrète.

@@ -48,7 +48,7 @@ Retour à [[00 - Accueil]].
 - [ ] Creator Dashboard, au moment de publier : langue source sur **anglais**, puis nom, description, pass et produits en anglais et en français.
 
 ## Tests
-- [ ] Duo avec 2 vrais joueurs (Test > Clients et serveurs > 2 joueurs) : invitation depuis la liste du nouveau menu Duo, « Retirer », avatar et statut du partenaire.
+- [ ] Duo avec 2 vrais joueurs (Test > Clients et serveurs > 2 joueurs) : invitation depuis la liste de la page Duo (v110), « Accepter », « Retirer », portrait du partenaire.
 - [ ] Menus Améliorations / Duo / Îles sur un vrai téléphone (échelle 0,6 calculée, pas vue à l'écran).
 - [ ] Équilibrage des améliorations à niveaux (`UpgradeConfig` : bonus par niveau et prix) après quelques parties.
 - [x] Refus d'accès admin pour un joueur normal (testé via `DevTools AdminAs`).

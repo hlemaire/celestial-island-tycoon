@@ -48,7 +48,7 @@ Retour à [[00 - Accueil]].
 
 ## Fontaines (v66)
 Refaites à la demande de l'utilisateur, dans `Server.World.Fountains` :
-- **Hub** (`Sky`) : une petite île volante verse ses cascades dans une vasque, entourée de baleines et de lanternes.
+- **Hub** (`Sky`, au centre de la place depuis la v110) : une petite île volante verse ses cascades dans une vasque, entourée de baleines et de lanternes.
 - **Fontaine Étoilée** à acheter (`Star`) : bassin en étoile, carpes, cristaux, croissant et grande étoile dorée.
 - **Jardin** (`Lotus`) : petit bassin avec un lotus rose, dans le jardin à acheter et la zone Jardins.
 

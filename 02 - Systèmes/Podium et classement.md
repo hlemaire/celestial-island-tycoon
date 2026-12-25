@@ -4,7 +4,18 @@ updated: 2026-12-25
 ---
 # Podium et classement
 
-Retour à [[00 - Accueil]]. Créé en **v106** au centre du hub, à la demande de l'utilisateur. Voir [[Monde et zones]].
+Retour à [[00 - Accueil]]. Créé en **v106**, déplacé en **v110**. Voir [[Monde et zones]].
+
+## Emplacement (v110)
+Retour de l'utilisateur : au centre du hub, on arrivait souvent **dans le dos** du podium, et les tableaux débordaient de la scène, à moitié dans le vide.
+- Le podium et la fontaine ont **échangé leurs places**. La fontaine, belle de tous les côtés, est au centre (posée sur la scène).
+- Le podium est au bord de l'île, à 82 studs du centre, direction 202,5°, entre les ponts des îles 5 et 6. Dos au vide, il regarde toute la place.
+- Podium, tentures et tableaux partagent une seule **terrasse de pierre** (`TERRACE` dans `Podium`). Mesuré : les deux tableaux reposent entièrement dessus.
+- Arrivée au hub : sur l'allée du podium, face à lui, la fontaine dans le dos.
+- L'ancienne dalle cyan d'apparition est invisible.
+
+> [!tip] Règle
+> Un monument qui a une façade s'adosse à un bord. Au centre d'une place, on met un objet beau de tous les côtés.
 
 ## Sur la carte
 - **Podium** : les avatars des trois meilleurs joueurs du monde, avec leur nom et leur total. Ils saluent de temps en temps.
@@ -25,7 +36,7 @@ Total de **pièces collectées depuis toujours** (`LeaderboardService`, DataStor
 | `LeaderboardService` | données : `Top`, `OnChanged` |
 | `WorldService`, `WorldController` | place du podium, arrivée au hub, caméra |
 
-Les effets « x2 Chance » et « x2 Pièces » passent maintenant au-dessus du podium.
+Les effets « x2 Chance » et « x2 Pièces » passent au-dessus de la fontaine centrale (hauteur inchangée).
 
 ## Tester
 `DevTools ("Podium", nom, { { userId, score }, … })` impose un classement ; sans liste, le vrai revient.
