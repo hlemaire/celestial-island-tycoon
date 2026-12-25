@@ -7,7 +7,9 @@ Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
 
 ## Page du jeu
 - Nom : « Celestial Islands Tycoon » (langue source, anglais) et « Îles Célestes Tycoon » (français).
-- Description complète en anglais et en français, sans lien Discord.
+- Description **courte** en anglais et en français (25 déc., à la demande de l'utilisateur) : une phrase d'accueil, six lignes avec un emoji, « like ». Format repris des tycoons populaires. Ne pas la rallonger ni détailler toutes les fonctions.
+- Texte promotionnel : « Build & collect pets! » (25 caractères maximum).
+- Icône et miniatures françaises approuvées par Roblox.
 - Icône anglaise (logo traduit) et icône d'origine pour le français.
 - 5 miniatures par langue, plus 5 images d'accueil. Fichiers : `Documents/Codex/iles-celestes-page/`.
 - Ancienne icône, pour revenir en arrière : asset `124480614137158`.
@@ -25,7 +27,7 @@ Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
 - Écran de chargement en anglais ou en français, logo compris.
 
 ## Reste à faire
-- [ ] Genre « Tycoon » à choisir sur le Creator Hub (Claude n'y a pas accès : Chrome non connecté).
+- [x] Genre Simulation / Tycoon enregistré par l'utilisateur (bloqué jusqu'au 24 janvier 2027).
 - [ ] Questionnaire de contenu (objets aléatoires payants, combat à l'épée, échanges de pets entre joueurs).
 - [ ] Vérification d'âge. Pour les moins de 16 ans : 2FA, abonnement ou frais, évaluation.
 - [x] Dernière passe de test (v92) : réglages gardés après reconnexion, sons d'éclosion, de roue et de collecte, achat simulé, cadeau du jour, bouton PvP, téléphone simulé en anglais.
