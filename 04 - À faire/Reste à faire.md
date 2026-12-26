@@ -8,7 +8,7 @@ Retour à [[00 - Accueil]].
 
 ## Avant de publier : à faire par toi
 - [x] **Tours de roue** : trois produits créés et reliés (v68, voir [[Roue de la chance]]).
-- [ ] **Questionnaire de contenu** : déclarer le hasard payant (Œuf Stellaire, Pack Premium, x2 Chance, tours de roue, et les œufs, car les pièces s'achètent en Robux). Déclarer aussi les combats à l'épée, sans sang, et les **échanges de pets** entre joueurs.
+- [x] **Questionnaire de contenu** : envoyé, puis corrigé le 26 décembre (échanges : Oui). Reste la case « violence contre des humains » à décider, voir [[Page Roblox et réglages]].
 - [x] **Joueurs max = 8** dans les paramètres du lieu (voir [[Page Roblox et réglages]]).
 - [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
@@ -84,7 +84,7 @@ Retour à [[00 - Accueil]].
 - [ ] Manette et tablette.
 - [ ] Panneau « verrouillé » sur l'île d'un autre joueur.
 - [ ] Achat test de « x2 Monnaie » dans Studio (la fenêtre doit indiquer un achat test, sinon annuler).
-- [ ] Questionnaire de contenu : déclarer Œuf Stellaire, Pack Premium et x2 Chance.
+- [x] Questionnaire de contenu : Œuf Stellaire, Pack Premium et x2 Chance déclarés.
 - [ ] Garder ces trois produits hors de la vente externe.
 - [x] Mettre une icône à tous les pass et produits (16 icônes en ligne).
 - [ ] Après publication : petit achat réel, puis reconnexion.
