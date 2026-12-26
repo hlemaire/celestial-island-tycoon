@@ -39,6 +39,28 @@ Bouton Admin, page **Admin Abuse** : choisir, regarder l'aperçu en 3D, régler 
 - L'avatar est chargé depuis Roblox au démarrage du serveur : il porte la tenue du moment.
 - Pendant un événement Admin Abuse, les événements automatiques attendent.
 
+## Où apparaissent les événements (v127)
+- Huit couloirs de ciel libres autour de la carte : géant, plateforme et portails n'y touchent ni le hub, ni les zones, ni les îles. Le Jugement divin se place à côté du hub.
+- Seule la Tempête de météores touche les îles, c'est voulu.
+- Hauteurs dans `CinematicController` (`FEET`, `FEET_SKY`).
+
+## Bannières (v127)
+Un seul système pour l'arrivée du Super Admin et les événements : `AnnounceBanner` dessine et anime, `AnnouncementController` gère la file, `Shared.Config.AnnounceThemes` contient couleurs, durées et mots en or.
+
+| Thème | Événements |
+|---|---|
+| Bleu nuit et or, ailes | Arrivée du Super Admin, annonces libres |
+| Bleu royal et or | Arrivée du Dieu, Jugement divin |
+| Violet et rouge | Apocalypse |
+| Orange, or et rouge | Tempête de météores |
+| Violet et magenta | Corruption |
+| Thème propre | Chaos des îles |
+| Bleu ciel, blanc et or | Ascension finale |
+
+- Entrée : étoile, couronne qui tombe et rebondit, cadre qui se déplie, bordure qui s'allume, texte, particules. Sortie inverse.
+- « Un événement céleste approche... » passe 5 s avant et finit juste avant le début.
+- Changer un texte : `AdminAbuseConfig`, et sa traduction dans `Localization.Admin`.
+
 ## Confort des joueurs
 - Paramètres, « Effets de caméra : Réduits » : ni cinématique, ni secousse, ni flash.
 - « Effets visuels : Réduits » allège les effets.

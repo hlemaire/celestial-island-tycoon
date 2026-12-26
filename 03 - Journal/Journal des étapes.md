@@ -297,5 +297,13 @@ Demande : des événements administrateur cinématiques avec le vrai avatar du p
 - Vérifié : chaque événement en entier, droits, retour à la normale, fluidité, téléphone simulé, deux langues ; 189 scripts sans erreur de syntaxe.
 - Non testé : deux vrais joueurs, vrai téléphone, sons à l'oreille.
 
+## 26 décembre 2026 : bannières, apparitions et tableau des joueurs (v127)
+Demande : événements collés au hub, pancartes dans les lampes, tableau sur Tab, et refonte des bannières Super Admin et événements.
+- **Bannières** communes, une couleur par événement ; **apparitions** dans le ciel libre. Voir [[Admin Abuse]].
+- **Tableau des joueurs** sur Tab. Voir [[Podium et classement]].
+- **Pancartes** du hub retirées. Voir [[Monde et zones]].
+- Vérifié : ordinateur, téléphone et tablette simulés, français et anglais, synchronisation avec de vrais lancements, console sans erreur du jeu.
+- Non testé : plusieurs vrais joueurs (tableau et bannières), vrai téléphone.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

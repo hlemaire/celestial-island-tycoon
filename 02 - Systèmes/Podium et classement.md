@@ -42,3 +42,6 @@ Les effets « x2 Chance » et « x2 Pièces » passent au-dessus de la fontaine 
 `DevTools ("Podium", nom, { { userId, score }, … })` impose un classement ; sans liste, le vrai revient.
 
 Vérifié : avatars R6 et R15, noms, places libres, tableaux, français et anglais. **Non revu à l'œil** : l'effet « x2 Pièces » à sa nouvelle hauteur ; caméra d'arrivée sur téléphone contrôlée par mesure seulement.
+
+## Tableau des joueurs (v127)
+Touche **Tab** : appui bref, il reste ouvert ; appui long, il se ferme au relâchement. Sur téléphone : Social > Joueurs. Il montre rang, Rebirths, niveau, argent, revenus et étiquettes (Créateur, Admin, VIP, Ami). Il remplace la liste de Roblox. Script : `PlayerListController`.

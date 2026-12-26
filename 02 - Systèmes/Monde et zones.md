@@ -66,5 +66,8 @@ Tour de toute la map à la caméra : hub, 4 zones et entrée de l'Arène, îlots
 - **Plantes** : `tidyPlants` déplace ou retire celles qui poussaient sur les pavés ; rochers retirés de l'allée Est.
 - **Arène** : arrivée avancée de 10 studs (`IslandService`), car la caméra de combat finissait dans un pilier de la porte.
 
+## Lampes et pancartes du hub (v127)
+Les pancartes qui traversaient les lampadaires sont retirées, les lampes restent. Les autres lampes et pancartes ont été écartées là où elles se touchaient, et le tablier des ponts ne scintille plus.
+
 ## Performance
 Environ 30 000 pièces après la v36, 60 images/s sur le PC de test. Une île complète en ajoute 2 300 à 2 800 (mesure v22). À essayer sur téléphone avant publication.

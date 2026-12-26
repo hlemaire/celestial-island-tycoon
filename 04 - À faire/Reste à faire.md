@@ -20,6 +20,7 @@ Retour à [[00 - Accueil]].
 - [ ] Regarder le podium du hub avec de vrais classements, après publication.
 - [ ] Une partie sur un vrai téléphone.
 - [ ] **Admin Abuse** à deux vrais joueurs et sur un vrai téléphone, son activé (voir [[Admin Abuse]]).
+- [ ] Tableau des joueurs (Tab) avec plusieurs vrais joueurs.
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]].
 
 ## Rentabilité (v46), dans cet ordre
