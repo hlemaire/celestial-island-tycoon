@@ -25,7 +25,8 @@ Founder, Developer, Moderator, Creator, Tester, Updates, Events. Seul Moderator 
 
 ## À savoir
 - Le jeu est annoncé « coming soon » : poster le lien dans announcements le jour de la sortie.
-- Mode Communauté : préparé mais **pas activé**, la charte Discord doit être acceptée par l'utilisateur.
+- Mode Communauté **activé** le 26 décembre, charte acceptée avec l'accord de l'utilisateur. Règles : rules. Messages de Discord et alertes de sécurité : mod-notes. Langue : anglais.
+- Pas encore fait : processus d'accueil (choix des rôles Updates et Events), demande Découverte.
 - Aucune invitation créée, personne d'invité.
 
 Voir [[Page Roblox et réglages]] et [[Reste à faire]].
