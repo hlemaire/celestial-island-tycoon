@@ -19,6 +19,7 @@ Retour à [[00 - Accueil]].
 - [ ] Une partie à deux vrais joueurs : arène, Golem, duo, **échange de pets**.
 - [ ] Regarder le podium du hub avec de vrais classements, après publication.
 - [ ] Une partie sur un vrai téléphone.
+- [ ] **Admin Abuse** à deux vrais joueurs et sur un vrai téléphone, son activé (voir [[Admin Abuse]]).
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]].
 
 ## Rentabilité (v46), dans cet ordre

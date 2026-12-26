@@ -1,6 +1,6 @@
 ---
 tags: [journal]
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Journal des étapes
 
@@ -289,6 +289,13 @@ Demande : on voyait le dos du podium en arrivant, les tableaux étaient à moiti
 - **Page Duo** redessinée, invitation reçue comprise. Voir [[Interface style brique]].
 - Vérifié en jeu : arrivée au hub, vues depuis plusieurs côtés, ouverture du classement au tableau, page Duo (seul, propriétaire, invité), verrouillage, départ avec confirmation, invitation refusée, français et anglais, ordinateur et téléphone simulé, console sans erreur.
 - Non testé : une vraie invitation acceptée entre deux joueurs ; la liste des joueurs a été vue avec des lignes d'essai.
+
+## 26 décembre 2026 : Admin Abuse (v121)
+Demande : des événements administrateur cinématiques avec le vrai avatar du propriétaire, un panneau complet et trois niveaux de droits.
+- **7 événements, 8 pouvoirs**, annonces, aperçu 3D, réglage « Effets de caméra ». Voir [[Admin Abuse]].
+- Corrigé pendant les tests : arrêt d'urgence bloqué par la limite d'actions, météores et éclairs trop souvent hors du champ de vision.
+- Vérifié : chaque événement en entier, droits, retour à la normale, fluidité, téléphone simulé, deux langues ; 189 scripts sans erreur de syntaxe.
+- Non testé : deux vrais joueurs, vrai téléphone, sons à l'oreille.
 
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

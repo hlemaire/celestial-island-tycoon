@@ -39,7 +39,8 @@ Le kit `Components` fournit `UI.new`, `Corner`, `Stroke`, `Gradient`, `Label`, `
 | `Shared.Config` | `UpgradeConfig`, `PotionConfig`, `EventConfig`, `BuildPadConfig`, `PremiumConfig`, `InteractionConfig` |
 | `Server.World` | `Architecture`, `Props`, `Zones`, `Arena`, `Signs`, `Machines`, `Droppers`, `BuildPads` (voir [[Monde et zones]]) |
 | `Server.Systems` | `PremiumService`, `PotionService`, `IslandService`, `UpgradeService`, `EventService`, `Events.Boss`, `Events.CoinRain` |
-| `Client.Controllers` | `PremiumController`, `EventController`, `ArenaController`, `InteractionController`, `AdminController` (`Pages`, `EventsPage`) |
+| `Client.Controllers` | `PremiumController`, `EventController`, `ArenaController`, `InteractionController`, `AdminController` (`Pages`, `EventsPage`, `AdminUI`), `AdminEventController` |
+| `Client.AdminAbuse` | Cinématiques des événements administrateur (voir [[Admin Abuse]]) |
 | `Client.EventFX` | `Manager`, `FX`, `DoubleCash`, `LuckBoost`, `CoinRain`, `Boss`, `GolemModel`, `Festival` |
 | `ReplicatedFirst` | `LoadingScreen`, `LoadingConfig`, `LoadingStart` |
 

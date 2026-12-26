@@ -1,10 +1,13 @@
 ---
 tags: [systeme, admin, securite]
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Panneau Admin
 
 Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**.
+
+## Page Admin Abuse (v121)
+Événements cinématiques, pouvoirs, annonce et pause, avec aperçu en 3D. Voir [[Admin Abuse]].
 
 ## Rebirths (v80, 25 déc.)
 Page **Joueurs**, carte violette « Rebirth » de la fiche du joueur.
@@ -30,7 +33,7 @@ Page **Joueurs**, carte violette « Rebirth » de la fiche du joueur.
 - Chaque appel est vérifié dans cet ordre :
   1. rang > 0, sinon « Accès refusé » ;
   2. action = texte de 32 caractères max, présente dans la table fixe `ACTIONS` (pas d'exécution de texte, pas d'injection possible) ;
-  3. limite d'appels : lecture 8/s, écriture 3/s ;
+  3. limite d'appels : lecture 8/s, écriture 3/s (compteur à part pour l'arrêt d'urgence) ;
   4. rang suffisant pour l'action ;
   5. cible résolue **par UserId uniquement**, jamais par nom ;
   6. on ne peut pas viser un admin de rang égal ou supérieur (sauf soi-même) ;
@@ -42,10 +45,11 @@ Page **Joueurs**, carte violette « Rebirth » de la fiche du joueur.
 |---|---|---|
 | Modérateur | 1 | lire, téléporter, soigner, expulser |
 | Administrateur | 2 | + argent, pets, constructions, événements, bannir |
-| Super administrateur | 3 | + paramètres serveur, **gérer les rôles** |
+| Super administrateur | 3 | + paramètres serveur, **gérer les rôles** 1 et 2 |
+| Propriétaire | 4 | + nommer les Super administrateurs, aucune pause entre les événements |
 
-- Rôles fixes : `GameConfig.AdminRoles` (Hiugy_frr `4199479226` = SuperAdmin). Ils ne peuvent pas être retirés depuis le jeu.
-- Rôles donnés en jeu (1 ou 2) : DataStore `IlesCelestes_AdminRoles_v1`. Seul le Super administrateur peut les modifier, et pas les siens.
+- Rôles fixes : `GameConfig.AdminRoles` (Hiugy_frr `4199479226` = Owner). Ils ne peuvent pas être retirés depuis le jeu.
+- Rôles donnés en jeu (1 à 3) : DataStore `IlesCelestes_AdminRoles_v1`. Le Super administrateur modifie les rangs 1 et 2, le Propriétaire aussi le rang 3 ; jamais les siens.
 - En Studio, `AdminsInStudio` donne le rang 3.
 
 ## Modules

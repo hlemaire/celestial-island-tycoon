@@ -1,18 +1,18 @@
 ---
 tags: [accueil, iles-celestes]
 aliases: [Accueil, Index, Home]
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Îles Célestes Tycoon : accueil
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 110** (25 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 121** (26 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]] · [[Audit technique]] · [[Skills pour les prochains jeux]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]] · [[Échanges de pets]] · [[Podium et classement]] · [[Serveur Discord]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Admin Abuse]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]] · [[Échanges de pets]] · [[Podium et classement]] · [[Serveur Discord]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
@@ -52,5 +52,6 @@ updated: 2026-12-25
 | Îles écartées et murs invisibles entre voisins (v82) | ✅ Terminé, mesuré avec les 8 îles complètes |
 | Échanges de pets, podium des trois premiers et tableaux au hub (v106) | ✅ Terminé, à tester à deux vrais joueurs |
 | Podium adossé au bord du hub, fontaine au centre, page Duo redessinée (v110) | ✅ Terminé, duo à tester à deux vrais joueurs |
+| Admin Abuse : 7 événements cinématiques, 8 pouvoirs, panneau et droits (v121) | ✅ Terminé, à tester à deux vrais joueurs |
 | Skills pour créer les prochains jeux | ✅ Écrits, pas encore essayés sur un nouveau jeu |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |
