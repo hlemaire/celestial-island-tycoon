@@ -28,8 +28,8 @@ Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
 
 ## Reste à faire
 - [x] Genre Simulation / Tycoon enregistré par l'utilisateur (bloqué jusqu'au 24 janvier 2027).
-- [x] Questionnaire de contenu envoyé le 25 décembre, corrigé et renvoyé le 26 : objets aléatoires payants **Oui**, échange d'objets achetés **Oui**. Note Roblox « minimale ». Nouvelles notes par pays en attente ; l'aperçu annonçait l'Australie en « Mature » (« General » avant).
-- [ ] Questionnaire, violence : « contre des humains » n'est pas coché, alors que les avatars Roblox comptent comme humains et que l'arène permet le combat entre joueurs. À décider par l'utilisateur.
+- [x] Questionnaire de contenu envoyé le 25 décembre, corrigé et renvoyé deux fois le 26 : objets aléatoires payants **Oui**, échange d'objets achetés **Oui**, violence contre des humains (arène entre joueurs) **et** contre le Golem. Violence : monde imaginaire, style enfantin, irréaliste, sans sang, souvent de loin et rarement de près.
+- Notes : Roblox « Mild » (légère), Australie « Mature ». Les autres pays sont en attente ; aperçu avant l'envoi : Europe PEGI 7, Amériques 10+, Allemagne 12+, Russie 16+, Brésil 18 ans avec le hasard payant et 14 ans sans.
 - [ ] Vérification d'âge. Pour les moins de 16 ans : 2FA, abonnement ou frais, évaluation.
 - [x] Dernière passe de test (v92) : réglages gardés après reconnexion, sons d'éclosion, de roue et de collecte, achat simulé, cadeau du jour, bouton PvP, téléphone simulé en anglais.
 - [x] Bouton « Quitter » en combat sur téléphone (v101).

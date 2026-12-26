@@ -8,7 +8,7 @@ Retour à [[00 - Accueil]].
 
 ## Avant de publier : à faire par toi
 - [x] **Tours de roue** : trois produits créés et reliés (v68, voir [[Roue de la chance]]).
-- [x] **Questionnaire de contenu** : envoyé, puis corrigé le 26 décembre (échanges : Oui). Reste la case « violence contre des humains » à décider, voir [[Page Roblox et réglages]].
+- [x] **Questionnaire de contenu** : envoyé, puis corrigé le 26 décembre (échanges et combats entre joueurs déclarés). Voir [[Page Roblox et réglages]].
 - [x] **Joueurs max = 8** dans les paramètres du lieu (voir [[Page Roblox et réglages]]).
 - [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
