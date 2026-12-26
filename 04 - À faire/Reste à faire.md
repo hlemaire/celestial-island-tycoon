@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Reste à faire
 
@@ -10,6 +10,8 @@ Retour à [[00 - Accueil]].
 - [x] **Tours de roue** : trois produits créés et reliés (v68, voir [[Roue de la chance]]).
 - [x] **Questionnaire de contenu** : envoyé, puis corrigé le 26 décembre (échanges et combats entre joueurs déclarés). Voir [[Page Roblox et réglages]].
 - [x] **Joueurs max = 8** dans les paramètres du lieu (voir [[Page Roblox et réglages]]).
+- [x] **Serveur Discord** créé (voir [[Serveur Discord]]).
+- [ ] Discord : accepter la charte Communauté, créer l'invitation, mettre le lien sur la page Roblox, donner les rôles du staff.
 - [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
 - [ ] Une partie à deux vrais joueurs : arène, Golem, duo, **échange de pets**.

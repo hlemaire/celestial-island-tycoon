@@ -12,7 +12,7 @@ updated: 2026-12-25
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]] · [[Audit technique]] · [[Skills pour les prochains jeux]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]] · [[Échanges de pets]] · [[Podium et classement]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]] · [[Échanges de pets]] · [[Podium et classement]] · [[Serveur Discord]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
