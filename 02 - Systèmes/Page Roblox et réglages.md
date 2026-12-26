@@ -36,3 +36,8 @@ Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
 - [x] Relecture avant sortie (v101) : prix des 15 produits identiques sur Roblox et dans le jeu. Pass, badges et réglages du lieu relus en v92, pas en v101 (autorisation manquante).
 - [ ] Vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs.
 - [ ] Publier.
+
+## Âge des joueurs (vu le 26 décembre 2026)
+- La page publique affiche « Moyenne, + de 16 ans » alors que la note Roblox est « Mild » : un nouveau jeu est d'abord réservé aux 16 ans et plus.
+- Pour l'ouvrir aux moins de 16 ans : 100 joueurs très engagés (0 au 26 décembre) et des frais remboursables de 1 000 Robux. Identité, 2FA, détails et questionnaire : déjà validés.
+- Lien social : Discord, « Join our Discord! ».
