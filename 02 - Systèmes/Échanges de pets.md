@@ -23,7 +23,7 @@ Un réglage des Paramètres permet de ne plus recevoir de demandes.
 | Épique | 130 |
 | Exclusif | 400 |
 
-+5 % par niveau. « Équilibré » : entre 0,8 et 1,25 fois ce qui est donné. C'est un conseil, pas une limite.
++5 % par niveau. Les mutations suivent le pet et augmentent sa valeur (v136, voir [[Système de pets]]). « Équilibré » : entre 0,8 et 1,25 fois ce qui est donné. C'est un conseil, pas une limite.
 
 ## Protections (serveur)
 - Les pets favoris sont refusés.

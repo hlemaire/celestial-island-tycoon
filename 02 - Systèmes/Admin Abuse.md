@@ -6,7 +6,7 @@ updated: 2026-12-26
 
 Retour à [[00 - Accueil]]. Créé en **v121**. Voir aussi [[Panneau Admin]] et [[Événements et potions]].
 
-Événements cinématiques lancés par les administrateurs, avec le vrai avatar de Hiugy_frr en géant au-dessus des îles. Spectacle seulement : ni argent, ni constructions, ni pets, ni sauvegarde ne changent.
+Événements cinématiques lancés par les administrateurs, avec le vrai avatar de Hiugy_frr en géant au-dessus des îles. Depuis la **v136**, chaque événement ouvre sur une cinématique commune, transforme la map, donne un bonus au serveur et une mutation permanente aux pets équipés. Constructions et Rebirths ne changent pas.
 
 ## Événements et pouvoirs
 | Événement | Rang | Durée (s) |
@@ -20,6 +20,23 @@ Retour à [[00 - Accueil]]. Créé en **v121**. Voir aussi [[Panneau Admin]] et 
 | Ascension finale | Super Admin | 50 à 240 |
 
 Pouvoirs : Avatar géant, Foudre (Staff), Pluie de météores (Staff), Contrôle de la gravité, Portail céleste, Rayon divin, Arrêt du temps, Lévitation des îles. Trois en même temps au maximum.
+
+## Effets en jeu (v136)
+| Événement | Bonus pendant l'événement | Mutation des pets équipés |
+|---|---|---|
+| Arrivée du Dieu | Production x2 | Divin |
+| Tempête de météores | Éclats à ramasser, production x1,25 | Ardent |
+| Apocalypse céleste | XP des pets x5, production x1,5 | Ombral |
+| Jugement divin | Collecte x2 | Sacré |
+| Corruption du monde | Chance x2 | Corrompu |
+| Chaos des îles | Production x1,5 | Chaotique |
+| Ascension finale | Production x2, collecte et chance x1,5, XP x3 | Céleste |
+
+- **Mutations** : détails et règles dans [[Système de pets]]. Il faut être présent, pets équipés, au moment où elles tombent (`MutateAt`).
+- **Scène commune** : tout le serveur voit les mêmes plans (arrivée, visage, dialogue, monde). Un joueur en combat ou en échange garde la main et voit seulement le dialogue.
+- **Map** : couleurs, matières et ciel changent en vague depuis le centre, puis reviennent. Local à chaque client, rien n'est modifié sur le serveur.
+- **Sons** : les bips sont remplacés par de vrais sons enregistrés (tonnerre, impacts, chœurs, explosions).
+- Scripts : `AbuseEffects`, `AbuseFragments` (serveur) ; `MapController`, `DialogueController` (client). Textes et bonus : `AdminAbuseConfig.Scenes`.
 
 ## Utiliser
 Bouton Admin, page **Admin Abuse** : choisir, regarder l'aperçu en 3D, régler durée et intensité, « Lancer l'événement ». « Tout arrêter » coupe tout, tout de suite. La page envoie aussi une annonce à tout le serveur et règle la pause entre deux événements.
@@ -40,7 +57,7 @@ Bouton Admin, page **Admin Abuse** : choisir, regarder l'aperçu en 3D, régler 
 - Pendant un événement Admin Abuse, les événements automatiques attendent.
 
 ## Où apparaissent les événements (v127)
-- Huit couloirs de ciel libres autour de la carte : géant, plateforme et portails n'y touchent ni le hub, ni les zones, ni les îles. Le Jugement divin se place à côté du hub.
+- Huit couloirs de ciel libres autour de la carte : géant, plateforme et portails n'y touchent ni le hub, ni les zones, ni les îles. Depuis la v136, le Jugement divin aussi.
 - Seule la Tempête de météores touche les îles, c'est voulu.
 - Hauteurs dans `CinematicController` (`FEET`, `FEET_SKY`).
 

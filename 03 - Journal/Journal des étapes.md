@@ -305,5 +305,17 @@ Demande : événements collés au hub, pancartes dans les lampes, tableau sur Ta
 - Vérifié : ordinateur, téléphone et tablette simulés, français et anglais, synchronisation avec de vrais lancements, console sans erreur du jeu.
 - Non testé : plusieurs vrais joueurs (tableau et bannières), vrai téléphone.
 
+## 26 décembre 2026 : Admin Abuse change vraiment le jeu (v136)
+Demande : même scène pour tous avec dialogue, effets sur le jeu, pets qui cumulent les raretés, map transformée, vrais sons.
+- **Cinématique commune**, dialogues, bonus de serveur, map transformée, sons remplacés. Voir [[Admin Abuse]].
+- **7 mutations** de pets, permanentes et cumulables. Voir [[Système de pets]].
+- Corrigé pendant les tests : scène masquée par les fenêtres, dialogue sur les boutons d'attaque au téléphone, auras invisibles, plafond de bonus qui annulait les mutations.
+- **Incident** : le premier test a écrit dans la vraie sauvegarde de Hiugy_frr (3 pets et une mutation ajoutés), car Studio a maintenant accès au vrai DataStore. Ces ajouts ont été retirés. Un peu d'argent ou d'XP gagné pendant environ 3 minutes a pu rester, et deux lignes d'essai sont dans l'historique Admin.
+- Vérifié : les 7 événements joués, pouvoirs lancés, map restaurée, mutations cumulées et relues après reconnexion, échange complet, ordinateur, téléphone et tablette simulés, français et anglais, 198 scripts sans erreur de syntaxe.
+- Non testé : plusieurs vrais joueurs, vrai téléphone, sons à l'oreille.
+
+> [!warning] Tester dans Studio sans toucher à la vraie sauvegarde
+> Avant Play : attribut `TestStore = true` sur `ServerStorage` (magasin en mémoire). Vérifier `DevTools State` : `SaveMode` doit valoir `StudioMemory`. Retirer l'attribut avant de sauvegarder.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

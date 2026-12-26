@@ -54,3 +54,22 @@ Capacité 50 par défaut, doublons gérés, favoris protégés contre la suppres
 - **Correctif :** index explicite `i = #self.Parts + 1` pour les quatre tables (pièces, repos, os, transparence) ; os inconnu ou absent = `false` (suit la base).
 - **Vérifié :** 18 pets × 3 échelles × (dans/hors workspace) avec saut, marche, attente : écart max 0,00001 stud (avant : jusqu'à 1,9). En jeu : pets qui suivent (attente + course), aperçus animés, éclosion réelle : écart 0.
 - **Piège de test :** comparer des pièces par `GetFullName` est faux (noms en double : Eye, Ear…). Utiliser l'instance comme clé.
+
+## Mutations (v136)
+Chaque événement [[Admin Abuse]] donne la sienne aux pets équipés. Elles sont permanentes, se cumulent, et chacune ne s'obtient qu'une fois par pet.
+
+| Lettre | Mutation | Bonus du pet | Valeur d'échange |
+|---|---|---|---|
+| D | Divin | +15 % | +60 % |
+| F | Ardent | +10 % | +40 % |
+| A | Ombral | +15 % | +60 % |
+| J | Sacré | +12 % | +50 % |
+| C | Corrompu | +10 % | +40 % |
+| X | Chaotique | +12 % | +50 % |
+| S | Céleste | +20 % | +80 % |
+| | Les sept ensemble | +16 % en plus | +120 % en plus |
+
+- Le plafond de bonus des pets monte avec les mutations (`CapShare`), sinon une équipe forte n'y gagnait rien.
+- Affichage : aura sur le pet, pastilles dans l'inventaire et l'échange.
+- Sauvegarde : champ `M` du pet, une lettre par mutation. **Ne jamais changer ni réutiliser une lettre.** Valeur invalide : nettoyée au chargement.
+- Scripts : `Shared.Config.MutationConfig`, `PetService.Mutate`, `UI.MutationArt`. Test : `DevTools ("Mutate", nom, "GodMode")`.
