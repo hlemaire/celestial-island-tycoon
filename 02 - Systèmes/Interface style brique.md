@@ -25,7 +25,7 @@ Cubique, inspirée des briques : relief et profondeur, bordures **bleu nuit** é
 - Les deux utilisent un `UIScale` (`fitScale`) pour s'adapter à l'écran. La structure n'a pas changé, seulement l'apparence.
 
 ## Fenêtre brique commune (v7, 21 déc.)
-Utilisée par **Améliorations** et **Îles** ; Duo l'a quittée en v110, voir plus bas (maquette fournie par l'utilisateur, reconstruite en vrais éléments, sans image de fond).
+Utilisée par **Îles**, Constructions, Rebirth, Profil et Classement ; Améliorations l'a quittée en v168 ; Duo l'a quittée en v110, voir plus bas (maquette fournie par l'utilisateur, reconstruite en vrais éléments, sans image de fond).
 | Fonction | Rôle |
 |---|---|
 | `UI.BrickWindow(props)` | Fenêtre 880×470 bleu-violet : grande icône PNG qui déborde en haut à gauche, titre blanc contour bleu nuit, croix rouge, cubes d'herbe aux coins, `Body` 840×352. Ouverture `Back` depuis 0,72, fermeture `Quad`. `UI.OpenExclusive`, mise à l'échelle à droite de la barre latérale (0,6 sur mobile 812×375). `OnOpen` / `OnClose` |
@@ -154,3 +154,10 @@ Refaite à la demande de l'utilisateur : éléments trop collés, et une couronn
 - Zones tactiles d'au moins 44 px, y compris la croix de toutes les fenêtres `Look.Window`.
 - `Look.Avatar` : portrait rond commun à Duo et Échanges.
 - Côté serveur, rien n'a changé (`PlotService.HandleDuo`).
+
+## Améliorations (v168)
+- Fenêtre `Look.Window` 940 x 540 (violet, liseré doré, ruban), comme Cadeaux et Arsenal. Script `UpgradesController`.
+- Trois grandes cartes : Vitesse (bleu, vrai tapis 3D), Collecte (violet), Revenus (or). Chacune montre le niveau, le bonus actuel, le bonus suivant en vert, dix crans et le prix.
+- Bouton vert si on peut payer, gris sinon, jaune « MAX » au niveau 10. Argent du joueur en haut à droite.
+- Téléphone : bouton d'achat plus haut (44 px).
+- Prix et bonus inchangés (`UpgradeConfig`).

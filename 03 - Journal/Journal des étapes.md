@@ -374,5 +374,10 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Il faut maintenant exactement les mêmes mutations. Les favoris restent protégés.
 - Vérifié en jeu : niveaux 2, 5 et 9, mutations différentes refusées, favori refusé, bouton, reconnexion. Voir [[Système de pets]].
 
+## 27 déc. 2026 : menu Améliorations refait (v168)
+- Nouveau design en trois grandes cartes colorées, avec le bonus actuel et le suivant. Voir [[Interface style brique]].
+- Prix mieux arrondis à l'affichage : 8 700 s'écrit 8.7K et non 8.69K.
+- Vérifié : achats, argent insuffisant, niveau maximum, ordinateur, téléphone simulé, anglais.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
