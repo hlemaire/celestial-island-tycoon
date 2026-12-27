@@ -369,5 +369,10 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Messages du serveur refaits en embeds, première annonce de mise à jour postée, tâche automatique créée. Voir [[Serveur Discord]].
 - Les versions 157, 163 et 164 sont indiquées comme publiées par Roblox.
 
+## 27 déc. 2026 : fusion à niveaux différents (v166)
+- Trois pets de la même espèce fusionnent quel que soit leur niveau, même s'ils sont équipés. Avant, les pets équipés n'étaient pas comptés.
+- Il faut maintenant exactement les mêmes mutations. Les favoris restent protégés.
+- Vérifié en jeu : niveaux 2, 5 et 9, mutations différentes refusées, favori refusé, bouton, reconnexion. Voir [[Système de pets]].
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

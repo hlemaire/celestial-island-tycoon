@@ -56,9 +56,9 @@ Capacité 50 par défaut, doublons gérés, favoris protégés contre la suppres
 - **Piège de test :** comparer des pièces par `GetFullName` est faux (noms en double : Eye, Ear…). Utiliser l'instance comme clé.
 
 ## Fusion (v146)
-- **Doré** (Rebirth 3) : trois pets de la même espèce. **Arc-en-ciel** (Rebirth 8) : trois pets dorés de la même espèce.
+- **Doré** (Rebirth 3) : trois pets de la même espèce **avec exactement les mêmes mutations** (v166). **Arc-en-ciel** (Rebirth 8) : pareil avec trois pets dorés. **Le niveau ne compte pas.**
 - Exemple mesuré, Renard niveau 5 : +22 %, puis +34 % doré, puis +49 % arc-en-ciel.
-- Le pet choisi garde le meilleur niveau et toutes les mutations ; les deux autres disparaissent, après confirmation. Les autres pets équipés ne sont pas utilisés.
+- Le pet choisi garde le meilleur niveau et ses mutations ; les deux autres disparaissent, après confirmation. Les pets équipés comptent (pris en dernier, le pet obtenu reprend leur place) ; les favoris ne sont jamais pris. Règle unique : `MutationConfig.CanFuse`.
 - Bouton « Fusionner » dans la fiche du pet. Lettres `G` et `R` du champ `M` : ne jamais les changer.
 - Scripts : `PetService.Fuse`, `MutationConfig.Fusions`, `Shared.Util.PetGild`.
 
