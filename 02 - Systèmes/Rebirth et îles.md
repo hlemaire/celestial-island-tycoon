@@ -22,6 +22,23 @@ Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style briq
 - La fenêtre Rebirth montre les neuf nouveautés ; après un Rebirth, une fenêtre « Nouveauté ! » propose de l'essayer.
 - Réglages : `Shared.Config.FeatureConfig`. Les terres restent, en plus.
 
+## Refonte visuelle des terres (v157)
+| Terre | Grand décor de fond | Constructions refaites |
+|---|---|---|
+| Mines | falaise, géode ouverte, cristaux géants, voie suspendue | Rails Turbo (looping), Grande Mine, Filon Géant |
+| Chimique | fiole colossale, tubes, champignons géants | Pompe à Élixir, Cuve Monumentale, Serre aux Potions |
+| Énergie | tour foudroyée sous un orage | Bobines Jumelles, Anneau de Foudre |
+| Stellaire | croissant de lune, planètes, îlots | Cœur Stellaire |
+| Fusion | soleil artificiel tenu par quatre griffes | Tours de Refroidissement, Réacteur à Fusion |
+| Légendaire | gardien d'or, soleil rayonnant, colonnade | Trésor Royal, Palais Doré, Arbre Légendaire |
+
+- Chaque terre a aussi son sol, son pont, son entrée, sa place centrale et ses petits décors.
+- 14 constructions sur 24 refaites. Gardées telles quelles : les six machines à wagonnet, Phare Électrique, Télescope d'Or, Portail des Étoiles, Dôme de Contrôle.
+- Prix, revenus, emplacements et sauvegardes inchangés.
+- Scripts dans `Server.World` : `ScapeKit` (outils), `LandScapes` (décors), `LandMonuments` (constructions). `Lands` les assemble ; `Lands.Contains` compte la terrasse du fond.
+- Piège : une pièce transparente placée derrière du verre disparaît. Le liquide d'une fiole doit être opaque.
+- Nuages d'horizon repoussés à 690 studs et plus : l'un recouvrait la terre de Fusion.
+
 ## Terres : principe (v50) : chaque Rebirth agrandit l'île
 > [!important] Remplace le principe v39 ci-dessous
 > Avant, une petite île à droite changeait seulement d'apparence. Maintenant, chaque Rebirth **ajoute une vraie terre** reliée par un pont, où l'on marche, construit et récolte.

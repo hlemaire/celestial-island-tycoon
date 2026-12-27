@@ -339,5 +339,10 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Le menu admin peut donner n'importe quel pet : doré, arc-en-ciel, avec les mutations d'événements.
 - Testé : combinaisons, demandes invalides refusées, rang insuffisant, reconnexion, téléphone simulé, anglais.
 
+## 27 déc. 2026 : refonte des terres de Rebirth (v157)
+- Six grands décors, six entrées et 14 constructions refaits, voir [[Rebirth et îles]].
+- Testé dans Studio : ponts et cristaux accessibles, console propre, téléphone simulé, titres anglais. 60 images/s sur l'ordinateur avec les huit îles remplies (92 000 pièces).
+- Reste à tester : fluidité sur un vrai téléphone.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
