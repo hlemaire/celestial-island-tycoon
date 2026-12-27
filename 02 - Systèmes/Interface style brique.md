@@ -138,6 +138,12 @@ Refaite à la demande de l'utilisateur, qui n'aimait pas le fond des cases. Styl
 | ![[Gift_glow.png\|60]] lueur | 120139242758600 |
 | ![[Gift_pattern.png\|60]] motif de fond | 86311102972586 |
 
+## Titres au-dessus des joueurs (v151)
+- Plaques Fondateur, Super Admin, Admin, Modérateur et VIP, puis nom doré, niveau et Rebirths. Mêmes titres dans le chat.
+- Source unique : `Shared.Util.Titles` ; affichage : `TitleController` (visible jusqu'à 90 studs).
+- Cachés pour un admin invisible et pour les autres joueurs en combat. Les bulles de chat passent au-dessus.
+- Le nom Roblox d'origine est masqué (`NameDisplayDistance = 0`).
+
 ## Page Duo (v110, 25 déc.)
 Refaite à la demande de l'utilisateur : éléments trop collés, et une couronne dessinée en blocs. Même style que Cadeaux et Échanges (`Look.Window`, 1000 x 548).
 - **Deux grandes cartes** face à face : le propriétaire (vraie couronne 3D, `Icons.Ids.Crown`) et le partenaire, reliés par un cœur qui bat quand le duo est formé.

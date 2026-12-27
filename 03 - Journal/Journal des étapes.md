@@ -327,5 +327,13 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Vérifié : un Rebirth réel, les quatre armes, boss, bénédictions, fusions, Golem, reconnexion, ancien profil, ordinateur et téléphone simulés, français et anglais, 209 scripts sans erreur de syntaxe. Tout sur le magasin de test.
 - Durées simulées, pas jouées. Non testé : deux vrais joueurs (dont l'arène entre joueurs avec les nouvelles armes), vrai téléphone, tablette, manette.
 
+## 27 déc. 2026 : duo équitable, admin, titres (v151)
+- Duo revu : le propriétaire paie, le partenaire aide et gagne un bonus.
+- Admin : remise à zéro complète, page Objets Robux.
+- Titres au-dessus des joueurs et dans le chat.
+- Partie complète jouée par script jusqu'au Rebirth 7 : toutes les constructions achetables, aucune erreur. 100 œufs ouverts jusqu'à l'inventaire plein.
+- Corrigé : œuf perdu quand l'inventaire était plein, fenêtres « Nouveauté » empilées, joueur sans île sur un serveur plein.
+- Pas testable seul : duo à deux vrais joueurs, île rendue par un départ, titres des autres joueurs en combat.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

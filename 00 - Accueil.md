@@ -7,7 +7,7 @@ updated: 2026-12-26
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 146** (27 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 151** (27 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -50,6 +50,7 @@ updated: 2026-12-26
 | Fenêtre Cadeaux redessinée, roue toujours visible à droite, bouton cadeau sans texte (v73) | ✅ Terminé, vu sur ordinateur, téléphone et tablette simulés |
 | HUD replacé sur les bords, menu Admin redessiné, don de Rebirths (v80) | ✅ Terminé, vu sur ordinateur, téléphone et tablette simulés |
 | Une nouveauté par Rebirth, quatre armes, Épreuves célestes, fusion de pets, argent ralenti (v146) | ✅ Terminé, vu sur ordinateur et téléphone simulés |
+| Duo sans triche, remise à zéro et objets Robux dans l'admin, titres au-dessus des joueurs (v151) | ✅ Terminé, duo à essayer à deux vrais joueurs |
 | Îles écartées et murs invisibles entre voisins (v82) | ✅ Terminé, mesuré avec les 8 îles complètes |
 | Échanges de pets, podium des trois premiers et tableaux au hub (v106) | ✅ Terminé, à tester à deux vrais joueurs |
 | Podium adossé au bord du hub, fontaine au centre, page Duo redessinée (v110) | ✅ Terminé, duo à tester à deux vrais joueurs |

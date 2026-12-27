@@ -6,6 +6,12 @@ updated: 2026-12-26
 
 Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**.
 
+## Remise à zéro et objets Robux (v151)
+- **Joueurs > Réinit. > TOUT REMETTRE À ZÉRO** : argent, île, Rebirths, pets, objets offerts. Confirmation demandée, définitif. Les reçus d'achat, la langue et les réglages restent ; les pass achetés sur Roblox aussi.
+- Page **Objets Robux** : offrir ou retirer un pass (Revenus x2, Collecte auto, VIP, Grand sac), et +1 / -1 sur l'Œuf Stellaire, le Chat Stellaire, les trois boosts et les tours de roue.
+- Un pass vraiment acheté affiche « Acheté » et ne se retire pas.
+- Super admin et propriétaire seulement. Actions : `ResetPlayer`, `ShopInfo`, `SetPass`, `ShopItem`.
+
 ## Page Admin Abuse (v121)
 Événements cinématiques, pouvoirs, annonce et pause, avec aperçu en 3D. Voir [[Admin Abuse]].
 

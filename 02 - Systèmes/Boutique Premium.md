@@ -32,6 +32,10 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 - Le créateur du jeu possède d'office ses propres pass : il voit « Activé » et profite des bonus (multiplicateur x2.50 dès le départ). Pour voir les prix ou tester un vrai achat de pass, utiliser un autre compte.
 - Un pass ou un produit ne se supprime pas sur Roblox : le retirer de la vente à la place.
 
+### Pass offerts et œufs en attente (v151)
+- Un pass offert par un admin est gardé dans `Premium.Gifts`, à part des achats.
+- Œuf gagné avec l'inventaire plein : mis de côté (`Premium.Waiting`), il s'ouvre dès qu'une place se libère, même après une reconnexion.
+
 ### Packs de pièces (v52)
 Onglet « Pièces », ouvert par le « + » de la barre d'argent. Le montant suit la production du joueur : il reste utile à tous les niveaux.
 

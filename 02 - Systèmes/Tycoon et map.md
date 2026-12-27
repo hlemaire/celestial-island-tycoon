@@ -12,7 +12,11 @@ Retour à [[00 - Accueil]].
 ## Tycoon
 - 20 constructions dans l'ordre de progression, achetées par dalles physiques sur l'île.
 - Collecteur physique, convoyeur animé, mode duo avec droits, sauvegarde.
-- Duo (v92) : quand le partenaire collecte, chacun reçoit la moitié ; quand le propriétaire collecte, il garde tout. Réglage : `GameConfig.DuoCollectShare` (0,5).
+- Duo (v151) : l'île se paie **toujours avec l'argent du propriétaire**, même quand le partenaire construit. Un ami riche ne peut plus acheter l'île d'un autre.
+  - Collecte : le propriétaire reçoit 100 %, le partenaire un petit bonus calculé sur **sa propre** production. Revenus : +10 % chacun.
+  - Récolte d'une terre : limitée au plus petit des deux revenus.
+  - Réglages : `GameConfig.DuoIncomeBonus`, `DuoHelpShare`, `DuoHelpMaxSeconds`, `DuoHelpMinPerLevel`.
+- Serveur plein (v151) : un joueur arrivé sans île reçoit la première qui se libère.
 - Départ du propriétaire (v92) : le contenu du collecteur lui est versé avant la sauvegarde.
 - 8 plots de joueurs, hub central en croix, îles flottantes et ponts.
 - Affichages 3D réduits (portée 18 studs, invites à 10–12 studs). Écran de chargement avec avatar, barre et fondu.
