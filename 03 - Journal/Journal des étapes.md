@@ -350,5 +350,11 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Testé dans Studio : 30 jours simulés pour six profils, réclamations, double réclamation refusée, reconnexion, Rebirth réel, téléphone simulé, anglais.
 - À surveiller : équilibre des œufs épiques et des pets dorés offerts.
 
+## 27 déc. 2026 : Pack de départ complété et offrable (v161)
+- Pack à 79 Robux : ajout d'un Requin garanti. Voir [[Boutique Premium]].
+- Menu admin, Objets Robux : bouton pour l'offrir. Voir [[Panneau Admin]].
+- Testé dans Studio : don, second don refusé, modérateur refusé, achat simulé, reçu rejoué, téléphone simulé, anglais.
+- Reste : la description du produit sur Roblox ne cite pas encore le Requin.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

@@ -25,7 +25,7 @@ Retour à [[00 - Accueil]]. Créée en **v27**, produits en **v28**, visuels en 
 | VIP | 499 | +25 % de production, cadeau du jour doublé, 8 h hors ligne, titre doré dans le tchat | 2132683682 |
 | Grand sac | 99 | +50 places de pets | 2130319735 |
 
-**Pack de départ** : 79 Robux, un seul par joueur, un boost Production et un boost Monnaie de 30 min. `ProductId = 3750924802`.
+**Pack de départ** : 79 Robux, un seul par joueur, un Requin (pet rare, +50 % de revenus) depuis la v161, un boost Production et un boost Monnaie de 30 min. Ni pièces ni œuf dedans : le pack deviendrait un achat lié au hasard, bloqué dans certains pays. `ProductId = 3750924802`.
 
 - Tant qu'un identifiant vaut 0, la boutique affiche « Bientôt » et l'achat est refusé.
 - La possession d'un pass est demandée à Roblox à chaque connexion, jamais sauvegardée.
