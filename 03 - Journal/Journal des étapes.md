@@ -335,5 +335,9 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Corrigé : œuf perdu quand l'inventaire était plein, fenêtres « Nouveauté » empilées, joueur sans île sur un serveur plein.
 - Pas testable seul : duo à deux vrais joueurs, île rendue par un départ, titres des autres joueurs en combat.
 
+## 27 déc. 2026 : don de pets dorés et mutés (v152)
+- Le menu admin peut donner n'importe quel pet : doré, arc-en-ciel, avec les mutations d'événements.
+- Testé : combinaisons, demandes invalides refusées, rang insuffisant, reconnexion, téléphone simulé, anglais.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

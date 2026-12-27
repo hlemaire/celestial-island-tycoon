@@ -6,6 +6,11 @@ updated: 2026-12-26
 
 Retour à [[00 - Accueil]]. Style : [[Interface style brique]]. Créé en **v8**.
 
+## Donner n'importe quel pet (v152)
+- Page **Pets** : espèce, puis Normal / Doré / Arc-en-ciel, puis une ou plusieurs mutations d'événements (ou « Toutes »), niveau et quantité.
+- L'aperçu montre le pet tel qu'il sera donné, avec son bonus. L'inventaire du joueur affiche les mutations.
+- Côté serveur : `GivePet` accepte `Muts` (lettres de `MutationConfig`), nettoyé et vérifié. Administrateur et plus.
+
 ## Remise à zéro et objets Robux (v151)
 - **Joueurs > Réinit. > TOUT REMETTRE À ZÉRO** : argent, île, Rebirths, pets, objets offerts. Confirmation demandée, définitif. Les reçus d'achat, la langue et les réglages restent ; les pass achetés sur Roblox aussi.
 - Page **Objets Robux** : offrir ou retirer un pass (Revenus x2, Collecte auto, VIP, Grand sac), et +1 / -1 sur l'Œuf Stellaire, le Chat Stellaire, les trois boosts et les tours de roue.
