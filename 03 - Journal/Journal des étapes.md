@@ -344,5 +344,11 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Testé dans Studio : ponts et cristaux accessibles, console propre, téléphone simulé, titres anglais. 60 images/s sur l'ordinateur avec les huit îles remplies (92 000 pièces).
 - Reste à tester : fluidité sur un vrai téléphone.
 
+## 27 déc. 2026 : quêtes et temps de jeu variés (v159)
+- Tirage par joueur et par jour, voir [[Récompenses et fidélisation]].
+- Onglet « Amis et codes » : les quatre cases « +5 % » tiennent dans la carte.
+- Testé dans Studio : 30 jours simulés pour six profils, réclamations, double réclamation refusée, reconnexion, Rebirth réel, téléphone simulé, anglais.
+- À surveiller : équilibre des œufs épiques et des pets dorés offerts.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

@@ -26,8 +26,8 @@ Bouton à droite de la barre d'argent : l'image du cadeau seule, sans texte (v73
 Fenêtre entièrement redessinée en **v73** : cinq onglets à gauche, la roue à droite. Voir [[Interface style brique]].
 
 - **Du jour** : cycle de 7 cadeaux. Un jour manqué ne fait rien perdre. Changement à minuit UTC.
-- **Temps de jeu** : 5, 10, 20, 30, 45 et 60 minutes, remis à zéro chaque jour.
-- **Quêtes** : 3 par jour tirées parmi 6, plus un Œuf Lagon quand les trois sont finies.
+- **Temps de jeu** : 5, 10, 20, 30, 45 et 60 minutes, remis à zéro chaque jour. Cadeaux tirés pour chaque joueur (v159, voir plus bas).
+- **Quêtes** : 3 par jour tirées parmi 13, plus une récompense variable quand les trois sont finies (v159, voir plus bas).
 - **Collection** : paliers à 3, 6, 10, 14 et 18 espèces, pour +5, +5, +10, +10 et +20 % de production permanente. Les pets de la boutique ne comptent pas.
 - **Amis et codes** : +10 % de production par ami présent, +30 % au maximum.
 - **Roue**, à droite de tous les onglets : un tour gratuit toutes les 24 h, puis des tours en Robux. Voir [[Roue de la chance]].
@@ -55,3 +55,13 @@ Envoyées à Roblox depuis le serveur : étapes du guide, passage en boutique, e
 
 ## Tester (`ServerStorage.DevTools`)
 `Pass`, `Friends`, `Reward`, `Clock`, `RewardSet`, `Analytics`, `NextEvent` (voir [[Outils et astuces de test]]).
+
+## Tirage du jour adapté au joueur (v159)
+- Quêtes et cadeaux de temps de jeu sont tirés chaque jour à minuit UTC, pour chaque joueur, puis sauvegardés. Aucune quête deux jours de suite.
+- **13 quêtes** : collecter, vider le collecteur, œufs, œufs rares, œufs épiques, construire, améliorer, jouer, cadeaux de jeu, potions, cristaux, vagues d'épreuve, roue. Certaines demandent un Rebirth ; objectifs plus grands ensuite. Jamais une quête impossible.
+- **Puissance** du joueur (`RewardConfig.Power`) : sa meilleure production, et au moins celle d'un joueur habituel de son Rebirth.
+- **Œufs offerts** : parmi les trois meilleurs que cette puissance peut payer, jamais moins que l'Œuf Lagon. L'œuf du jour 7 suit aussi.
+- Tour de roue dès le Rebirth 1. Pet épique doré possible dès le Rebirth 3 (bonus des trois quêtes) ou 4 (60 minutes).
+- Après un Rebirth, l'objectif « Collecter » est réduit.
+- Réglages : `RewardConfig` (`Gifts`, `Quests`, `QuestPool`, `QuestBonusPool`). Tirage : `Systems.RewardPicker`. Profil : `Quests[].R`, `QuestPrize`, `GiftSet`, `Peak`.
+- La roue garde ses lots fixes, car ses chances sont affichées avant l'achat.
