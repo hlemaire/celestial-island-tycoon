@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 # Reste à faire
 
@@ -21,6 +21,9 @@ Retour à [[00 - Accueil]].
 - [ ] Une partie sur un vrai téléphone.
 - [ ] **Admin Abuse** à deux vrais joueurs et sur un vrai téléphone, son activé (voir [[Admin Abuse]]).
 - [ ] Admin Abuse : écouter les nouveaux sons, et juger si les bonus des mutations sont bien dosés.
+- [ ] Jouer une vraie heure sans pass : vérifier la durée d'un Rebirth (v146, environ 90 min simulées).
+- [ ] Arène entre joueurs avec les quatre armes et la parade, à deux vrais joueurs.
+- [ ] Épreuves célestes au-delà de la vague 10 : difficulté à juger en jouant.
 - [ ] Tableau des joueurs (Tab) avec plusieurs vrais joueurs.
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]].
 

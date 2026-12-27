@@ -1,24 +1,40 @@
 ---
 tags: [systeme, rebirth, iles]
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 # Rebirth et îles débloquables
 
 Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style brique]], [[Plateformes de construction]].
 
-## Version actuelle (v50) : chaque Rebirth agrandit l'île
+## Une nouveauté par Rebirth (v146)
+| Rebirth | Nouveauté | Ce qu'elle change |
+|---|---|---|
+| 1 | Épreuves célestes | vagues d'ennemis, voir [[Combat et arène entre joueurs]] |
+| 2 | Marteau du tonnerre | arme lente et forte |
+| 3 | Pets dorés | fusion de trois pets, voir [[Système de pets]] |
+| 4 | Double saut | rebond en l'air |
+| 5 | Dagues jumelles | arme très rapide |
+| 6 | Ailes célestes | planer en gardant saut enfoncé |
+| 7 | Lance stellaire | arme à longue portée |
+| 8 | Pets arc-en-ciel | fusion de trois pets dorés |
+| 9 | Épreuves cauchemar | ennemis plus forts, récompenses doublées |
+
+- La fenêtre Rebirth montre les neuf nouveautés ; après un Rebirth, une fenêtre « Nouveauté ! » propose de l'essayer.
+- Réglages : `Shared.Config.FeatureConfig`. Les terres restent, en plus.
+
+## Terres : principe (v50) : chaque Rebirth agrandit l'île
 > [!important] Remplace le principe v39 ci-dessous
 > Avant, une petite île à droite changeait seulement d'apparence. Maintenant, chaque Rebirth **ajoute une vraie terre** reliée par un pont, où l'on marche, construit et récolte.
 
 | Rebirth | Terre gagnée | Prix du Rebirth | Construction exigée |
 |---|---|---|---|
-| 1 | Mines | 2,5M | Statue du Gardien |
-| 2 | Chimique | 65M | dernière des Mines |
-| 3 | Énergie | 700M | dernière de la terre Chimique |
-| 4 | Stellaire | 3,5B | dernière de la terre d'Énergie |
-| 5 | Fusion | 18B | dernière de la terre Stellaire |
-| 6 | Légendaire | 85B | dernière de la terre de Fusion |
-| 7 et plus | bonus seulement | 550B, puis x1,35 | dernière de la terre Légendaire |
+| 1 | Mines | 1,5M | Statue du Gardien |
+| 2 | Chimique | 6M | dernière des Mines |
+| 3 | Énergie | 24M | dernière de la terre Chimique |
+| 4 | Stellaire | 96M | dernière de la terre d'Énergie |
+| 5 | Fusion | 380M | dernière de la terre Stellaire |
+| 6 | Légendaire | 1,5B | dernière de la terre de Fusion |
+| 7 et plus | bonus seulement | 6B, puis x1,6 | dernière de la terre Légendaire |
 
 - Les terres font le tour de l'île et restent **pour toujours**. Chacune a 4 constructions à racheter et un cristal à récolter toutes les 5 minutes.
 - Bonus : +50 % de revenus par Rebirth, plus celui de la terre la plus avancée (+5 à +30 %).

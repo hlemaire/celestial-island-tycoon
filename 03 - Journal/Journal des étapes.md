@@ -317,5 +317,15 @@ Demande : même scène pour tous avec dialogue, effets sur le jeu, pets qui cumu
 > [!warning] Tester dans Studio sans toucher à la vraie sauvegarde
 > Avant Play : attribut `TestStore = true` sur `ServerStorage` (magasin en mémoire). Vérifier `DevTools State` : `SaveMode` doit valoir `StudioMemory`. Retirer l'attribut avant de sauvegarder.
 
+## 27 décembre 2026 : une nouveauté par Rebirth, combat développé, argent ralenti (v146)
+Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre Rebirths, une vraie nouveauté à chaque Rebirth, un combat plus riche.
+- **Économie** ralentie, prix des Rebirths environ x4 à chaque fois. Voir [[Économie et progression]].
+- **Neuf nouveautés**, du Rebirth 1 au 9. Voir [[Rebirth et îles]].
+- **Combat** : quatre armes, parade, maîtrise, Épreuves célestes. Voir [[Combat et arène entre joueurs]].
+- **Fusion** de pets. Voir [[Système de pets]].
+- Corrigé pendant les tests : barres de vie des ennemis invisibles, décor devant la caméra, cartes d'armes trop petites au téléphone, compteur de combo sur un bouton, poubelle dans la fenêtre de fusion.
+- Vérifié : un Rebirth réel, les quatre armes, boss, bénédictions, fusions, Golem, reconnexion, ancien profil, ordinateur et téléphone simulés, français et anglais, 209 scripts sans erreur de syntaxe. Tout sur le magasin de test.
+- Durées simulées, pas jouées. Non testé : deux vrais joueurs (dont l'arène entre joueurs avec les nouvelles armes), vrai téléphone, tablette, manette.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].

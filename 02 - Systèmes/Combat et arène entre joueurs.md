@@ -1,6 +1,6 @@
 ---
 tags: [systeme, combat, pvp, boss]
-updated: 2026-12-24
+updated: 2026-12-27
 ---
 # Combat et arène entre joueurs
 
@@ -9,15 +9,35 @@ Retour à [[00 - Accueil]]. Créé en **v50 à v52**. Remplace le simple clic su
 ## Les coups (mêmes règles contre le Golem et entre joueurs)
 | Coup | Touche | Effet |
 |---|---|---|
-| Épée | clic (rester appuyé suffit) | enchaînement de 4 coups, le dernier frappe fort |
+| Attaque | clic (rester appuyé suffit) | enchaînement de 4 coups, le dernier frappe fort |
 | Esquive | Q (affiché « A » sur un clavier français) | bond de 17 studs, 0,42 s sans dégâts, recharge 1,7 s |
-| Onde | F | projectile à distance, recharge 6 s |
+| Parade | E | bloque pendant 0,36 s, étourdit l'attaquant, renforce le coup suivant, recharge 2,6 s |
+| Technique | F | change selon l'arme, recharge 4 à 8 s |
 | Ultime | R | grande zone, demande 100 d'énergie |
 
-- Manette : R2, B, X, Y. Téléphone : quatre gros boutons à droite.
+- Manette : R2, B, L1, X, Y. Téléphone : cinq gros boutons à droite.
 - Énergie : on en gagne en touchant et surtout en **esquivant au bon moment** (le coup suivant est aussi renforcé de 60 %).
 - 100 points de vie, rendus après 5 s sans être touché. Au sol : 3,5 s, puis 2,5 s de protection.
 - Ni les pets, ni le niveau, ni les achats Robux ne donnent d'avantage contre un joueur.
+
+## Armes (v146)
+| Arme | Rebirth | Enchaînement | Technique |
+|---|---|---|---|
+| Épée céleste | 0 | 4 coups équilibrés | Onde |
+| Marteau du tonnerre | 2 | 3 coups lents et lourds | Séisme (zone autour de soi) |
+| Dagues jumelles | 5 | 5 coups éclair | Lames volantes |
+| Lance stellaire | 7 | 4 coups à longue portée | Percée (charge qui traverse) |
+
+- Choix dans Progression › **Arsenal**. Chaque arme a une **maîtrise** qui monte en combattant et augmente les dégâts.
+- Contre un joueur, les quatre armes ont la même force et la maîtrise ne compte pas. Aucune arme ne s'achète avec des Robux.
+
+## Épreuves célestes (v146, Rebirth 1)
+- Seul, sur une île à part. Vagues sans fin, un gardien toutes les 5 vagues, une bénédiction à choisir toutes les 2 vagues (7 possibles). Un K.-O. ou « Quitter » termine et ramène à l'île.
+- Ennemis : Nuageon, Étincelle, Sentinelle, Colosse, Gardien des Épreuves.
+- Gains en secondes de production. Première fois : potions aux vagues 5, 15 et 25, œufs aux vagues 10, 20 et 30.
+- Mode cauchemar au Rebirth 9 : ennemis plus forts, gains doublés.
+- Ouvrir un combat ferme toutes les fenêtres (v146).
+- Réglages : `WeaponConfig`, `TrialConfig`. Scripts : `TrialService` (serveur), `ArsenalController`, `TrialController`, `Combat.Foes` (client). Sauvegarde : champ `Combat` du profil, ajouté sans perte aux anciens.
 
 ## Golem des Nuages
 - Trois phases. Six attaques annoncées au sol : poing, rochers, onde à sauter, foudre, puis rayon tournant et explosion à partir de la phase 2.
