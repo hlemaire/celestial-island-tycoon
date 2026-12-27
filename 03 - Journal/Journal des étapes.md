@@ -360,5 +360,10 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Description du produit mise à jour sur Roblox, en anglais et en français.
 - Testé dans Studio : achat simulé, reçu rejoué, œuf ouvert plus tard, reconnexion, don admin, pays restreint, téléphone simulé, anglais.
 
+## 27 déc. 2026 : porte de la mine dégagée (v164)
+- Terre des Mines (Rebirth 1) : un rocher de la falaise, placé avec un décalage au hasard, recouvrait le côté gauche de la porte.
+- `LandScapes.Mines.Back` : au premier plan, plus aucun rocher à moins de 9,9 studs du centre. Parois et plafond en bois ajoutés derrière l'encadrement. Cristaux du sommet reculés dans la roche.
+- Vérifié en jeu, et sur six autres tirages.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
