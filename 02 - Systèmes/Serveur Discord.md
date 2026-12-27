@@ -23,8 +23,13 @@ Founder, Developer, Moderator, Creator, Tester, Updates, Events. Seul Moderator 
 - AutoMod : plus de 5 mentions, spam, mots grossiers (ces deux derniers ne marchent qu'en anglais).
 - `@everyone` interdit aux membres ; notifications sur mentions seulement.
 
+## Messages en embed (27 décembre 2026)
+- Tous les messages officiels sont des embeds violet et or, avec logo et bannière, postés par un webhook nommé « Celestial Islands » (un par salon : welcome, rules, announcements, events). Les anciens messages texte sont supprimés.
+- Outils dans le dossier `.celestial-discord` du compte Windows : `send.py`, bannières, textes. Les adresses des webhooks y restent : **jamais dans le vault ni sur GitHub**.
+- Tâche automatique « Annonces Discord des mises à jour du jeu » : toutes les 2 h de 10 h à 22 h, si une nouvelle version est **publiée** (champ `published` de l'API Roblox), elle lit le [[Journal des étapes]] et poste l'annonce, sans mention. Il faut le PC allumé, l'app Claude et Studio ouverts.
+- Donc : toujours mettre le numéro (vN) dans le titre du journal et décrire ce que le joueur verra.
+
 ## À savoir
-- Le jeu est annoncé « coming soon » : poster le lien dans announcements le jour de la sortie.
 - Mode Communauté **activé** le 26 décembre, charte acceptée avec l'accord de l'utilisateur. Règles : rules. Messages de Discord et alertes de sécurité : mod-notes. Langue : anglais.
 - Pas encore fait : processus d'accueil (choix des rôles Updates et Events), demande Découverte.
 - Invitation permanente : https://discord.gg/AVQWvFAkDA (arrivée dans welcome). Ajoutée à la page Roblox, « Join our Discord! ». Personne n'a été invité directement.

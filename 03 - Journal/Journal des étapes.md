@@ -365,5 +365,9 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - `LandScapes.Mines.Back` : au premier plan, plus aucun rocher à moins de 9,9 studs du centre. Parois et plafond en bois ajoutés derrière l'encadrement. Cristaux du sommet reculés dans la roche.
 - Vérifié en jeu, et sur six autres tirages.
 
+## 27 déc. 2026 : Discord en embeds et annonces automatiques
+- Messages du serveur refaits en embeds, première annonce de mise à jour postée, tâche automatique créée. Voir [[Serveur Discord]].
+- Les versions 157, 163 et 164 sont indiquées comme publiées par Roblox.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
