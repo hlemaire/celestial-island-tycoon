@@ -22,6 +22,13 @@ Six étapes, validées par le serveur d'après l'état réel du profil :
 - Carte sous la barre d'argent, bouton « Y aller », trait doré au sol et cristal doré au-dessus de la cible.
 - Les Lampadaires n'apparaissent qu'après la Foreuse Cubique (v194) : achetés trop tôt, ils prenaient les pièces du guide.
 
+### Cadeau d'invitation (v214)
+- Le nouveau joueur invité reçoit dès son arrivée une Potion de Chance et un tour de roue. Celui qui l'a invité reçoit un œuf de son niveau et un tour de roue quand son ami finit le guide.
+- Origine donnée par Roblox (`GetJoinData().ReferredByPlayerId`), jamais par le client. Seulement pour un joueur sans aucune partie ; un ami compte une fois ; 10 amis au plus.
+- Joueur absent : son cadeau l'attend. Boîte `IlesCelestes_Invitations_v1` (clé = UserId de celui qui invite), lue à l'arrivée puis toutes les 3 minutes ; déjà payés dans `Rewards.Invited`.
+- Code : `ReferralService`, remise par `RewardService.Welcome` et `RewardService.Invited`. Réglages : `RewardConfig.Invite`. Affiché dans Cadeaux, onglet Amis et codes.
+- Test : `DevTools("Refer", nom, "Join" | "Done" | "Box", userId)`.
+
 ### Pet du deuxième jour (v211)
 - **Loutre de l'Aube** (`LoutreAube`), exclusive : +70 % monnaie, +40 % récompenses. Donnée une seule fois, avec le deuxième cadeau du jour, en plus du cadeau normal.
 - Annoncée à la fin du guide (« À demain ! », compte à rebours) et visible dans la case du jour 2 de la fenêtre Cadeaux.

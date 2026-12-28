@@ -480,5 +480,10 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 - Loutre de l'Aube : modèle original de 91 pièces, annonce à la fin du guide, don au deuxième cadeau. Voir [[Récompenses et fidélisation]].
 - Vérifié dans Studio : guide puis annonce, don au jour 2, dix jours de suite sans doublon, reconnexion, ancien joueur, inventaire plein, échange refusé, boutique inchangée, téléphone simulé, français et anglais.
 
+## 29 déc. 2026 : cadeau d'invitation (v214)
+- Cadeau pour le nouveau joueur invité et pour celui qui l'a invité. Voir [[Récompenses et fidélisation]].
+- Vérifié dans Studio avec des arrivées simulées : auto-invitation refusée, joueur déjà connu refusé, un ami compté une fois, limite de 10, reconnexion, ordinateur en français, téléphone simulé en anglais.
+- Non vérifié : vraie invitation entre deux comptes et vraie boîte DataStore (impossible dans Studio).
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
