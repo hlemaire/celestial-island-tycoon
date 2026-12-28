@@ -24,7 +24,9 @@ Cubique, inspirée des briques : relief et profondeur, bordures **bleu nuit** é
 - **ŒUFS** (`EggsController`) : face bleu ciel, onglet rose. Dimensions 920×580.
 - Les deux utilisent un `UIScale` (`fitScale`) pour s'adapter à l'écran. La structure n'a pas changé, seulement l'apparence.
 
-## Fenêtre brique commune (v7, 21 déc.)
+## Fenêtre brique commune (v7, 21 déc.) : retirée en v171
+> `UI.BrickWindow` n'existe plus. Toute nouvelle fenêtre utilise `UI.Look` (`Look.Window`).
+
 Utilisée par **Îles**, Constructions, Rebirth, Profil et Classement ; Améliorations l'a quittée en v168 ; Duo l'a quittée en v110, voir plus bas (maquette fournie par l'utilisateur, reconstruite en vrais éléments, sans image de fond).
 | Fonction | Rôle |
 |---|---|
@@ -161,3 +163,12 @@ Refaite à la demande de l'utilisateur : éléments trop collés, et une couronn
 - Bouton vert si on peut payer, gris sinon, jaune « MAX » au niveau 10. Argent du joueur en haut à droite.
 - Téléphone : bouton d'achat plus haut (44 px).
 - Prix et bonus inchangés (`UpgradeConfig`).
+
+## Constructions, Mes Terres, Rebirth, Profil, Classement (v171)
+Les cinq derniers menus de l'ancien modèle passent à `Look.Window`. Fonctionnement, prix et serveur inchangés.
+- **Constructions** (960 x 560) : trois colonnes, une couleur par catégorie, vrai modèle 3D, revenu, prix et statut. Verrouillé : case sombre et cadenas. Onglet Œufs : trois grandes cartes avec les œufs 3D.
+- **Mes Terres** (960 x 560) : une couleur par terre, contour vert là où se trouve le joueur, doré pour la prochaine. Page incomplète : cartes centrées.
+- **Rebirth** (960 x 560) : cristal animé, bonus, conditions, fiche de la nouveauté et rangée des neuf nouveautés.
+- **Profil** (960 x 560) : trois fiches colorées, badges, raccourcis.
+- **Classement** (820 x 560) : or, argent, bronze pour les trois premiers, couronne au premier, contour vert pour le joueur.
+- Téléphone (`ctx.IsPhone()`) : moins de texte, boutons plus grands.

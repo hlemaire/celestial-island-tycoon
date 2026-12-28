@@ -379,5 +379,10 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Prix mieux arrondis à l'affichage : 8 700 s'écrit 8.7K et non 8.69K.
 - Vérifié : achats, argent insuffisant, niveau maximum, ordinateur, téléphone simulé, anglais.
 
+## 28 déc. 2026 : cinq menus refaits (v171)
+- Constructions, Mes Terres, Rebirth, Profil et Classement ont le même style violet et or que Cadeaux et Améliorations. Voir [[Interface style brique]].
+- Vérifié : construction achetée, Rebirth complet au bouton, voyage vers une terre, ordinateur en français, téléphone simulé en anglais.
+- Non vu : Classement avec plusieurs joueurs, vrai téléphone.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
