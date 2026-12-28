@@ -7,7 +7,7 @@ updated: 2026-12-28
 Retour à [[00 - Accueil]]. Créé en **v46**. But : donner une raison de rester, puis de revenir. Voir aussi [[Boutique Premium]].
 
 ## Guide de départ (`TutorialConfig`, `TutorialService`, `TutorialController`)
-Cinq étapes, validées par le serveur d'après l'état réel du profil :
+Six étapes, validées par le serveur d'après l'état réel du profil :
 
 | Étape | Pièces offertes |
 |---|---|
@@ -16,13 +16,22 @@ Cinq étapes, validées par le serveur d'après l'état réel du profil :
 | Construire la Foreuse Cubique | 100 |
 | Ouvrir son premier œuf | 50 |
 | Récupérer son cadeau du jour | 0, puis une Potion de Production |
+| Battre le Mini-Golem (v208) | un Œuf Lagon (rare), une seule fois |
 
 - Les pièces paient l'étape suivante : jamais d'attente au début.
 - Carte sous la barre d'argent, bouton « Y aller », trait doré au sol et cristal doré au-dessus de la cible.
 - Les Lampadaires n'apparaissent qu'après la Foreuse Cubique (v194) : achetés trop tôt, ils prenaient les pièces du guide.
 
+### Mini-Golem (v208)
+- But : un moment fort dans les 10 premières minutes. Seul, sur l'île des Épreuves (`TrialService`, mode `Mini`), sans Rebirth demandé.
+- Lent, coups annoncés 1,5 s, 1 800 points de vie, 9 de dégâts. Un K.-O. ne termine pas : on se relève et on continue. « Sortir » permet de réessayer.
+- Trois conseils à l'écran : frapper, sortir du cercle rouge, lancer l'ultime (l'énergie monte plus vite).
+- Victoire : `Combat.Mini` et l'œuf (`Premium.Waiting`) sont écrits tout de suite dans le profil, donc jamais perdus en quittant.
+- Étape passée d'office après un Rebirth ou avec la construction `TutorialConfig.SkipGolem` (`tank`). Un ancien joueur moins avancé la reçoit.
+- Réglages : `TrialConfig.Kinds.Mini` et `TrialConfig.Starter`. Modèle : `GolemModel` réduit, dans `Combat.Foes`.
+
 ### Prochain objectif (v194)
-- Après les cinq étapes et jusqu'au premier Rebirth, la même carte montre quoi faire : boire la potion offerte, vider le collecteur, construire l'objet disponible le moins cher (avec une barre « 457 / 700 »), puis le Rebirth.
+- Après les six étapes et jusqu'au premier Rebirth, la même carte montre quoi faire : boire la potion offerte, vider le collecteur, construire l'objet disponible le moins cher (avec une barre « 457 / 700 »), puis le Rebirth.
 - Affichage seulement : rien n'est offert ni sauvegardé. Fonction `goalOf` de `TutorialController`.
 - Le trait au sol s'affiche seul jusqu'à la Turbine Arc-en-ciel ; ensuite, avec « Y aller ».
 

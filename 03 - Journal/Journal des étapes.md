@@ -472,5 +472,9 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 - But : que les nouveaux voient une terre et les Épreuves célestes avant de partir. Voir [[Économie et progression]].
 - Vérifié dans Studio : 20 constructions débitées au prix affiché, Rebirth réel, retour aux prix normaux, reconnexion, Rebirths changés par un admin, français et anglais, console propre. Durées simulées, pas jouées.
 
+## 28 déc. 2026 : Mini-Golem à la fin du guide (v208)
+- Sixième étape du guide : premier combat, puis un œuf rare. Voir [[Récompenses et fidélisation]].
+- Vérifié dans Studio : guide complet, vrai combat à la souris, K.-O., sortie et reprise, œuf, reconnexion, lancement trop tôt et deuxième fois refusés, téléphone simulé, français et anglais, Épreuves normales.
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
