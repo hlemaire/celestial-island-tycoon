@@ -58,6 +58,10 @@ Le premier 4 minutes après l'ouverture du serveur, puis toutes les 12 minutes. 
 
 ## Statistiques (`Analytics`)
 Envoyées à Roblox depuis le serveur : étapes du guide, passage en boutique, entrées et sorties de pièces, récompenses. Visibles dans le Creator Dashboard une fois le jeu publié. Rien n'est envoyé depuis Studio.
+- **Équipe exclue (v203)** : un joueur qui a un rôle admin n'est jamais compté (`AdminAccess.IsStaff`). Ses dons faussaient l'argent moyen et les étapes.
+- **Du guide au premier Rebirth (v203)** : entonnoir `PremierRebirth`, étapes 5, 10 et 15 constructions, Statue, Premier Rebirth.
+- **`MinutesAuRebirth` (v203)** : minutes de jeu totales au moment de chaque Rebirth, à comparer aux 90 min simulées pour le premier.
+- Visites, rétention et temps de jeu sont calculés par Roblox : l'équipe y reste comptée.
 
 ## Tester (`ServerStorage.DevTools`)
 `Pass`, `Friends`, `Reward`, `Clock`, `RewardSet`, `Analytics`, `NextEvent` (voir [[Outils et astuces de test]]).

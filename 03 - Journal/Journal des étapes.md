@@ -453,5 +453,15 @@ Demande : annoncer la mise à jour sur Discord, puis créer des vidéos publicit
 - Studio : une fenêtre affichait toute la 3D en blanc. Ouvrir une deuxième fenêtre de Studio a suffi.
 - **Vérifié** : images et niveau sonore des vidéos. **Non vérifié** : écoute du son.
 
+## 28 déc. 2026 : premières statistiques lues, mesures corrigées (v203)
+Demande : analyser les statistiques Roblox et adapter le jeu.
+
+- **Chiffres du 25 au 28 déc.** : 11 visites, 3 nouveaux joueurs, 0 Robux. Ce sont surtout l'utilisateur et deux amis admins, avec des dons : inutilisables pour régler les prix.
+- Vues de la page en hausse, 21 personnes le 27 déc., mais aucun nouveau joueur ce jour-là.
+- Un joueur sur quatre s'est arrêté avant de vider son collecteur. Un seul cas, avant la v194 qui a refait le début : rien changé.
+- Aucune erreur du jeu en ligne sur 24 h, un seul avertissement sans gravité.
+- **Changé** : équipe exclue des mesures, suivi jusqu'au premier Rebirth. Voir [[Récompenses et fidélisation]]. Prix et gains inchangés.
+- **Vérifié dans Studio** : admin, aucun envoi ; joueur normal, 20 constructions puis Rebirth, chaque étape envoyée une fois. Réception par Roblox à voir après publication.
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
