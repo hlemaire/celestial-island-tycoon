@@ -53,6 +53,7 @@ Le premier 4 minutes après l'ouverture du serveur, puis toutes les 12 minutes. 
 
 ## Classement mondial (`LeaderboardService`)
 - Depuis la v106, il s'affiche aussi au hub : [[Podium et classement]].
+- **Équipe retirée (v204)** : les joueurs qui ont un rôle admin n'y figurent plus, ni sur le podium ni sur le tableau mondial du hub. Leur ancien score reste enregistré : si on leur retire le rôle, il réapparaît. Le tableau des joueurs présents les montre toujours.
 - Onglet « Monde » : les 50 plus gros totaux de pièces collectées, tous serveurs.
 - DataStore ordonné `IlesCelestes_TotalCollecte_v1`. Dans Studio, il montre seulement les joueurs présents.
 

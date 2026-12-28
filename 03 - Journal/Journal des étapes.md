@@ -463,5 +463,10 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 - **Changé** : équipe exclue des mesures, suivi jusqu'au premier Rebirth. Voir [[Récompenses et fidélisation]]. Prix et gains inchangés.
 - **Vérifié dans Studio** : admin, aucun envoi ; joueur normal, 20 constructions puis Rebirth, chaque étape envoyée une fois. Réception par Roblox à voir après publication.
 
+## 28 déc. 2026 : admins retirés du classement mondial et du podium (v204)
+- Leurs scores, gonflés par les dons, prenaient les premières places. Voir [[Récompenses et fidélisation]].
+- Classement vide : message « La première place est à prendre ! ». Un admin y lit « Équipe non classée ».
+- Vérifié dans Studio : admin retiré et les suivants remontent, même joueur sans rôle classé premier, classement vide. Traductions anglaises ajoutées, pas vues à l'écran.
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
