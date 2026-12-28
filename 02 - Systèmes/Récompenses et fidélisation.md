@@ -1,6 +1,6 @@
 ---
 tags: [systeme, recompenses, fidelisation]
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 # Récompenses et fidélisation
 
@@ -28,7 +28,7 @@ Fenêtre entièrement redessinée en **v73** : cinq onglets à gauche, la roue �
 - **Du jour** : cycle de 7 cadeaux. Un jour manqué ne fait rien perdre. Changement à minuit UTC.
 - **Temps de jeu** : 5, 10, 20, 30, 45 et 60 minutes, remis à zéro chaque jour. Cadeaux tirés pour chaque joueur (v159, voir plus bas).
 - **Quêtes** : 3 par jour tirées parmi 13, plus une récompense variable quand les trois sont finies (v159, voir plus bas).
-- **Collection** : paliers à 3, 6, 10, 14 et 18 espèces, pour +5, +5, +10, +10 et +20 % de production permanente. Les pets de la boutique ne comptent pas.
+- **Collection** : paliers à 9, 18, 30, 42 et 54 espèces (v184 ; avant : 3, 6, 10, 14 et 18), pour +5, +5, +10, +10 et +20 % de production permanente. Un bonus déjà activé reste acquis : la sauvegarde garde l'ancien numéro (`Id` dans `RewardConfig.Milestones`, à ne jamais changer). L'album défile et ne construit que les pets affichés. Les pets de la boutique ne comptent pas.
 - **Amis et codes** : +10 % de production par ami présent, +30 % au maximum.
 - **Roue**, à droite de tous les onglets : un tour gratuit toutes les 24 h, puis des tours en Robux. Voir [[Roue de la chance]].
 

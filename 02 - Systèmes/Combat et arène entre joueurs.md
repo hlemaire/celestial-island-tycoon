@@ -1,6 +1,6 @@
 ---
 tags: [systeme, combat, pvp, boss]
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 # Combat et arène entre joueurs
 
@@ -13,7 +13,7 @@ Retour à [[00 - Accueil]]. Créé en **v50 à v52**. Remplace le simple clic su
 | Esquive | Q (affiché « A » sur un clavier français) | bond de 17 studs, 0,42 s sans dégâts, recharge 1,7 s |
 | Parade | E | bloque pendant 0,36 s, étourdit l'attaquant, renforce le coup suivant, recharge 2,6 s |
 | Technique | F | change selon l'arme, recharge 4 à 8 s |
-| Ultime | R | grande zone, demande 100 d'énergie |
+| Ultime | R | propre à chaque arme, demande 100 d'énergie |
 
 - Manette : R2, B, L1, X, Y. Téléphone : cinq gros boutons à droite.
 - Énergie : on en gagne en touchant et surtout en **esquivant au bon moment** (le coup suivant est aussi renforcé de 60 %).
@@ -21,13 +21,15 @@ Retour à [[00 - Accueil]]. Créé en **v50 à v52**. Remplace le simple clic su
 - Ni les pets, ni le niveau, ni les achats Robux ne donnent d'avantage contre un joueur.
 
 ## Armes (v146)
-| Arme | Rebirth | Enchaînement | Technique |
-|---|---|---|---|
-| Épée céleste | 0 | 4 coups équilibrés | Onde |
-| Marteau du tonnerre | 2 | 3 coups lents et lourds | Séisme (zone autour de soi) |
-| Dagues jumelles | 5 | 5 coups éclair | Lames volantes |
-| Lance stellaire | 7 | 4 coups à longue portée | Percée (charge qui traverse) |
+| Arme | Rebirth | Enchaînement | Technique (F) | Ultime (R, v191) | Couleur |
+|---|---|---|---|---|---|
+| Épée céleste | 0 | 4 coups équilibrés | Onde | Jugement céleste : des épées tombent du ciel | bleu |
+| Marteau du tonnerre | 2 | 3 coups lents et lourds | Séisme (zone autour de soi) | Colère du tonnerre : bond, foudre, écrasement | violet et or |
+| Dagues jumelles | 5 | 5 coups éclair | Lames volantes | Danse des ombres : 7 coups en une seconde | rose |
+| Lance stellaire | 7 | 4 coups à longue portée | Percée (charge qui traverse) | Comète stellaire : saut arrière et lancer | violet clair |
 
+- **Icônes et style (v191)** : chaque arme a ses 5 icônes (`<arme>_<action>` dans `UI.Icons`), la couleur de ses boutons, sa garde, sa sortie d'arme, sa parade, sa traînée et ses impacts.
+- Entre joueurs, les quatre ultimes valent 34 ou 35 points. Réglages : `Ultimate` et `Style` dans `WeaponConfig`.
 - Choix dans Progression › **Arsenal**. Chaque arme a une **maîtrise** qui monte en combattant et augmente les dégâts.
 - Contre un joueur, les quatre armes ont la même force et la maîtrise ne compte pas. Aucune arme ne s'achète avec des Robux.
 
@@ -58,8 +60,13 @@ Retour à [[00 - Accueil]]. Créé en **v50 à v52**. Remplace le simple clic su
 | `Server.Systems.PvpService` | manches, scores, mannequins |
 | `Server.Systems.Events.Boss` | phases et attaques du Golem |
 | `Client.Controllers.CombatController`, `PvpController` | touches, barre de combat, affichage |
-| `Client.Combat` (`Poses`, `Sword`, `Effects`) | animations, épée, effets |
+| `Client.Combat` (`Poses`, `Sword`, `Effects`, `Ultimates`, `Dummy`) | animations, armes, effets, ultimes, chute et relevé des mannequins |
+
+## Animations (v191)
+- Pose d'impact au sol : c'est le poignet (`RW`) qui pose l'arme sur le sol. Après une retouche, mesurer le point le plus bas de l'arme sur toute l'animation : il ne doit pas passer sous les pieds.
+- Mannequin : le serveur ne déplace plus le modèle. Il annonce la chute, et `Dummy` anime chute, rebond et relevé chez chaque joueur, puis le remet exactement à sa place.
 
 ## Tests
 - Combat complet contre le Golem, victoire et récompenses ; manche entre deux joueurs simulés dans Studio ; esquive, épée et onde au toucher sur iPhone 13 simulé.
 - Non testé : deux vrais joueurs avec du lag, manette, vrai téléphone.
+- v191 : quatre armes jouées dans l'arène (attaque, esquive, parade, technique, ultime), dagues dans les Épreuves, mannequin mesuré au-dessus du sol pendant tout le relevé. Rendu 3D non vu dans Studio (affichage blanc) : poses contrôlées sur des dessins faits dans Blender.

@@ -1,6 +1,6 @@
 ---
 tags: [systeme, badges, icones]
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 # Badges et icônes
 
@@ -25,3 +25,4 @@ Retour à [[00 - Accueil]]. Ajoutés en **v52**.
 - **Constructions, améliorations et décorations** : photos des vrais modèles du jeu, donc identiques à ce qui est construit.
 - **Pets et œufs exclusifs de la boutique** : vrais modèles 3D, comme dans la Collection.
 - **Refaites** : couronne, aimant, sac, Rebirth, événements, potions gagnées en jouant, île Céleste.
+- **Combat (v191)** : 20 icônes, cinq par arme (attaque, esquive, parade, technique, ultime), modélisées dans Blender. Voir [[Combat et arène entre joueurs]].

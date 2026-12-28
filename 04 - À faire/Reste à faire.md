@@ -52,6 +52,10 @@ Retour à [[00 - Accueil]].
 - [x] Restyler les petites notifications (v52).
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas).
 - [x] Mes Pets et Œufs refaits et vus au téléphone simulé (v179).
+- [ ] Regarder en 3D les 24 nouveaux pets rares et épiques, et leur suivi derrière le joueur (v184, affichage 3D de Studio en panne ce jour-là).
+- [ ] Regarder en 3D les animations et les effets des quatre armes, surtout les quatre ultimes (v191, même panne d'affichage).
+- [ ] Essayer les nouveaux ultimes contre le Golem et entre deux vrais joueurs (v191).
+- [ ] Juger en jouant si les bonus des 36 nouveaux pets sont bien dosés (v184).
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).
 - [x] Mettre le jeu principalement en Anglais mais avec la traduction possible en Français à la suite du menu avec un drapeau Français qui se transforme en anglais en meme temp que la traduction (v49, voir [[Langues]]).
 - [ ] Logo de l'écran de chargement : décider si les joueurs anglais voient un logo traduit (nom anglais à choisir).

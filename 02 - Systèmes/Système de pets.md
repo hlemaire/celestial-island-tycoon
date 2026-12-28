@@ -1,17 +1,38 @@
 ---
 tags: [systeme, pets]
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 # Système de pets
 
 Retour à [[00 - Accueil]] · voir aussi [[Système d'œufs]], [[Interface style brique]].
 
-## Les 18 pets
-| Rareté | Pets |
-|---|---|
-| Commun | Renard, Chien, Panda, Poussin, Lapin, Abeille |
-| Rare | Grenouille, Requin, Axolotl, Hibou, Mouton, Golem de pierre |
-| Épique | Dragon de feu, Dragon de glace, Chauve-souris magique, Lion solaire, Phénix, Dragon électrique |
+## Les 54 pets des œufs (v184)
+Trois pets par œuf, introuvables dans les autres œufs de la même famille. La **vedette** est l'ancien pet de l'œuf ; les deux autres sont nouveaux (36 en tout). L'**étoile** est le plus rare des trois.
+
+| Œuf | Vedette | Deuxième pet | Étoile |
+|---|---|---|---|
+| Automne | Renard | Écureuil | Hérisson |
+| Biscuit | Chien | Hamster | Ourson biscuit |
+| Bambou | Panda | Panda roux | Caméléon |
+| Fermier | Poussin | Cochon tirelire | Vache |
+| Printanier | Lapin | Papillon | Coccinelle |
+| Miel | Abeille | Ours à miel | Colibri |
+| Lagon | Grenouille | Flamant rose | Crocodile |
+| Abysses | Requin | Poulpe | Poisson-lanterne |
+| Corail | Axolotl | Crabe | Hippocampe royal |
+| Nocturne | Hibou | Raton laveur | Loup de lune |
+| Nuage | Mouton | Cygne royal | Baleine des nuages |
+| Géode | Golem de pierre | Taupe mineuse | Scarabée de cristal |
+| Volcan | Dragon de Feu | Salamandre de lave | Taureau de magma |
+| Glacier | Dragon de Glace | Yéti | Mammouth des glaces |
+| Arcane | Chauve-souris magique | Fantôme arcanique | Corbeau sorcier |
+| Solaire | Lion solaire | Griffon doré | Paon solaire |
+| Phénix | Phénix | Tigre de braise | Cerf flamboyant |
+| Tempête | Dragon électrique | Raie foudroyante | Serpent d'orage |
+
+- Les bonus des 18 anciens pets n'ont pas changé. Les pets déjà possédés non plus.
+- Modèles : `ServerStorage.Tools.PetModelsCommon`, `PetModelsRare`, `PetModelsEpic`, chargés par `PetModelBuilder`. Ajouter un pet : écrire son modèle, l'ajouter à `PetConfig`, à `EggOdds` et aux traductions, puis `PetModelBuilder.GenerateOne(id)`.
+- Vérifié par calcul sur les 60 pets : les pièces d'un même os ne bougent jamais entre elles, à l'arrêt comme en marche.
 
 Pets exclusifs, hors Collection : cinq dans la [[Boutique Premium]] et le Kitsune Céleste, à gagner seulement à la [[Roue de la chance]] (v66).
 

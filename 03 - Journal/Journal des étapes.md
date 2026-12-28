@@ -1,6 +1,6 @@
 ---
 tags: [journal]
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 # Journal des étapes
 
@@ -49,6 +49,28 @@ Demande : menu Constructions au style brique (mêmes fonctions) et vrai tableau 
 - Tests au clic réel : Constructions (achat Presse à Gemmes, débit, animation, cadenas des zones), Admin (fiche joueur, confirmation « Tuer », +10K, don d'une Abeille, don des Lampadaires construits sur l'île, Double Monnaie avec compte à rebours, éclosions désactivées puis refusées puis réactivées, tous au Hub, historique). Console propre.
 - Non testé : 2 vrais joueurs (expulser, bannir, rang Modérateur), écran de téléphone, vrai DataStore.
 - Sauvegarde **v8**.
+
+## 28 déc. 2026 : 36 nouveaux pets, trois par œuf (v184)
+Demande : au moins trente pets de plus, car les prix montaient mais les œufs donnaient les mêmes pets.
+
+- 36 pets originaux, deux par œuf. Listes et chances : [[Système de pets]] et [[Système d'œufs]].
+- Album de 54 espèces, qui défile. Paliers recalés à 9, 18, 30, 42 et 54, même bonus total (+50 %). Bonus déjà activés conservés.
+- Fenêtre Œufs : cases plus grandes, bonus de chaque pet visibles.
+- Noms et descriptions traduits en anglais.
+
+**Vérifié en jeu** (magasin de test) : chances réelles, éclosion, pets équipés, album, Mes Pets, page Pets de l'admin, anglais, fenêtre Œufs et album au téléphone simulé, bonus d'un ancien joueur. Console sans erreur du jeu.
+**Non vu** : l'affichage 3D de Studio était blanc presque tout le temps. Les 36 modèles ont été contrôlés avec un dessin fait par script ; seuls les 12 communs ont été vus dans le vrai affichage. Pets rares et épiques, et suivi dans le monde, à regarder après un redémarrage de Studio.
+
+## 28 déc. 2026 : combat, une identité par arme (v191)
+Demande : le sac de frappe se relevait à moitié dans le sol ; une icône, des capacités, un style et des animations propres à chaque arme.
+
+- **Mannequin** : il se relève au ras du sol, exactement à sa place, avec chute, rebond et balancement.
+- **20 icônes** : cinq par arme, sur ordinateur, téléphone et dans l'Arsenal. Boutons à la couleur de l'arme.
+- **4 ultimes différents** au lieu d'un seul, de force égale entre joueurs.
+- **Animations** : garde, sortie d'arme, parade et mouvements de jambes par arme. Les armes ne s'enfoncent plus dans le sol aux impacts.
+- Bug trouvé et corrigé pendant les tests : erreur à la fin de chaque ultime (`Ultimates.run`).
+- **Vérifié en jeu** : les quatre armes dans l'arène, les dagues dans les Épreuves, Arsenal en français et en anglais, téléphone simulé, onglet Commandes. Console propre.
+- **Non vu** : rendu 3D réel (affichage de Studio en panne), deux vrais joueurs, Golem avec les nouveaux ultimes.
 
 > [!success] Prochaine étape probable
 > Voir [[Reste à faire]] : style des notifications, test à 2 joueurs, publication et vrai DataStore, `BanningEnabled`.

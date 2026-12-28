@@ -7,7 +7,7 @@ updated: 2026-12-28
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 179** (28 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 191** (28 déc. 2026, **non publiée**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -57,4 +57,6 @@ updated: 2026-12-28
 | Admin Abuse : 7 événements cinématiques, 8 pouvoirs, panneau et droits (v121) | ✅ Terminé, à tester à deux vrais joueurs |
 | Skills pour créer les prochains jeux | ✅ Écrits, pas encore essayés sur un nouveau jeu |
 | Contrôle général des interfaces, de la map et des performances, Mes Pets et Œufs refaits (v179) | ✅ Terminé, vrai téléphone non testé |
+| 36 nouveaux pets : trois pets propres à chaque œuf, album de 54 espèces (v184) | ✅ Terminé, pets rares et épiques à regarder en 3D |
+| Combat : icônes, ultime, style et animations propres à chaque arme, mannequins corrigés (v191) | ✅ Terminé, effets à regarder en 3D, à tester à deux vrais joueurs |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |
