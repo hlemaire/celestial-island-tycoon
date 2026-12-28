@@ -1,6 +1,6 @@
 ---
 tags: [systeme, discord, communaute, lancement]
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 # Serveur Discord (26 décembre 2026)
 
@@ -28,6 +28,8 @@ Founder, Developer, Moderator, Creator, Tester, Updates, Events. Seul Moderator 
 - Outils dans le dossier `.celestial-discord` du compte Windows : `send.py`, bannières, textes. Les adresses des webhooks y restent : **jamais dans le vault ni sur GitHub**.
 - Tâche automatique « Annonces Discord des mises à jour du jeu » : toutes les 2 h de 10 h à 22 h, si une nouvelle version est **publiée** (champ `published` de l'API Roblox), elle lit le [[Journal des étapes]] et poste l'annonce, sans mention. Il faut le PC allumé, l'app Claude et Studio ouverts.
 - Donc : toujours mettre le numéro (vN) dans le titre du journal et décrire ce que le joueur verra.
+- **Version 194 : annonce déjà postée** le 28 décembre 2026 (embed, logo et bannière), depuis le second PC. Ne pas la reposter.
+- Le second PC peut aussi poster : script `post.sh` dans son dossier `.celestial-discord`. Toujours regarder le salon avant, pour éviter un doublon.
 
 ## À savoir
 - Mode Communauté **activé** le 26 décembre, charte acceptée avec l'accord de l'utilisateur. Règles : rules. Messages de Discord et alertes de sécurité : mod-notes. Langue : anglais.

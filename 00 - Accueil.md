@@ -7,12 +7,12 @@ updated: 2026-12-28
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 194** (28 déc. 2026, **non publiée** ; en ligne : version 191) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 194** (28 déc. 2026, **en ligne**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
 - **Projet** : [[Règles permanentes]] · [[Architecture]] · [[Outils et astuces de test]] · [[Audit technique]] · [[Skills pour les prochains jeux]]
-- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Admin Abuse]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]] · [[Échanges de pets]] · [[Podium et classement]] · [[Serveur Discord]]
+- **Systèmes** : [[Système de pets]] · [[Système d'œufs]] · [[Interface style brique]] · [[Tycoon et map]] · [[Panneau Admin]] · [[Admin Abuse]] · [[Événements et potions]] · [[Monde et zones]] · [[Arène Céleste]] · [[Plateformes de construction]] · [[Droppers et machines]] · [[Boutique Premium]] · [[Chargement et interactions]] · [[Rebirth et îles]] · [[Récompenses et fidélisation]] · [[Langues]] · [[Économie et progression]] · [[Combat et arène entre joueurs]] · [[Badges et icônes]] · [[Bâtiments des pets]] · [[Roue de la chance]] · [[Échanges de pets]] · [[Podium et classement]] · [[Serveur Discord]] · [[Vidéos publicitaires]]
 - **Journal** : [[Journal des étapes]] · [[Résumé de la conversation]] · [[Session du 21 déc. - Installation des outils]]
 - **À faire** : [[Reste à faire]]
 
@@ -59,5 +59,6 @@ updated: 2026-12-28
 | Contrôle général des interfaces, de la map et des performances, Mes Pets et Œufs refaits (v179) | ✅ Terminé, vrai téléphone non testé |
 | 36 nouveaux pets : trois pets propres à chaque œuf, album de 54 espèces (v184) | ✅ Terminé, pets rares et épiques à regarder en 3D |
 | Combat : icônes, ultime, style et animations propres à chaque arme, mannequins corrigés (v191) | ✅ Terminé, ultimes vus en 3D, à tester à deux vrais joueurs |
-| 5 premières minutes : guide sans attente, prochain objectif jusqu'au premier Rebirth (v194) | ✅ Terminé, à publier |
+| 5 premières minutes : guide sans attente, prochain objectif jusqu'au premier Rebirth (v194) | ✅ Terminé, en ligne |
+| Trois vidéos publicitaires verticales, en anglais et en français | ✅ Montées, à publier sur TikTok et YouTube |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

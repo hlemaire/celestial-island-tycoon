@@ -1,0 +1,50 @@
+---
+tags: [systeme, video, communaute, lancement]
+updated: 2026-12-28
+---
+# Vidéos publicitaires (28 décembre 2026)
+
+Trois vidéos verticales (1080 × 1920, 14 à 16 s), en anglais et en français, pour TikTok, YouTube Shorts et Reels. Tout est filmé dans le jeu. **Rien n'est encore publié.**
+
+> [!info] Où sont les fichiers
+> Sur le PC qui a servi au tournage, dossier Vidéos de Windows, « Celestial Islands - pubs ». Les prises brutes sont dans le sous-dossier « Prises brutes ». **Les vidéos ne sont pas sur GitHub** (trop lourdes).
+
+## Contenu
+| Vidéo | Déroulé | Fin |
+|---|---|---|
+| 1. Armes | Foudre du marteau, puis épée, dagues, lance et marteau avec leur ultime | « Laquelle est la tienne ? » |
+| 2. Île | Île vide, construction accélérée, machines, château, île complète | « Crée ton île » |
+| 3. Pets | Défilé, œuf Flamboyant (Tigre de braise), œuf Tempête (Dragon électrique), pets qui suivent | « Lequel en premier ? » |
+
+Dernier plan commun : logo, « Celestial Islands Tycoon », « Gratuit sur Roblox ».
+
+## Textes à publier
+- Armes : `4 weapons, 4 ultimates. Which one is yours? #roblox #robloxgames #tycoon`
+- Île : `From empty island to this. #roblox #robloxtycoon #tycoon`
+- Pets : `36 new pets just landed. Which one first? #roblox #robloxpets #tycoon`
+
+Conseils : version anglaise d'abord, une vidéo par jour, musique tendance à ajouter dans l'application (il n'y a que les sons du jeu).
+
+## Règles suivies
+- Image la plus forte en premier, sans logo ni introduction. Le texte suffit sans le son. Un changement d'image toutes les 2 à 4 s.
+- Aucun chiffre inventé, aucun pet « Exclusif » (œuf en Robux) montré.
+- Tenue unie sur le personnage : son t-shirt habituel porte une marque protégée.
+- La construction est accélérée et payée avec de l'argent de test.
+
+## Refaire une vidéo
+**Filmer dans Studio**
+1. En Edit : `ServerStorage:SetAttribute("TestStore", true)`, et vérifier en Play que `SaveMode` vaut `StudioMemory`. **Remettre à `nil` à la fin.**
+2. `StudioDeviceSimulatorService` : `samsung_galaxy_a16`, résolution 1920 × 1080, portrait, `ActualResolution`. En Play, côté client, `PlayerGui.ScreenOrientation = Portrait`. À la fin : `ScaleToPhysicalSize`, puis `StopSimulationAsync()`.
+3. Interface : la rendre transparente avec un `CanvasGroup`, sans la désactiver, sinon la touche de l'ultime ne répond plus.
+4. Langue du jeu : `Remotes.SetLanguage:FireServer("en", true)`, juste après le lancement.
+5. Île vide : relancer Play. Achats réels : `Remotes.BuildAction:InvokeServer("Buy", 1, itemId)`, 3 par seconde au maximum.
+6. `video_capture` enregistre l'image et le son.
+
+**Monter avec Blender 5.3, sans fenêtre** : scripts dans `01 - Projet/Scripts vidéo`.
+- `monter.py` : `blender -b --factory-startup --python monter.py -- armes|ile|pets en|fr sortie.mp4 100 dossier_des_prises`. Mettre 50 au lieu de 100 pour un aperçu rapide.
+- `planche.py` : une planche d'images pour contrôler une vidéo. `son.py` : niveau sonore des vidéos d'un dossier.
+
+## Suite
+Après quelques jours en ligne, comparer les vues et la durée moyenne de visionnage, puis refaire des vidéos sur le modèle de la meilleure.
+
+Voir [[Serveur Discord]], [[Page Roblox et réglages]] et [[Reste à faire]].

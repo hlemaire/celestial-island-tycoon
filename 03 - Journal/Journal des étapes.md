@@ -444,5 +444,14 @@ Demande : améliorer le début du jeu, une fois la version 191 mise en ligne. M�
 - **Vu en 3D** : les quatre ultimes de la v191, joués avec la vraie touche.
 - **Non vu** : vrai téléphone, vrais débutants.
 
+## 28 déc. 2026 : annonce Discord et vidéos publicitaires
+Demande : annoncer la mise à jour sur Discord, puis créer des vidéos publicitaires. Aucun changement dans le jeu.
+
+- Version 194 publiée par l'utilisateur. Annonce postée dans announcements, en embed avec logo et bannière. Voir [[Serveur Discord]].
+- Trois vidéos verticales d'environ 15 s (armes, île, pets), en anglais et en français. Voir [[Vidéos publicitaires]].
+- Vu en 3D pendant le tournage : 12 des nouveaux pets, deux éclosions, les pets qui suivent le joueur, la construction complète de l'île.
+- Studio : une fenêtre affichait toute la 3D en blanc. Ouvrir une deuxième fenêtre de Studio a suffi.
+- **Vérifié** : images et niveau sonore des vidéos. **Non vérifié** : écoute du son.
+
 > [!success] Prochaine étape probable
-> Publier la version 194, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
+> Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].

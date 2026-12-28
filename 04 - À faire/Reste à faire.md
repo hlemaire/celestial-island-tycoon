@@ -15,7 +15,11 @@ Retour à [[00 - Accueil]].
 - [ ] Discord : donner les rôles du staff.
 - [ ] **Ouvrir le jeu aux moins de 16 ans** (Creator Hub > Manage audience) : 100 joueurs très engagés et 1 000 Robux remboursables. Voir [[Page Roblox et réglages]].
 - [x] **Publier** depuis Studio (version 191 en ligne le 28 déc. 2026).
-- [ ] Publier la version 194 (5 premières minutes).
+- [x] Publier la version 194 (5 premières minutes), mise en ligne le 28 déc. 2026.
+- [x] Annonce Discord de la version 194 (voir [[Serveur Discord]]).
+- [ ] **Publier les trois vidéos** : les regarder avec le son, ajouter une musique, une par jour (voir [[Vidéos publicitaires]]).
+- [ ] Après quelques jours : comparer les vues et la durée moyenne de visionnage.
+- [ ] **Sauvegarde en ligne** : jouer 5 minutes, quitter, revenir, et tout retrouver.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
 - [ ] Une partie à deux vrais joueurs : arène, Golem, duo, **échange de pets**.
 - [ ] Regarder le podium du hub avec de vrais classements, après publication.
@@ -120,3 +124,9 @@ Retour à [[00 - Accueil]].
 
 ## Avant publication
 Voir la liste dans [[Page Roblox et réglages]].
+
+## Idées proposées (28 déc. 2026), pas encore demandées
+- [ ] Cadeau de parrainage pour le joueur et l'ami qu'il fait venir.
+- [ ] Fluidité sur téléphone.
+- [ ] Pets brillants et géants, annoncés à tout le serveur.
+- [ ] Secrets sur la map : coffres, personnages, pet caché.
