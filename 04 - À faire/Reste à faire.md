@@ -26,11 +26,11 @@ Retour à [[00 - Accueil]].
 - [ ] Une partie sur un vrai téléphone.
 - [ ] **Admin Abuse** à deux vrais joueurs et sur un vrai téléphone, son activé (voir [[Admin Abuse]]).
 - [ ] Admin Abuse : écouter les nouveaux sons, et juger si les bonus des mutations sont bien dosés.
-- [ ] Jouer une vraie heure sans pass : vérifier la durée d'un Rebirth (v146, environ 90 min simulées).
+- [ ] Jouer une vraie heure sans pass : vérifier que le premier Rebirth arrive vers 40 min (v205).
 - [ ] Arène entre joueurs avec les quatre armes et la parade, à deux vrais joueurs.
 - [ ] Épreuves célestes au-delà de la vague 10 : difficulté à juger en jouant.
 - [ ] Tableau des joueurs (Tab) avec plusieurs vrais joueurs.
-- [ ] Publier la version 204 (mesures et classement sans l'équipe).
+- [ ] Publier la version 205 (mesures et classement sans l'équipe, premier Rebirth plus rapide).
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]]. Attendre une trentaine de vrais joueurs.
 
 ## Rentabilité (v46), dans cet ordre

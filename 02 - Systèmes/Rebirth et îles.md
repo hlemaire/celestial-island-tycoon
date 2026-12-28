@@ -45,7 +45,7 @@ Retour à [[00 - Accueil]]. Voir aussi [[Tycoon et map]], [[Interface style briq
 
 | Rebirth | Terre gagnée | Prix du Rebirth | Construction exigée |
 |---|---|---|---|
-| 1 | Mines | 1,5M | Statue du Gardien |
+| 1 | Mines | 800K | Statue du Gardien |
 | 2 | Chimique | 6M | dernière des Mines |
 | 3 | Énergie | 24M | dernière de la terre Chimique |
 | 4 | Stellaire | 96M | dernière de la terre d'Énergie |

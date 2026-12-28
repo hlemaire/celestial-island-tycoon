@@ -468,5 +468,9 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 - Classement vide : message « La première place est à prendre ! ». Un admin y lit « Équipe non classée ».
 - Vérifié dans Studio : admin retiré et les suivants remontent, même joueur sans rôle classé premier, classement vide. Traductions anglaises ajoutées, pas vues à l'écran.
 
+## 28 déc. 2026 : premier Rebirth vers 40 minutes (v205)
+- But : que les nouveaux voient une terre et les Épreuves célestes avant de partir. Voir [[Économie et progression]].
+- Vérifié dans Studio : 20 constructions débitées au prix affiché, Rebirth réel, retour aux prix normaux, reconnexion, Rebirths changés par un admin, français et anglais, console propre. Durées simulées, pas jouées.
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
