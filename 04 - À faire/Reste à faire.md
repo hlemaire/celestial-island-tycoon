@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 # Reste à faire
 
@@ -50,8 +50,8 @@ Retour à [[00 - Accueil]].
 - [x] Classement mondial : onglet « Monde » (v46, voir [[Récompenses et fidélisation]]).
 - [x] Quêtes et récompenses quotidiennes : fenêtre Cadeaux (v46).
 - [x] Restyler les petites notifications (v52).
-- [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas), croix « ✕ » de `Components`.
-- [ ] Capturer la fenêtre Œufs et le libellé « SUPPRIMER » à l'échelle téléphone après correctif.
+- [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas).
+- [x] Mes Pets et Œufs refaits et vus au téléphone simulé (v179).
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).
 - [x] Mettre le jeu principalement en Anglais mais avec la traduction possible en Français à la suite du menu avec un drapeau Français qui se transforme en anglais en meme temp que la traduction (v49, voir [[Langues]]).
 - [ ] Logo de l'écran de chargement : décider si les joueurs anglais voient un logo traduit (nom anglais à choisir).
@@ -66,7 +66,7 @@ Retour à [[00 - Accueil]].
 - [x] Sauvegardes (v42, magasin de test Studio) : sauvegardes groupées, 2 pannes puis réussite, NaN refusé, profil corrompu corrigé, pet inconnu conservé à part, verrou rendu au départ et si départ pendant le chargement, reconnexion pendant la sauvegarde de départ sans perte.
 - [x] **Joueurs max = 8** dans Paramètres du jeu > Lieux.
 - [ ] Vrai DataStore après publication (activer l'accès aux API) : quota, verrou entre 2 serveurs, reçu Robux rejoué.
-- [ ] Menu Constructions à l'échelle téléphone (Admin : tableau de bord vu sur iPhone 13 simulé, v53).
+- [x] Menu Constructions à l'échelle téléphone (Admin : tableau de bord vu sur iPhone 13 simulé, v53).
 - [ ] Vérifier : bouton « Y aller », fumée de cheminée, invites sur mobile, fondu du chargement, étiquettes d'œufs.
 - [ ] Parcourir à la caméra les plots 2 à 8 (seulement audités en code).
 - [ ] Golem et Festival à 2 vrais joueurs ; regarder à l'œil le Golem (animation, attaques) et les lanternes (captures Studio blanches).

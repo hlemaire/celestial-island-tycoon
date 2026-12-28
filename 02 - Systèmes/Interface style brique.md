@@ -1,6 +1,6 @@
 ---
 tags: [systeme, interface, ui]
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 # Interface style brique
 
@@ -13,16 +13,12 @@ Cubique, inspirée des briques : relief et profondeur, bordures **bleu nuit** é
 | Fonction | Rôle |
 |---|---|
 | `UI.Navy` | Couleur bleu nuit commune |
-| `UI.Stud` | Petit plot de brique avec reflet |
-| `UI.BrickSkin(root, opts)` | Habille une fenêtre : ombre douce, mur bleu nuit, face en dégradé, rivets, rangée de plots |
-| `UI.BrickBox(props)` | Zone en retrait (ombre intérieure en haut, filet clair en bas) |
 | `UI.BrickButton(props)` | Bouton bloc : face colorée, tranche sombre, reflet. Compatible `SetButtonColor` et `SetButtonText` |
-| `UI.BrickTab(tab, haut, bas)` | Onglet de titre en brique |
+
+> `UI.Stud`, `UI.BrickSkin`, `UI.BrickBox` et `UI.BrickTab` ont été supprimés en v179 : plus aucune fenêtre ne les utilisait.
 
 ## Fenêtres concernées
-- **MES PETS** (`PetsController`) : face bleu-indigo, onglet jaune/orange. Dimensions de conception 940×590.
-- **ŒUFS** (`EggsController`) : face bleu ciel, onglet rose. Dimensions 920×580.
-- Les deux utilisent un `UIScale` (`fitScale`) pour s'adapter à l'écran. La structure n'a pas changé, seulement l'apparence.
+Mes Pets et Œufs ont quitté cet ancien style en v179, voir plus bas.
 
 ## Fenêtre brique commune (v7, 21 déc.) : retirée en v171
 > `UI.BrickWindow` n'existe plus. Toute nouvelle fenêtre utilise `UI.Look` (`Look.Window`).
@@ -172,3 +168,10 @@ Les cinq derniers menus de l'ancien modèle passent à `Look.Window`. Fonctionne
 - **Profil** (960 x 560) : trois fiches colorées, badges, raccourcis.
 - **Classement** (820 x 560) : or, argent, bronze pour les trois premiers, couronne au premier, contour vert pour le joueur.
 - Téléphone (`ctx.IsPhone()`) : moins de texte, boutons plus grands.
+
+## Mes Pets et Œufs (v179)
+Les deux dernières fenêtres de l'ancien modèle passent à `Look.Window`. Fonctionnement, prix et chances inchangés.
+- **Mes Pets** : onglets Inventaire, Équipés, Favoris et Supprimer à gauche, grille au centre, fiche à droite dans la couleur de la rareté (`Look.RarityTone`).
+- Bouton de fusion affiché : l'aperçu passe de 148 à 114 px de haut pour garder les pattes visibles.
+- **Œufs** : trois familles en haut, six œufs 3D, fiche avec les chances.
+- Notifications : à 104 px du haut quand une fenêtre est ouverte, 12 px sinon.

@@ -384,5 +384,30 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 - Vérifié : construction achetée, Rebirth complet au bouton, voyage vers une terre, ordinateur en français, téléphone simulé en anglais.
 - Non vu : Classement avec plusieurs joueurs, vrai téléphone.
 
+## 28 déc. 2026 : contrôle général, Mes Pets et Œufs refaits (v179)
+**Interfaces**
+- Mes Pets et Œufs passent au style commun (`Look.Window`). Voir [[Interface style brique]].
+- Mes Pets : le bouton de fusion ne coupe plus les pattes du pet. Téléphone : noms longs sur deux lignes.
+- Constructions : après un achat, la liste revient à la construction suivante au lieu de rester tout en bas.
+- Notifications : elles ne cachent plus la croix de la fenêtre ouverte. Le compte à rebours d'événement ne s'affiche plus par-dessus une fenêtre.
+- Mes Terres : compteur 0/6, comme dans Profil. Admin : joueurs sur 8, et non sur 60.
+- Textes « +$ » et « Construit ! » : plus de tache noire quand ils disparaissent.
+- Anglais : « FUSIONNER » et « [PROPRIÉTAIRE] » traduits.
+
+**Bugs**
+- Anti-triche : un joueur honnête dont le jeu se figeait environ 3 s juste après une téléportation était bloqué jusqu'à 30 s. Délai de grâce porté de 2 à 8 s (`MovementGuard.TELEPORT_GRACE`). Un faux saut de 300 studs est toujours détecté.
+- Le magasin de test (`TestStore`) couvre aussi le journal et les droits admin.
+
+**Map**
+- Clignotement des fontaines et des caisses corrigé (`Fountains`, `Props.Crate`).
+
+**Optimisation**
+- « Effets visuels : Réduits » coupe aussi les ombres, le flou de profondeur et les rayons du soleil.
+- `UI.Components` : environ 400 lignes inutilisées supprimées.
+- Mesures au hub : environ 540 000 triangles, 600 à 640 appels de dessin, serveur 1 ms. Images par seconde trop variables sur ce PC pour conclure sur un effet précis.
+
+**Vérifié en jeu** : les menus sur ordinateur et téléphone simulé ; dans Mes Pets, équiper, équiper les meilleurs, favori, fusion, suppression simple et multiple, filtre et tri ; éclosion, construction, pages Admin (sans lancer d'action), réglages, combat contre le Golem.
+**Non vu** : recherche dans Mes Pets, arène entre joueurs, tablette, vrai téléphone, plusieurs joueurs, îles 2 à 8 de près.
+
 > [!success] Prochaine étape probable
 > Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
