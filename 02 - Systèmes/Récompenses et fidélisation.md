@@ -22,6 +22,15 @@ Six étapes, validées par le serveur d'après l'état réel du profil :
 - Carte sous la barre d'argent, bouton « Y aller », trait doré au sol et cristal doré au-dessus de la cible.
 - Les Lampadaires n'apparaissent qu'après la Foreuse Cubique (v194) : achetés trop tôt, ils prenaient les pièces du guide.
 
+### Pet du deuxième jour (v211)
+- **Loutre de l'Aube** (`LoutreAube`), exclusive : +70 % monnaie, +40 % récompenses. Donnée une seule fois, avec le deuxième cadeau du jour, en plus du cadeau normal.
+- Annoncée à la fin du guide (« À demain ! », compte à rebours) et visible dans la case du jour 2 de la fenêtre Cadeaux.
+- Joueur plus ancien : avec son prochain cadeau du jour, sauf le septième (déjà un grand lot), alors le suivant (`RewardConfig.LoyalAt`).
+- Un jour manqué ne la fait pas perdre. Le jour change à minuit UTC.
+- Inventaire plein : tout le cadeau attend. Reçue = `Rewards.Loyal` dans le profil.
+- `Gift = true` dans `PetConfig` : absente de la boutique et impossible à échanger (évite les comptes secondaires).
+- Réglage : `RewardConfig.LoyalPet`. Fenêtres : `Rewards.ShowLoyal` et `Rewards.TeaseLoyal`.
+
 ### Mini-Golem (v208)
 - But : un moment fort dans les 10 premières minutes. Seul, sur l'île des Épreuves (`TrialService`, mode `Mini`), sans Rebirth demandé.
 - Lent, coups annoncés 1,5 s, 1 800 points de vie, 9 de dégâts. Un K.-O. ne termine pas : on se relève et on continue. « Sortir » permet de réessayer.

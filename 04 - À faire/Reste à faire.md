@@ -30,7 +30,7 @@ Retour à [[00 - Accueil]].
 - [ ] Arène entre joueurs avec les quatre armes et la parade, à deux vrais joueurs.
 - [ ] Épreuves célestes au-delà de la vague 10 : difficulté à juger en jouant.
 - [ ] Tableau des joueurs (Tab) avec plusieurs vrais joueurs.
-- [ ] Publier la version 208 (mesures et classement sans l'équipe, premier Rebirth plus rapide, Mini-Golem du guide).
+- [ ] Publier la version 211 (mesures et classement sans l'équipe, premier Rebirth plus rapide, Mini-Golem du guide, pet du deuxième jour).
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]]. Attendre une trentaine de vrais joueurs.
 
 ## Rentabilité (v46), dans cet ordre

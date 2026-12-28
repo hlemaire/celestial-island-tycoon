@@ -476,5 +476,9 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 - Sixième étape du guide : premier combat, puis un œuf rare. Voir [[Récompenses et fidélisation]].
 - Vérifié dans Studio : guide complet, vrai combat à la souris, K.-O., sortie et reprise, œuf, reconnexion, lancement trop tôt et deuxième fois refusés, téléphone simulé, français et anglais, Épreuves normales.
 
+## 28 déc. 2026 : pet du deuxième jour (v211)
+- Loutre de l'Aube : modèle original de 91 pièces, annonce à la fin du guide, don au deuxième cadeau. Voir [[Récompenses et fidélisation]].
+- Vérifié dans Studio : guide puis annonce, don au jour 2, dix jours de suite sans doublon, reconnexion, ancien joueur, inventaire plein, échange refusé, boutique inchangée, téléphone simulé, français et anglais.
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].

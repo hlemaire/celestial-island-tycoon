@@ -34,7 +34,7 @@ Trois pets par œuf, introuvables dans les autres œufs de la même famille. La 
 - Modèles : `ServerStorage.Tools.PetModelsCommon`, `PetModelsRare`, `PetModelsEpic`, chargés par `PetModelBuilder`. Ajouter un pet : écrire son modèle, l'ajouter à `PetConfig`, à `EggOdds` et aux traductions, puis `PetModelBuilder.GenerateOne(id)`.
 - Vérifié par calcul sur les 60 pets : les pièces d'un même os ne bougent jamais entre elles, à l'arrêt comme en marche.
 
-Pets exclusifs, hors Collection : cinq dans la [[Boutique Premium]] et le Kitsune Céleste, à gagner seulement à la [[Roue de la chance]] (v66).
+Pets exclusifs, hors Collection : cinq dans la [[Boutique Premium]] et le Kitsune Céleste, à gagner seulement à la [[Roue de la chance]] (v66). La Loutre de l'Aube est offerte le deuxième jour, voir [[Récompenses et fidélisation]] (v211).
 
 Chaque pet a son propre modèle 3D (pas de recoloration), des yeux qui clignent, une animation d'attente, de déplacement, de flottement et d'équipement, et des effets adaptés.
 
