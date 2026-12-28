@@ -14,7 +14,8 @@ Retour à [[00 - Accueil]].
 - [x] Discord : mode Communauté, invitation permanente et lien sur la page Roblox.
 - [ ] Discord : donner les rôles du staff.
 - [ ] **Ouvrir le jeu aux moins de 16 ans** (Creator Hub > Manage audience) : 100 joueurs très engagés et 1 000 Robux remboursables. Voir [[Page Roblox et réglages]].
-- [ ] **Publier** depuis Studio : les packs de pièces et les badges ne marchent qu'ensuite.
+- [x] **Publier** depuis Studio (version 191 en ligne le 28 déc. 2026).
+- [ ] Publier la version 194 (5 premières minutes).
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.
 - [ ] Une partie à deux vrais joueurs : arène, Golem, duo, **échange de pets**.
 - [ ] Regarder le podium du hub avec de vrais classements, après publication.
@@ -53,7 +54,7 @@ Retour à [[00 - Accueil]].
 - [ ] Emojis restants : `Icon` de `TycoonConfig` et `EventConfig` (affichés seulement sur les dalles en 3D), nom au-dessus de l'arche (cadenas).
 - [x] Mes Pets et Œufs refaits et vus au téléphone simulé (v179).
 - [ ] Regarder en 3D les 24 nouveaux pets rares et épiques, et leur suivi derrière le joueur (v184, affichage 3D de Studio en panne ce jour-là).
-- [ ] Regarder en 3D les animations et les effets des quatre armes, surtout les quatre ultimes (v191, même panne d'affichage).
+- [x] Regarder en 3D les quatre ultimes (vus le 28 déc. 2026).
 - [ ] Essayer les nouveaux ultimes contre le Golem et entre deux vrais joueurs (v191).
 - [ ] Juger en jouant si les bonus des 36 nouveaux pets sont bien dosés (v184).
 - [ ] Vérifier le texte des petits libellés sur téléphone (petit car limité par la hauteur d'écran).

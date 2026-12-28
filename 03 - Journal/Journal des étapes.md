@@ -50,28 +50,6 @@ Demande : menu Constructions au style brique (mêmes fonctions) et vrai tableau 
 - Non testé : 2 vrais joueurs (expulser, bannir, rang Modérateur), écran de téléphone, vrai DataStore.
 - Sauvegarde **v8**.
 
-## 28 déc. 2026 : 36 nouveaux pets, trois par œuf (v184)
-Demande : au moins trente pets de plus, car les prix montaient mais les œufs donnaient les mêmes pets.
-
-- 36 pets originaux, deux par œuf. Listes et chances : [[Système de pets]] et [[Système d'œufs]].
-- Album de 54 espèces, qui défile. Paliers recalés à 9, 18, 30, 42 et 54, même bonus total (+50 %). Bonus déjà activés conservés.
-- Fenêtre Œufs : cases plus grandes, bonus de chaque pet visibles.
-- Noms et descriptions traduits en anglais.
-
-**Vérifié en jeu** (magasin de test) : chances réelles, éclosion, pets équipés, album, Mes Pets, page Pets de l'admin, anglais, fenêtre Œufs et album au téléphone simulé, bonus d'un ancien joueur. Console sans erreur du jeu.
-**Non vu** : l'affichage 3D de Studio était blanc presque tout le temps. Les 36 modèles ont été contrôlés avec un dessin fait par script ; seuls les 12 communs ont été vus dans le vrai affichage. Pets rares et épiques, et suivi dans le monde, à regarder après un redémarrage de Studio.
-
-## 28 déc. 2026 : combat, une identité par arme (v191)
-Demande : le sac de frappe se relevait à moitié dans le sol ; une icône, des capacités, un style et des animations propres à chaque arme.
-
-- **Mannequin** : il se relève au ras du sol, exactement à sa place, avec chute, rebond et balancement.
-- **20 icônes** : cinq par arme, sur ordinateur, téléphone et dans l'Arsenal. Boutons à la couleur de l'arme.
-- **4 ultimes différents** au lieu d'un seul, de force égale entre joueurs.
-- **Animations** : garde, sortie d'arme, parade et mouvements de jambes par arme. Les armes ne s'enfoncent plus dans le sol aux impacts.
-- Bug trouvé et corrigé pendant les tests : erreur à la fin de chaque ultime (`Ultimates.run`).
-- **Vérifié en jeu** : les quatre armes dans l'arène, les dagues dans les Épreuves, Arsenal en français et en anglais, téléphone simulé, onglet Commandes. Console propre.
-- **Non vu** : rendu 3D réel (affichage de Studio en panne), deux vrais joueurs, Golem avec les nouveaux ultimes.
-
 > [!success] Prochaine étape probable
 > Voir [[Reste à faire]] : style des notifications, test à 2 joueurs, publication et vrai DataStore, `BanningEnabled`.
 
@@ -431,5 +409,40 @@ Demande : moins d'argent gagné en jouant, écarts de prix plus réguliers entre
 **Vérifié en jeu** : les menus sur ordinateur et téléphone simulé ; dans Mes Pets, équiper, équiper les meilleurs, favori, fusion, suppression simple et multiple, filtre et tri ; éclosion, construction, pages Admin (sans lancer d'action), réglages, combat contre le Golem.
 **Non vu** : recherche dans Mes Pets, arène entre joueurs, tablette, vrai téléphone, plusieurs joueurs, îles 2 à 8 de près.
 
+## 28 déc. 2026 : 36 nouveaux pets, trois par œuf (v184)
+Demande : au moins trente pets de plus, car les prix montaient mais les œufs donnaient les mêmes pets.
+
+- 36 pets originaux, deux par œuf. Listes et chances : [[Système de pets]] et [[Système d'œufs]].
+- Album de 54 espèces, qui défile. Paliers recalés à 9, 18, 30, 42 et 54, même bonus total (+50 %). Bonus déjà activés conservés.
+- Fenêtre Œufs : cases plus grandes, bonus de chaque pet visibles.
+- Noms et descriptions traduits en anglais.
+
+**Vérifié en jeu** (magasin de test) : chances réelles, éclosion, pets équipés, album, Mes Pets, page Pets de l'admin, anglais, fenêtre Œufs et album au téléphone simulé, bonus d'un ancien joueur. Console sans erreur du jeu.
+**Non vu** : l'affichage 3D de Studio était blanc presque tout le temps. Les 36 modèles ont été contrôlés avec un dessin fait par script ; seuls les 12 communs ont été vus dans le vrai affichage. Pets rares et épiques, et suivi dans le monde, à regarder après un redémarrage de Studio.
+
+## 28 déc. 2026 : combat, une identité par arme (v191)
+Demande : le sac de frappe se relevait à moitié dans le sol ; une icône, des capacités, un style et des animations propres à chaque arme.
+
+- **Mannequin** : il se relève au ras du sol, exactement à sa place, avec chute, rebond et balancement.
+- **20 icônes** : cinq par arme, sur ordinateur, téléphone et dans l'Arsenal. Boutons à la couleur de l'arme.
+- **4 ultimes différents** au lieu d'un seul, de force égale entre joueurs.
+- **Animations** : garde, sortie d'arme, parade et mouvements de jambes par arme. Les armes ne s'enfoncent plus dans le sol aux impacts.
+- Bug trouvé et corrigé pendant les tests : erreur à la fin de chaque ultime (`Ultimates.run`).
+- **Vérifié en jeu** : les quatre armes dans l'arène, les dagues dans les Épreuves, Arsenal en français et en anglais, téléphone simulé, onglet Commandes. Console propre.
+- **Non vu** : rendu 3D réel (affichage de Studio en panne), deux vrais joueurs, Golem avec les nouveaux ultimes.
+
+## 28 déc. 2026 : les 5 premières minutes (v194)
+Demande : améliorer le début du jeu, une fois la version 191 mise en ligne. Méthode : jouer le début avec un profil neuf, sans les pass du créateur.
+
+- **Pièces du guide** : on a toujours de quoi acheter la deuxième machine. Avant, il pouvait manquer 7 pièces.
+- **Prochain objectif** : le guide s'arrêtait au bout d'une minute et demie, sans rien indiquer ensuite. Une carte montre maintenant quoi faire jusqu'au premier Rebirth. Voir [[Récompenses et fidélisation]].
+- **Potion offerte** : le jeu propose de la boire tout de suite.
+- **Revenus** : une décimale sous 100 par seconde. Le +20 % du premier pet se voit (4.8 au lieu de 4).
+- **Notifications** : la carte grandit pour les textes longs, au lieu d'écrire tout petit.
+- **Panneaux des machines** : ils ne passent plus derrière la carte du guide.
+- **Vérifié en jeu** : début complet au clic, joueur déjà avancé, objectif Rebirth, carte absente après un Rebirth, téléphone simulé en anglais. Console propre.
+- **Vu en 3D** : les quatre ultimes de la v191, joués avec la vraie touche.
+- **Non vu** : vrai téléphone, vrais débutants.
+
 > [!success] Prochaine étape probable
-> Remplir le questionnaire de contenu, publier, faire un petit achat réel avec un second compte, puis lire les statistiques. Ensuite : logo anglais, musique. Voir [[Reste à faire]].
+> Publier la version 194, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].

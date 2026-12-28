@@ -12,13 +12,19 @@ Cinq étapes, validées par le serveur d'après l'état réel du profil :
 | Étape | Pièces offertes |
 |---|---|
 | Construire la Mini-Foreuse | 0 |
-| Récupérer ses pièces au collecteur | 60 |
+| Récupérer ses pièces au collecteur | 75 (60 avant la v194 : un joueur rapide arrivait à 93 pièces pour une machine à 100) |
 | Construire la Foreuse Cubique | 100 |
 | Ouvrir son premier œuf | 50 |
 | Récupérer son cadeau du jour | 0, puis une Potion de Production |
 
 - Les pièces paient l'étape suivante : jamais d'attente au début.
 - Carte sous la barre d'argent, bouton « Y aller », trait doré au sol et cristal doré au-dessus de la cible.
+- Les Lampadaires n'apparaissent qu'après la Foreuse Cubique (v194) : achetés trop tôt, ils prenaient les pièces du guide.
+
+### Prochain objectif (v194)
+- Après les cinq étapes et jusqu'au premier Rebirth, la même carte montre quoi faire : boire la potion offerte, vider le collecteur, construire l'objet disponible le moins cher (avec une barre « 457 / 700 »), puis le Rebirth.
+- Affichage seulement : rien n'est offert ni sauvegardé. Fonction `goalOf` de `TutorialController`.
+- Le trait au sol s'affiche seul jusqu'à la Turbine Arc-en-ciel ; ensuite, avec « Y aller ».
 
 ## Fenêtre Cadeaux (`RewardConfig`, `RewardService`, `RewardsController`)
 Bouton à droite de la barre d'argent : l'image du cadeau seule, sans texte (v73), avec le nombre de récompenses prêtes.

@@ -3,7 +3,7 @@ tags: [systeme, roblox, page, lancement]
 ---
 # Page Roblox et réglages (25 décembre 2026, version Studio 101)
 
-Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
+Le jeu est **en ligne**. Version publiée le 28 décembre 2026 : **191**. Pour savoir quelle version ont les joueurs : champ `published` de la liste des versions (API Open Cloud).
 
 ## Page du jeu
 - Nom : « Celestial Islands Tycoon » (langue source, anglais) et « Îles Célestes Tycoon » (français).
@@ -35,7 +35,7 @@ Le jeu est toujours **privé** et la version 101 n'est **pas publiée**.
 - [x] Bouton « Quitter » en combat sur téléphone (v101).
 - [x] Relecture avant sortie (v101) : prix des 15 produits identiques sur Roblox et dans le jeu. Pass, badges et réglages du lieu relus en v92, pas en v101 (autorisation manquante).
 - [ ] Vrai téléphone, vrai achat, vraie sauvegarde, deux vrais joueurs.
-- [ ] Publier.
+- [x] Publier.
 
 ## Âge des joueurs (vu le 26 décembre 2026)
 - La page publique affiche « Moyenne, + de 16 ans » alors que la note Roblox est « Mild » : un nouveau jeu est d'abord réservé aux 16 ans et plus.
