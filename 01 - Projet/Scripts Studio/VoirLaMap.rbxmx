@@ -1,0 +1,185 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Folder" referent="RBX1255D8341A474595A2434365017A0C5E">
+		<Properties>
+			<Content name="ExplorerIconContent">
+				<null></null>
+			</Content>
+			<Color3 name="IconTint">
+				<R>0</R>
+				<G>0</G>
+				<B>0</B>
+			</Color3>
+			<BinaryString name="AttributesSerialize"></BinaryString>
+			<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+			<bool name="DefinesCapabilities">false</bool>
+			<string name="Name">VoirLaMap</string>
+			<BinaryString name="SerializedOverrides"></BinaryString>
+			<int64 name="SourceAssetId">-1</int64>
+			<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+		</Properties>
+		<Item class="Script" referent="RBX665FB2C8C7204D5DA9703AB921F74E4B">
+			<Properties>
+				<ProtectedString name="Source"><![CDATA[--!strict
+-- Bouton « Voir la map » : affiche dans l'éditeur un aperçu de la map de Celestial Islands Tycoon.
+-- La map est construite par WorldService.Build au lancement du jeu ; l'aperçu lance le même code.
+-- L'aperçu a Archivable = false : il n'est ni enregistré, ni publié, ni copié dans une partie (Play).
+
+local ChangeHistoryService = game:GetService("ChangeHistoryService")
+local Lighting = game:GetService("Lighting")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local ServerScriptService = game:GetService("ServerScriptService")
+local Workspace = game:GetService("Workspace")
+
+if not RunService:IsEdit() then
+	return
+end
+
+local NAME = "APERCU_MAP (non enregistre)"
+local BUILT = { "World", "Plots", "EventFX" }
+local LIGHT = {
+	"ClockTime", "GeographicLatitude", "Brightness", "Ambient", "OutdoorAmbient", "ColorShift_Top",
+	"ColorShift_Bottom", "EnvironmentDiffuseScale", "EnvironmentSpecularScale", "GlobalShadows",
+	"ShadowSoftness", "ExposureCompensation",
+}
+
+local toolbar = plugin:CreateToolbar("Celestial Islands")
+local button = toolbar:CreateButton("VoirLaMap", "Affiche ou retire l'aperçu de la map (jamais enregistré dans le jeu)", "", "Voir la map")
+button.ClickableWhenViewportHidden = true
+
+local function refresh()
+	button:SetActive(Workspace:FindFirstChild(NAME) ~= nil)
+end
+
+local function lookAtHub(center: Vector3)
+	local camera = Workspace.CurrentCamera
+	if camera then
+		camera.CFrame = CFrame.lookAt(center + Vector3.new(0, 260, 420), center)
+		camera.Focus = CFrame.new(center)
+	end
+end
+
+local function show()
+	local server = ServerScriptService:FindFirstChild("Server")
+	local systems = server and server:FindFirstChild("Systems")
+	if not server or not systems or not systems:FindFirstChild("WorldService") then
+		warn("[Voir la map] Ce bouton ne marche que dans Celestial Islands Tycoon.")
+		return
+	end
+	for _, name in BUILT do
+		if Workspace:FindFirstChild(name) then
+			warn("[Voir la map] « " .. name .. " » existe déjà dans Workspace : aperçu annulé.")
+			return
+		end
+	end
+
+	-- la construction règle aussi l'éclairage : on garde celui de l'éditeur pour le remettre après
+	local values: { [string]: any } = {}
+	for _, property in LIGHT do
+		values[property] = (Lighting :: any)[property]
+	end
+	local lightKids = Lighting:GetChildren()
+	local terrainKids = Workspace.Terrain:GetChildren()
+	local oldModels = ReplicatedStorage:FindFirstChild("ItemModels")
+	for _, list in { lightKids, terrainKids } do
+		for _, child in list do
+			child.Parent = nil
+		end
+	end
+	if oldModels then
+		oldModels.Parent = nil
+	end
+
+	local root = Instance.new("Folder")
+	root.Name = NAME
+	root.Archivable = false
+	root.Parent = Workspace
+
+	-- copie du code serveur : chaque clic relit sa version actuelle
+	local copy = server:Clone()
+	local center = Vector3.new(0, 100, 0)
+	local ok, err = pcall(function()
+		local world = (require :: any)(copy:FindFirstChild("Systems"):FindFirstChild("WorldService"))
+		world.Build()
+		center = world.HubCenter or center
+	end)
+
+	for _, name in BUILT do
+		local built = Workspace:FindFirstChild(name)
+		if built then
+			built.Archivable = false
+			built.Parent = root
+		end
+	end
+	local models = ReplicatedStorage:FindFirstChild("ItemModels")
+	if models then
+		models:Destroy()
+	end
+	if oldModels then
+		oldModels.Parent = ReplicatedStorage
+	end
+	for _, child in Lighting:GetChildren() do
+		child:Destroy()
+	end
+	for _, child in Workspace.Terrain:GetChildren() do
+		child:Destroy()
+	end
+	for _, child in lightKids do
+		child.Parent = Lighting
+	end
+	for _, child in terrainKids do
+		child.Parent = Workspace.Terrain
+	end
+	for property, value in values do
+		(Lighting :: any)[property] = value
+	end
+
+	if not ok then
+		root:Destroy()
+		warn("[Voir la map] La map n'a pas pu être construite : " .. tostring(err))
+		return
+	end
+	lookAtHub(center)
+	print("[Voir la map] Aperçu affiché. Il n'est jamais enregistré dans le jeu ; recliquez pour le retirer.")
+end
+
+local function toggle()
+	local recording = ChangeHistoryService:TryBeginRecording("Voir la map")
+	local current = Workspace:FindFirstChild(NAME)
+	if current then
+		current:Destroy()
+	else
+		show()
+	end
+	if recording then
+		ChangeHistoryService:FinishRecording(recording, Enum.FinishRecordingOperation.Commit)
+	end
+	refresh()
+end
+
+button.Click:Connect(toggle)
+Workspace.ChildAdded:Connect(refresh)
+Workspace.ChildRemoved:Connect(refresh)
+refresh()
+
+]]></ProtectedString>
+				<bool name="Disabled">false</bool>
+				<Content name="LinkedSource"><null></null></Content>
+				<token name="RunContext">0</token>
+				<string name="ScriptGuid">{49391381-da96-4851-cc32-e976ccab7ef1}</string>
+				<BinaryString name="AttributesSerialize"></BinaryString>
+				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
+				<bool name="DefinesCapabilities">false</bool>
+				<string name="Name">Main</string>
+				<BinaryString name="SerializedOverrides"></BinaryString>
+				<int64 name="SourceAssetId">-1</int64>
+				<SharedString name="Tags">yuZpQdnvvUBOTYh1jqZ2cA==</SharedString>
+			</Properties>
+		</Item>
+	</Item>
+	<SharedStrings>
+		<SharedString md5="yuZpQdnvvUBOTYh1jqZ2cA=="></SharedString>
+	</SharedStrings>
+</roblox>

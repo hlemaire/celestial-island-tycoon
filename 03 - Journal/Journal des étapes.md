@@ -50,6 +50,11 @@ Demande : menu Constructions au style brique (mêmes fonctions) et vrai tableau 
 - Non testé : 2 vrais joueurs (expulser, bannir, rang Modérateur), écran de téléphone, vrai DataStore.
 - Sauvegarde **v8**.
 
+## 30 déc. 2026 : YouTube et bouton « Voir la map »
+- YouTube : nom et lien du jeu ajoutés, commentaires ouverts. Voir [[Vidéos publicitaires]].
+- Plugin Studio « Voir la map » : aperçu de la map dans l'éditeur. Voir [[Monde et zones]]. Aucun script du jeu modifié.
+- Vérifié : afficher et retirer deux fois, éclairage intact, refus propre hors du jeu, map unique en Play. Non vérifié : clic réel sur le bouton et rendu à l'image (écran verrouillé).
+
 > [!success] Prochaine étape probable
 > Voir [[Reste à faire]] : style des notifications, test à 2 joueurs, publication et vrai DataStore, `BanningEnabled`.
 

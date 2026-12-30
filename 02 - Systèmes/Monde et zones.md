@@ -1,6 +1,6 @@
 ---
 tags: [systeme, map, monde]
-updated: 2026-12-25
+updated: 2026-12-30
 ---
 # Monde et zones
 
@@ -8,6 +8,14 @@ Retour à [[00 - Accueil]]. Le tycoon lui-même est décrit dans [[Tycoon et map
 
 > [!important] Tout est généré par code
 > En mode édition, le Workspace est vide. Le monde est construit au lancement du serveur (environ 0,6 s). Pour changer un décor, il faut modifier son générateur.
+
+## Voir la map dans l'éditeur
+Bouton **« Voir la map »** (onglet Plugins de Studio, groupe « Celestial Islands ») : un clic affiche l'aperçu, un autre le retire.
+- L'aperçu lance `WorldService.Build` dans l'éditeur (33 115 pièces, 1,4 s) et range tout dans `Workspace.APERCU_MAP (non enregistre)`, avec `Archivable = false` : ni enregistré, ni publié, absent en Play (vérifié). L'éclairage de l'éditeur est remis comme avant.
+- **Pour regarder seulement** : déplacer un décor de l'aperçu ne change rien au jeu.
+- Après une modification de `Shared` (configurations, modèles), relancer Studio avant de cliquer : l'ancienne version peut rester en mémoire.
+- Installation sur un autre PC : copier `01 - Projet/Scripts Studio/VoirLaMap.rbxmx` dans `%LOCALAPPDATA%\Roblox\Plugins`, puis relancer Studio.
+- Une capture de Studio toute blanche veut souvent dire que sa fenêtre est réduite : l'agrandir avant de capturer.
 
 | Module (`Server.World`) | Rôle |
 |---|---|
