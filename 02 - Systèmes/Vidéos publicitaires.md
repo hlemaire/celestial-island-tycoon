@@ -36,6 +36,18 @@ Dernier plan commun : logo, « Celestial Islands Tycoon », « Gratuit sur Roblo
 
 Conseils : version anglaise d'abord, une vidéo par jour, musique tendance à ajouter dans l'application (il n'y a que les sons du jeu).
 
+## Deuxième série (30 décembre 2026)
+Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214. **Pas encore publiés.** Fichiers sur ce PC, dossier Vidéos de Windows, « Celestial Islands - pubs », avec les titres et descriptions dans un fichier texte.
+
+| Vidéo | Déroulé | Fin |
+|---|---|---|
+| 4. Ciel | Météores, arrivée du géant, géant au-dessus de l'arène, rayon, map violette | « Prêt pour le prochain ? » |
+| 5. Golem | Descente du Golem, combat, ultime, destruction, œuf Grenouille puis Flamant | « Tu viens avec qui ? » |
+| 6. Loutre | « Tu ne peux pas m'acheter », jour 1, jour 2, la loutre suit le joueur | « À demain ? » |
+
+- Les scènes du Ciel sont des événements **lancés par un admin** : en lancer de temps en temps, sinon la vidéo promet ce que le joueur ne voit pas.
+- Le géant porte une tenue unie, comme le personnage.
+
 ## Règles suivies
 - Image la plus forte en premier, sans logo ni introduction. Le texte suffit sans le son. Un changement d'image toutes les 2 à 4 s.
 - Aucun chiffre inventé, aucun pet « Exclusif » (œuf en Robux) montré.
@@ -49,10 +61,13 @@ Conseils : version anglaise d'abord, une vidéo par jour, musique tendance à aj
 3. Interface : la rendre transparente avec un `CanvasGroup`, sans la désactiver, sinon la touche de l'ultime ne répond plus.
 4. Langue du jeu : `Remotes.SetLanguage:FireServer("en", true)`, juste après le lancement.
 5. Île vide : relancer Play. Achats réels : `Remotes.BuildAction:InvokeServer("Buy", 1, itemId)`, 3 par seconde au maximum.
-6. `video_capture` enregistre l'image et le son.
+6. `video_capture` enregistre l'image et le son, **30 secondes au maximum** par prise.
+7. Géant d'un événement : lancer par `Remotes.AdminAction:InvokeServer("AbuseStart", {Id, Duration, Intensity})`. Sa direction vient de `AbuseState` : angle `(Seed % 8) * 45 + 6,5°`. Se placer à l'opposé du hub, en hauteur (170 à 180), et viser à 820 du centre.
+8. Golem : `AdminAction("EventStart", {EventId = "Boss", Minutes = 10})`, entrée par `IslandAction("Visit", "arena")`. Combat automatique : `ReplicatedStorage.Inputs.Combat.<Action>:Fire(true)`. Caméra à moins de 20 du joueur, sinon elle entre dans les gradins.
+9. L'œuf gagné et les fenêtres s'affichent dans `OverlayGui`.
 
 **Monter avec Blender 5.3, sans fenêtre** : scripts dans `01 - Projet/Scripts vidéo`.
-- `monter.py` : `blender -b --factory-startup --python monter.py -- armes|ile|pets en|fr sortie.mp4 100 dossier_des_prises`. Mettre 50 au lieu de 100 pour un aperçu rapide.
+- `monter.py` : `blender -b --factory-startup --python monter.py -- armes|ile|pets|ciel|golem|loutre en|fr sortie.mp4 100 dossier_des_prises`. Mettre 50 au lieu de 100 pour un aperçu rapide.
 - `planche.py` : une planche d'images pour contrôler une vidéo. `son.py` : niveau sonore des vidéos d'un dossier.
 
 ## Suite

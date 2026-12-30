@@ -19,6 +19,7 @@ Retour à [[00 - Accueil]].
 - [x] Annonce Discord de la version 194 et de la version 214 (voir [[Serveur Discord]]).
 - [x] Publier les trois vidéos anglaises sur YouTube (28 décembre).
 - [x] YouTube : nom et lien du jeu dans les descriptions et sur la chaîne (30 décembre).
+- [ ] **Publier les trois nouveaux Shorts** (Ciel, Golem, Loutre), un par jour, version anglaise d'abord (voir [[Vidéos publicitaires]]).
 - [ ] **Publier les vidéos sur TikTok**, une par jour (voir [[Vidéos publicitaires]]).
 - [ ] Après quelques jours : comparer les vues et la durée moyenne de visionnage.
 - [ ] **Sauvegarde en ligne** : jouer 5 minutes, quitter, revenir, et tout retrouver.

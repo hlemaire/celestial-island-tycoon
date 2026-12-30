@@ -490,5 +490,10 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 - Vérifié dans Studio avec des arrivées simulées : auto-invitation refusée, joueur déjà connu refusé, un ami compté une fois, limite de 10, reconnexion, ordinateur en français, téléphone simulé en anglais.
 - Non vérifié : vraie invitation entre deux comptes et vraie boîte DataStore (impossible dans Studio).
 
+## 30 déc. 2026 : trois nouveaux Shorts
+- Ciel, Golem et Loutre, en anglais et en français. Voir [[Vidéos publicitaires]].
+- Jeu non modifié : tournage avec le magasin de test, réglages de Studio remis à la fin.
+- Contrôlé sur planches d'images et niveau sonore mesuré ; pas écouté.
+
 > [!success] Prochaine étape probable
 > Publier les trois vidéos, faire venir les premiers joueurs, puis lire les statistiques du guide de départ dans le Creator Dashboard. Voir [[Reste à faire]].
