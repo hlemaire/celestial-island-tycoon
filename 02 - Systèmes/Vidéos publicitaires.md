@@ -37,7 +37,7 @@ Dernier plan commun : logo, « Celestial Islands Tycoon », « Gratuit sur Roblo
 Conseils : version anglaise d'abord, une vidéo par jour, musique tendance à ajouter dans l'application (il n'y a que les sons du jeu).
 
 ## Deuxième série (30 décembre 2026)
-Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214. **Pas encore publiés.** Fichiers sur ce PC, dossier Vidéos de Windows, « Celestial Islands - pubs », avec les titres et descriptions dans un fichier texte.
+Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214. **Versions anglaises publiées sur YouTube le 30 décembre.** Versions françaises non publiées. Fichiers sur ce PC, dossier Vidéos de Windows, « Celestial Islands - pubs », avec les titres et descriptions dans un fichier texte.
 
 | Vidéo | Déroulé | Fin |
 |---|---|---|
@@ -45,6 +45,8 @@ Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214
 | 5. Golem | Descente du Golem, combat, ultime, destruction, œuf Grenouille puis Flamant | « Tu viens avec qui ? » |
 | 6. Loutre | « Tu ne peux pas m'acheter », jour 1, jour 2, la loutre suit le joueur | « À demain ? » |
 
+- Liens : [Loutre](https://www.youtube.com/shorts/mNxSCN2l9lo), [Golem](https://www.youtube.com/shorts/ANVbJX9C4KM), [Ciel](https://www.youtube.com/shorts/rWLJSGzXloc). Réglées « Non, elle n'est pas conçue pour les enfants ».
+- Envoi par le navigateur limité à 10 Mo : copie H.265 allégée avec `leger.py`.
 - Les scènes du Ciel sont des événements **lancés par un admin** : en lancer de temps en temps, sinon la vidéo promet ce que le joueur ne voit pas.
 - Le géant porte une tenue unie, comme le personnage.
 - **Version 2 le même jour** : Ciel et Golem refilmés (image nette, musique du jeu coupée), vraies transitions, textes en deux couleurs, écran de fin animé. Durées : 18 s, 21,6 s, 17,6 s.
