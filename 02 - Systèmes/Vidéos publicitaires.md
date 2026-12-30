@@ -1,13 +1,24 @@
 ---
 tags: [systeme, video, communaute, lancement]
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 # Vidéos publicitaires (28 décembre 2026)
 
-Trois vidéos verticales (1080 × 1920, 14 à 16 s), en anglais et en français, pour TikTok, YouTube Shorts et Reels. Tout est filmé dans le jeu. **Rien n'est encore publié.**
+Trois vidéos verticales (1080 × 1920, 14 à 16 s), en anglais et en français, pour TikTok, YouTube Shorts et Reels. Tout est filmé dans le jeu. **Les trois versions anglaises sont sur YouTube depuis le 28 décembre** (chaîne @frouzerytb).
 
 > [!info] Où sont les fichiers
 > Sur le PC qui a servi au tournage, dossier Vidéos de Windows, « Celestial Islands - pubs ». Les prises brutes sont dans le sous-dossier « Prises brutes ». **Les vidéos ne sont pas sur GitHub** (trop lourdes).
+
+## Bilan YouTube du 30 décembre
+| Short | Vues | D'où viennent les vues |
+|---|---|---|
+| Pets | 4 | Lien externe 75 %, page de la chaîne 25 % |
+| Île | 4 | Lien externe 50 %, direct 25 %, autre 25 % |
+| Armes | 3 | Lien externe 66 %, flux Shorts 33 % |
+
+- YouTube n'a presque pas encore montré les vidéos : trop peu de vues pour juger le montage.
+- Les trois sont réglées « conçues pour les enfants » : pas de commentaires, pas de notifications, pas de « vidéo similaire ». C'est une déclaration légale (loi COPPA) : **seul le propriétaire de la chaîne décide**, selon le public réellement visé.
+- Le 30 décembre, les trois descriptions donnent le nom du jeu, son lien et le Discord ; la chaîne a un lien « Play on Roblox », placé après le Discord. Avant, il n'y avait que le Discord.
 
 ## Contenu
 | Vidéo | Déroulé | Fin |

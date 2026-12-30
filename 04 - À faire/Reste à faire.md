@@ -17,7 +17,9 @@ Retour à [[00 - Accueil]].
 - [x] **Publier** depuis Studio (version 191 en ligne le 28 déc. 2026).
 - [x] Publier la version 194 (5 premières minutes), mise en ligne le 28 déc. 2026.
 - [x] Annonce Discord de la version 194 et de la version 214 (voir [[Serveur Discord]]).
-- [ ] **Publier les trois vidéos** : les regarder avec le son, ajouter une musique, une par jour (voir [[Vidéos publicitaires]]).
+- [x] Publier les trois vidéos anglaises sur YouTube (28 décembre).
+- [x] YouTube : nom et lien du jeu dans les descriptions et sur la chaîne (30 décembre).
+- [ ] **Publier les vidéos sur TikTok**, une par jour (voir [[Vidéos publicitaires]]).
 - [ ] Après quelques jours : comparer les vues et la durée moyenne de visionnage.
 - [ ] **Sauvegarde en ligne** : jouer 5 minutes, quitter, revenir, et tout retrouver.
 - [ ] Petit achat réel avec un **second compte**, puis reconnexion.

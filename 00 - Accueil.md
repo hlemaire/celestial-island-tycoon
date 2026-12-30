@@ -61,5 +61,5 @@ updated: 2026-12-30
 | Combat : icônes, ultime, style et animations propres à chaque arme, mannequins corrigés (v191) | ✅ Terminé, ultimes vus en 3D, à tester à deux vrais joueurs |
 | 5 premières minutes : guide sans attente, prochain objectif jusqu'au premier Rebirth (v194) | ✅ Terminé, en ligne |
 | Statistiques et classement sans l'équipe, premier Rebirth vers 40 min, Mini-Golem, pet du deuxième jour, cadeau d'invitation (v203 à v214) | ✅ Terminé, en ligne ; vraie invitation à tester |
-| Trois vidéos publicitaires verticales, en anglais et en français | ✅ Montées, à publier sur TikTok et YouTube |
+| Trois vidéos publicitaires verticales, en anglais et en français | ✅ Anglaises en ligne sur YouTube, TikTok à faire |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |
