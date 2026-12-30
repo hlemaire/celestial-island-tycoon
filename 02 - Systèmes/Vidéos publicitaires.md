@@ -17,7 +17,7 @@ Trois vidéos verticales (1080 × 1920, 14 à 16 s), en anglais et en français,
 | Armes | 3 | Lien externe 66 %, flux Shorts 33 % |
 
 - YouTube n'a presque pas encore montré les vidéos : trop peu de vues pour juger le montage.
-- Les trois sont réglées « conçues pour les enfants » : pas de commentaires, pas de notifications, pas de « vidéo similaire ». C'est une déclaration légale (loi COPPA) : **seul le propriétaire de la chaîne décide**, selon le public réellement visé.
+- Commentaires ouverts le 30 décembre : les trois étaient réglées « conçues pour les enfants », ce qui coupe commentaires, notifications et « vidéo similaire ». Le propriétaire de la chaîne a confirmé viser un **public général** : elles sont maintenant sur « Non, elle n'est pas conçue pour les enfants ». C'est une déclaration légale (loi COPPA) : reposer la question si une vidéo vise les enfants.
 - Le 30 décembre, les trois descriptions donnent le nom du jeu, son lien et le Discord ; la chaîne a un lien « Play on Roblox », placé après le Discord. Avant, il n'y avait que le Discord.
 
 ## Contenu
