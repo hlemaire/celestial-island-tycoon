@@ -47,6 +47,8 @@ Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214
 
 - Les scènes du Ciel sont des événements **lancés par un admin** : en lancer de temps en temps, sinon la vidéo promet ce que le joueur ne voit pas.
 - Le géant porte une tenue unie, comme le personnage.
+- **Version 2 le même jour** : Ciel et Golem refilmés (image nette, musique du jeu coupée), vraies transitions, textes en deux couleurs, écran de fin animé. Durées : 18 s, 21,6 s, 17,6 s.
+- **Musique originale** fabriquée par `bande.py` : aucun morceau existant, donc pas de droits d'auteur. Niveau réglé à -14 LUFS. Dans le jeu, la musique sautait à chaque coupe : toujours la couper avant de filmer.
 
 ## Règles suivies
 - Image la plus forte en premier, sans logo ni introduction. Le texte suffit sans le son. Un changement d'image toutes les 2 à 4 s.
@@ -65,9 +67,15 @@ Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214
 7. Géant d'un événement : lancer par `Remotes.AdminAction:InvokeServer("AbuseStart", {Id, Duration, Intensity})`. Sa direction vient de `AbuseState` : angle `(Seed % 8) * 45 + 6,5°`. Se placer à l'opposé du hub, en hauteur (170 à 180), et viser à 820 du centre.
 8. Golem : `AdminAction("EventStart", {EventId = "Boss", Minutes = 10})`, entrée par `IslandAction("Visit", "arena")`. Combat automatique : `ReplicatedStorage.Inputs.Combat.<Action>:Fire(true)`. Caméra à moins de 20 du joueur, sinon elle entre dans les gradins.
 9. L'œuf gagné et les fenêtres s'affichent dans `OverlayGui`.
+10. **Musique du jeu coupée** : à chaque image, volume 0 sur les `AudioPlayer` de `SoundService.GameAudio` dont le nom contient `Music`.
+11. **Brume des événements** : elle délave le géant. Remplacer l'`Atmosphere` par une copie, puis y forcer `Density` 0,16 et `Haze` 0,7 à chaque changement ; `Ambient` et `OutdoorAmbient` vers 140, 120, 160.
+12. **Arène** : `ExposureCompensation` à -0,1 et `BloomEffect` limité (intensité 0,35, seuil 2), sinon les cristaux deviennent blancs.
 
 **Monter avec Blender 5.3, sans fenêtre** : scripts dans `01 - Projet/Scripts vidéo`.
 - `monter.py` : `blender -b --factory-startup --python monter.py -- armes|ile|pets|ciel|golem|loutre en|fr sortie.mp4 100 dossier_des_prises`. Mettre 50 au lieu de 100 pour un aperçu rapide.
+- **Deuxième série** : `plan.py` contient le déroulé (prises, durées, transitions, textes). `bande.py` fabrique la bande-son, puis `image2.py` monte l'image. Les durées tombent sur les temps de la musique : garder des multiples du temps.
+  - `blender -b --factory-startup --python bande.py -- ciel|golem|loutre sortie.wav dossier_des_prises`
+  - `blender -b --factory-startup --python image2.py -- ciel|golem|loutre en|fr sortie.mp4 100 dossier_des_prises dossier_des_sons` (25 pour un aperçu)
 - `planche.py` : une planche d'images pour contrôler une vidéo. `son.py` : niveau sonore des vidéos d'un dossier.
 
 ## Suite

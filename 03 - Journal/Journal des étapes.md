@@ -493,6 +493,7 @@ Demande : analyser les statistiques Roblox et adapter le jeu.
 ## 30 déc. 2026 : trois nouveaux Shorts
 - Ciel, Golem et Loutre, en anglais et en français. Voir [[Vidéos publicitaires]].
 - Jeu non modifié : tournage avec le magasin de test, réglages de Studio remis à la fin.
+- Version 2 : plans refilmés plus nets, transitions, musique originale, son remixé à -14 LUFS.
 - Contrôlé sur planches d'images et niveau sonore mesuré ; pas écouté.
 
 > [!success] Prochaine étape probable
