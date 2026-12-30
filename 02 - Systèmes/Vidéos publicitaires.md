@@ -46,6 +46,7 @@ Trois Shorts de 16 à 21 s, en anglais et en français, filmés dans le jeu v214
 | 6. Loutre | « Tu ne peux pas m'acheter », jour 1, jour 2, la loutre suit le joueur | « À demain ? » |
 
 - Liens : [Loutre](https://www.youtube.com/shorts/mNxSCN2l9lo), [Golem](https://www.youtube.com/shorts/ANVbJX9C4KM), [Ciel](https://www.youtube.com/shorts/rWLJSGzXloc). Réglées « Non, elle n'est pas conçue pour les enfants ».
+- Un commentaire posé sous chaque vidéo, **pas épinglé** : YouTube demande au propriétaire de la chaîne une validation unique du compte. La même validation rend les liens des descriptions cliquables.
 - Envoi par le navigateur limité à 10 Mo : copie H.265 allégée avec `leger.py`.
 - Les scènes du Ciel sont des événements **lancés par un admin** : en lancer de temps en temps, sinon la vidéo promet ce que le joueur ne voit pas.
 - Le géant porte une tenue unie, comme le personnage.
