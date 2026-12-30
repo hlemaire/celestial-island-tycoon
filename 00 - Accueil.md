@@ -1,13 +1,13 @@
 ---
 tags: [accueil, iles-celestes]
 aliases: [Accueil, Index, Home]
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 # Îles Célestes Tycoon : accueil
 
 > [!info] Reprise rapide
 > Jeu de tycoon multijoueur sous Roblox Studio : îles flottantes, style blocs colorés, pets et œufs.
-> Dernière sauvegarde Studio : **version 194** (28 déc. 2026, **en ligne**) de « Island Tycoon » (placeId `85278568246182`).
+> Dernière sauvegarde Studio : **version 214** (29 déc. 2026, **en ligne**) de « Island Tycoon » (placeId `85278568246182`).
 > Pour reprendre : lire [[Règles permanentes]], puis [[Reste à faire]], puis la dernière entrée de [[Journal des étapes]].
 
 ## Plan du coffre
@@ -60,5 +60,6 @@ updated: 2026-12-28
 | 36 nouveaux pets : trois pets propres à chaque œuf, album de 54 espèces (v184) | ✅ Terminé, pets rares et épiques à regarder en 3D |
 | Combat : icônes, ultime, style et animations propres à chaque arme, mannequins corrigés (v191) | ✅ Terminé, ultimes vus en 3D, à tester à deux vrais joueurs |
 | 5 premières minutes : guide sans attente, prochain objectif jusqu'au premier Rebirth (v194) | ✅ Terminé, en ligne |
+| Statistiques et classement sans l'équipe, premier Rebirth vers 40 min, Mini-Golem, pet du deuxième jour, cadeau d'invitation (v203 à v214) | ✅ Terminé, en ligne ; vraie invitation à tester |
 | Trois vidéos publicitaires verticales, en anglais et en français | ✅ Montées, à publier sur TikTok et YouTube |
 | Test duo à 2 joueurs, vrai DataStore | ⏳ Non fait |

@@ -1,6 +1,6 @@
 ---
 tags: [todo]
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 # Reste à faire
 
@@ -16,7 +16,7 @@ Retour à [[00 - Accueil]].
 - [ ] **Ouvrir le jeu aux moins de 16 ans** (Creator Hub > Manage audience) : 100 joueurs très engagés et 1 000 Robux remboursables. Voir [[Page Roblox et réglages]].
 - [x] **Publier** depuis Studio (version 191 en ligne le 28 déc. 2026).
 - [x] Publier la version 194 (5 premières minutes), mise en ligne le 28 déc. 2026.
-- [x] Annonce Discord de la version 194 (voir [[Serveur Discord]]).
+- [x] Annonce Discord de la version 194 et de la version 214 (voir [[Serveur Discord]]).
 - [ ] **Publier les trois vidéos** : les regarder avec le son, ajouter une musique, une par jour (voir [[Vidéos publicitaires]]).
 - [ ] Après quelques jours : comparer les vues et la durée moyenne de visionnage.
 - [ ] **Sauvegarde en ligne** : jouer 5 minutes, quitter, revenir, et tout retrouver.
@@ -30,8 +30,8 @@ Retour à [[00 - Accueil]].
 - [ ] Arène entre joueurs avec les quatre armes et la parade, à deux vrais joueurs.
 - [ ] Épreuves célestes au-delà de la vague 10 : difficulté à juger en jouant.
 - [ ] Tableau des joueurs (Tab) avec plusieurs vrais joueurs.
-- [ ] Publier la version 214 (mesures et classement sans l'équipe, premier Rebirth plus rapide, Mini-Golem du guide, pet du deuxième jour, cadeau d'invitation).
-- [ ] Après publication : essayer une vraie invitation avec un compte qui n'a jamais joué.
+- [x] Version 214 publiée (mesures et classement sans l'équipe, premier Rebirth plus rapide, Mini-Golem du guide, pet du deuxième jour, cadeau d'invitation).
+- [ ] Essayer une vraie invitation avec un compte qui n'a jamais joué.
 - [ ] Après une semaine : lire les statistiques et ajuster [[Économie et progression]]. Attendre une trentaine de vrais joueurs.
 
 ## Rentabilité (v46), dans cet ordre
