@@ -1,6 +1,6 @@
 ---
 tags: [systeme, video, communaute, lancement]
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 # Vidéos publicitaires (28 décembre 2026)
 
@@ -8,6 +8,24 @@ Trois vidéos verticales (1080 × 1920, 14 à 16 s), en anglais et en français,
 
 > [!info] Où sont les fichiers
 > Sur le PC qui a servi au tournage, dossier Vidéos de Windows, « Celestial Islands - pubs ». Les prises brutes sont dans le sous-dossier « Prises brutes ». **Les vidéos ne sont pas sur GitHub** (trop lourdes).
+
+## Bilan YouTube du 31 décembre
+995 vues en 48 h, dont 94 % par le flux Shorts. 8 abonnés (+1), 8 « J'aime » en tout, aucun partage.
+
+| Short | Vues | Ont continué de regarder | Durée moyenne vue |
+|---|---|---|---|
+| Pets | 473 | 20 % | 15 s sur 16 |
+| Golem | 197 | 15 % | 11 s sur 22 |
+| Armes | 158 | 24 % | 7 s sur 15 |
+| Ciel | 85 | 11 % | 9 s sur 19 |
+| Loutre | 82 | 9 % | 13 s sur 18 |
+| Île | 6 | trop peu de vues | 10 s sur 15 |
+
+- Les vues ont décollé le 30 décembre, jour du passage en « public général » : cause probable, pas prouvée.
+- **Point faible : la première seconde.** Environ 8 personnes sur 10 balayent, mais ceux qui restent sur Pets regardent presque tout.
+- Pets et Armes accrochent le mieux. Ciel et Loutre : à confirmer, peu de vues.
+- À relire vers le 2 janvier : courbe de rétention, pays et âge, pas encore donnés par YouTube.
+- Invitation Discord des trois premiers Shorts et de la page de la chaîne remplacée le 31 décembre : l'ancienne menait au salon bug-reports. Toujours utiliser celle de [[Serveur Discord]].
 
 ## Bilan YouTube du 30 décembre
 | Short | Vues | D'où viennent les vues |
