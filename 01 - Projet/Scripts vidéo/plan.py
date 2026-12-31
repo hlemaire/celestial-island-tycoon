@@ -29,4 +29,33 @@ P['loutre']=dict(bpm=112.5,plans=[
  ('loutreC',(1.2,6.6),2.5*b,2.05,0,'flash',[],('DAY 2',"I'M YOURS"),('JOUR 2','JE SUIS À TOI'),.88,122,112,0),
  ('loutreB',8.0,2*b,1,0,'zoom',[],('I FOLLOW YOU','EVERYWHERE'),('JE TE SUIS','PARTOUT'),.85,106,114,0)],
  fin=('loutreB',13.2,3*b,('SEE YOU','TOMORROW?'),('À DEMAIN ?',)))
+# bande-annonce horizontale : 'large' = 1920 x 1080 ; txt = nombre de plans couverts par un texte ; lum = (luminosité, contraste) d'un plan
+P['annonce']=dict(bpm=120,large=True,txt={19:6},lum={15:(8,10),16:(26,22),17:(5,8),18:(5,8)},plans=[
+ ('golem',4.5,2.0,1,0,'debut',[1.45],('THIS IS WHERE',"YOU'RE GOING"),('VOILÀ OÙ','TU VAS'),.15,112,112,1),
+ ('marteau',2.9,2.0,1,0,'zoom',[.75],None,None,0,0,0,1),
+ ('ile',.3,2.0,1,0,'flash',[],('THIS IS WHERE','YOU START'),('VOILÀ OÙ','TU COMMENCES'),.15,112,112,.6),
+ ('ile',2.3,4.0,1,0,'suite',[],('BUILD IT','PIECE BY PIECE'),('CONSTRUIS-LA','PIÈCE PAR PIÈCE'),.15,112,108,.8),
+ ('ile',6.3,2.0,1,0,'suite',[],None,None,0,0,0,.8),
+ ('ile',9.2,2.0,1.12,0,'zoom',[],('MAKE IT','HUGE'),('FAIS-LA','GRANDIR'),.15,124,120,.8),
+ ('plans',.3,2.0,1,0,'fouet',[],('MACHINES WORK','FOR YOU'),('LES MACHINES','BOSSENT POUR TOI'),.15,108,104,.6),
+ ('plans',5.0,2.0,1,0,'fouet',[],None,None,0,0,0,.6),
+ ('oeufs',1.1,2.0,1.35,0,'zoom',[],('HATCH','EGGS'),('FAIS ÉCLORE','DES ŒUFS'),.12,112,108,1),
+ ('oeufs',3.1,2.0,1.35,0,'suite',[],None,None,0,0,0,1),
+ ('oeufs',17.25,2.0,1.35,0,'fouet',[1.0],None,None,0,0,0,1),
+ ('parade',1.0,4.0,1,0,'fouet',[],('PETS FOLLOW YOU','EVERYWHERE'),('TES PETS TE','SUIVENT PARTOUT'),.15,108,104,.5),
+ ('epee',2.3,2.0,1,0,'zoom',[.95],('PICK','YOUR WEAPON'),('CHOISIS','TON ARME'),.15,112,112,1),
+ ('golem2',17.95,4.0,1,0,'flash',[2.2],('THE CLOUD GOLEM','DROPS IN'),('LE GOLEM DES NUAGES','DÉBARQUE'),.15,108,100,1),
+ ('golem',.7,2.0,1,0,'zoom',[.4],('TEAM UP','AND HIT BACK'),('À PLUSIEURS,','FRAPPEZ FORT'),.15,108,104,1),
+ ('geant',3.0,2.0,1.1,0,'fouet',[],('THEN THE SKY','CHANGES'),('PUIS LE CIEL','CHANGE'),.15,108,108,.9),
+ ('geant',14.4,2.0,1.15,-40,'flash',[],None,None,0,0,0,.9),
+ ('meteores',14.5,2.0,1,0,'fouet',[.75,1.7],('EVENTS SHAKE','THE WHOLE MAP'),('LES ÉVÉNEMENTS','SECOUENT LA MAP'),.80,108,104,1),
+ ('meteores',16.5,2.0,1,0,'suite',[1.6],None,None,0,0,0,1),
+ ('terres',.9,1.0,1,0,'flash',[],('REBIRTH UNLOCKS','SIX NEW LANDS'),('LE REBIRTH OUVRE','SIX TERRES'),.15,108,104,.4),
+ ('terres',3.3,1.0,1,0,'fouet',[],None,None,0,0,0,.4),
+ ('terres',5.7,1.0,1,0,'fouet',[],None,None,0,0,0,.4),
+ ('terres',8.1,1.0,1,0,'fouet',[],None,None,0,0,0,.4),
+ ('terres',10.5,1.0,1,0,'fouet',[],None,None,0,0,0,.4),
+ ('terres',12.9,1.0,1,0,'fouet',[],None,None,0,0,0,.4),
+ ('terres',16.2,4.0,1,0,'flash',[],('ALL OF THIS','CAN BE YOURS'),('TOUT ÇA','PEUT ÊTRE À TOI'),.15,112,108,.4)],
+ fin=('plans',10.6,4.0,('YOUR ISLAND','IS WAITING'),('TON ÎLE','T\'ATTEND')))
 def total(n): return sum(p[2] for p in P[n]['plans'])+P[n]['fin'][2]

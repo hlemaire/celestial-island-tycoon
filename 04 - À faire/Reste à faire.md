@@ -7,7 +7,8 @@ updated: 2026-12-31
 Retour à [[00 - Accueil]].
 
 ## En premier
-- [ ] **Valider le compte YouTube** (une seule fois) : rend les liens des descriptions cliquables et permet d'épingler les commentaires.
+- [ ] **Validation du compte YouTube** : vidéo envoyée le 31 décembre, réponse attendue. Elle permet d'épingler, d'associer une vidéo et de rendre les liens cliquables dans les vidéos longues (jamais dans les Shorts).
+- [ ] Après la validation YouTube : **associer la bande-annonce** (en ligne depuis le 31 décembre) à chaque Short, et vérifier que son lien vers le jeu est cliquable.
 - [ ] Épingler le commentaire sous chaque Short.
 - [ ] **Publier les vidéos sur TikTok**, une par jour, version anglaise d'abord (voir [[Vidéos publicitaires]]).
 - [ ] Lancer un événement Ciel de temps en temps avec le panneau Admin : la vidéo le montre.

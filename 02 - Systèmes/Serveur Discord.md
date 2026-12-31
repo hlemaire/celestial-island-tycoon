@@ -29,6 +29,7 @@ Founder, Developer, Moderator, Creator, Tester, Updates, Events. Seul Moderator 
 - Tâche automatique « Annonces Discord des mises à jour du jeu » : toutes les 2 h de 10 h à 22 h, si une nouvelle version est **publiée** (champ `published` de l'API Roblox), elle lit le [[Journal des étapes]] et poste l'annonce, sans mention. Il faut le PC allumé, l'app Claude et Studio ouverts.
 - Donc : toujours mettre le numéro (vN) dans le titre du journal et décrire ce que le joueur verra.
 - **Versions 194 et 214 : annonces déjà postées** les 28 et 30 décembre 2026 (embed, logo et bannière), depuis le second PC. Ne pas les reposter.
+- **Bande-annonce : déjà annoncée** le 31 décembre 2026 dans announcements (embed, logo, miniature de la vidéo). Ne pas la reposter.
 - Le second PC peut aussi poster : script `post.sh` dans son dossier `.celestial-discord`. Toujours regarder le salon avant, pour éviter un doublon.
 
 ## À savoir

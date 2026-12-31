@@ -110,6 +110,62 @@ elif nom=='golem':    # mi mineur, 150 : batterie serrée, riff grave
     put(mu,cuivre((28,40,47),1.6),0,.7); put(mu,cuivre((28,40,47),2.2),cuts[1]+2.4,.9); put(mu,nappe((28,40,52,59,64,68),2.6,2800,.01,1.3),fin,.5); K(fin); put(dr,cymbale(),fin,.5); put(dr,taiko(),fin,1)
     put(mu,nappe((52,56,59,64,68),1.6,3600,.01,.3),cuts[6],.4)
     montees=[(cuts[1]+.4,2.0),(cuts[5],.9),(fin-.8,.8)]
+elif nom=='annonce':  # 120 : choc, départ tout doux, l'île grandit, œufs joueurs, combat sombre, final lumineux
+    N1=((41,(60,65,69,72)),(48,(60,64,67,72)),(38,(57,62,65,69)),(46,(58,62,65,70))); mel=[77,None,81,84,None,81,79,77, 76,None,79,84,None,79,76,72, 74,None,77,81,None,77,74,69, 70,None,74,77,82,81,79,77]
+    N2=((38,(62,65,69,74)),(34,(58,62,65,70)),(29,(60,65,69,72)),(36,(60,64,67,72))); mel2=[74,77,81,77,82,81,77,74,72,77,81,84,79,76,79,81]
+    for t0,ch in((0,(26,38,50,57,62,65)),(2,(22,34,46,53,58,65))): put(mu,nappe(ch,2,1700,.01,.12),t0,.45); put(mu,cuivre(ch[:3],1.9),t0,.75)
+    for k in range(16):
+        put(mu,basse((38 if k<8 else 34)+(12 if k%4==2 else 0),beat*.45),k*beat/2,.45); put(dr,hat(),k*beat/2+beat/4,.25,.3)
+        if k%8 in(0,3,6): put(dr,taiko(),k*beat/2,.85)
+        if k%4==2: put(dr,caisse(),k*beat/2,.6)
+    t=4.0; k=0
+    while t<fin-.01:                       # une croche par tour
+        m=int((t-4)//2); sw=0; sombre=28<=t<44-.01; r,ch=(N2 if sombre else N1)[m%4]
+        if t<18-.01:                       # construction : les couches entrent une à une
+            n=mel[k%32]; g=.34 if t<6 else .38
+            if n: put(mu,cloche(n,.7,3.98,.22),t,g,.15)
+            if k%8==0: put(mu,nappe(ch,2.05,900+130*(t-4),.12,.2),t,.16+.012*(t-4))
+            if t>=6: put(mu,basse(r-12+(12 if k%4==3 else 0),beat*.42),t,.48 if k%2==0 else .22)
+            if t>=6 and k%4==0: K(t,.6)
+            if t>=8: put(dr,hat(.05),t+beat/4,.28,.3)
+            if t>=10 and k%4==2: put(dr,clap(),t,.5)
+            if t>=12 and k%2: put(mu,cloche(ch[k%4]+12,.4,3.98,.12),t,.22,-.4)
+        elif t<20-.01:                     # l'œuf se fissure : battement seul, montée
+            if k%4==0: put(dr,taiko(.8,58),t,.45)
+            put(mu,cloche(81+(k-28)%8,.3,2,.09),t,.2,.3*(-1)**k); 
+            if k%8==0: put(mu,nappe((53,60,65),2,1300,.4,.1),t,.3)
+        elif t<28-.01:                     # pets : rebond
+            n=mel[(k+8)%32]
+            if k%4==0: K(t,.85)
+            if k%4==2: put(dr,clap(),t,.6); put(dr,caisse(),t,.25)
+            put(dr,hat(.06),t+beat/4,.35,-.3); put(mu,basse(r-12+(12 if k%2 else 0),beat*.42),t,.55)
+            if k%8 in(0,3,6):
+                for j,x in enumerate(ch): put(mu,cloche(x,.5,3.98,.13),t+j*.006,.24,(j-1.5)*.3)
+            if n: put(mu,cloche(n+12,.6,3.98,.2),t,.32,.15)
+            if k%8==0: put(mu,nappe(ch,2.02,2400,.02,.15),t,.26)
+        elif sombre:                       # combat
+            calme=36<=t<38-.01
+            if not calme:
+                if k%2==0: K(t)
+                if k%4==2: put(dr,caisse(),t,.85); put(dr,clap(),t,.4)
+                put(dr,hat(.09),t+beat/4,.4,-.3); put(mu,basse(r+(12 if k%2 else 0),beat*.46),t,.62)
+                put(mu,cloche(mel2[k%16],.5,2,.16),t,.28,.25*(-1)**k)
+            elif k%4==0: put(dr,taiko(1.1,55),t,.7)
+            if k%4==0: put(mu,nappe(ch,1.02,1200 if calme else 3400,.008,.12),t,.4 if calme else .34)
+            if k%8==0: put(mu,cuivre((r-12,r,r+7),1.9),t,.5)
+        else:                              # terres et final : tout ouvert
+            n=mel[k%32]
+            if k%2==0: K(t)
+            if k%4==2: put(dr,caisse(),t,.8); put(dr,clap(),t,.55)
+            put(dr,hat(.09),t+beat/4,.42,.3); put(mu,basse(r-12+(12 if k%2 else 0),beat*.46),t,.6)
+            if k%8==0: put(mu,nappe(ch+(ch[0]+12,),2.03,4200,.008,.15),t,.44)
+            if n: put(mu,cloche(n,.7,2,.25),t,.36,.1); put(mu,nappe((n,),beat*.6,3800,.01,.08,3),t,.16)
+        k+=1; t+=beat/2
+    for t0 in(0,2,20,30,40,44,50,fin): put(dr,cymbale(),t0,.5)
+    put(mu,nappe((29,41,53,60,65,69,72),3.6,3000,.01,1.8),fin,.5); K(fin); put(dr,taiko(),fin,.8)
+    for i,m in enumerate((77,81,84,89,93)): put(mu,cloche(m,1.6,3.98,.5),fin+i*beat/4,.36,(i-2)*.25)
+    put(mu,cloche(89,1.4,3.98,.4),fin+beat*4,.3); put(mu,cloche(96,1.6,3.98,.5),fin+beat*4.5,.3); put(mu,basse(29,1.6),fin,.5)
+    pluie(fx,20.1,(84,89,93,96,101),.3); pluie(fx,23.1,(84,89,93,96,101),.25); montees=[(18,2),(28.9,1.1),(38.6,1.4),(42.4,1.6),(48.6,1.4),(fin-1,1)]
 else:                 # do majeur, 112,5 : marimba, cloches, claps
     pr=[(48,(60,64,67,71)),(45,(57,60,64,67)),(41,(57,60,65,69)),(43,(59,62,67,71))]; mel=[76,None,79,76,84,None,83,79, 81,None,79,76,72,None,74,76, 77,None,81,84,81,None,79,77, 79,83,None,86,83,79,74,79]
     t=0; k=0
@@ -163,7 +219,7 @@ for _ in range(4):   # niveau visé -14, puis limiteur à anticipation
     x=x*10**((-14-lufs(x))/20); pk=np.abs(x).max(1); w=240; m=len(pk)//w+1; b=np.pad(pk,(0,m*w-len(pk))).reshape(m,w).max(1); g=np.minimum(1,.86/np.maximum(b,1e-6)); g=np.min([np.roll(g,s) for s in(-2,-1,0,1)],0)
     rel=g.copy()
     for i in range(1,m): rel[i]=min(g[i],rel[i-1]+.035)
-    G=np.interp(np.arange(len(x)),np.arange(m)*w+w/2,rel); x=x*G[:,None]; x=np.clip(x,-.89,.89)
+    G=np.interp(np.arange(len(x)),np.arange(m)*w+w/2,rel); x=x*G[:,None]; x=np.clip(x,-.89,.89); x*=np.interp(np.arange(len(x))/R,[0,.05,.25],[.62,.62,1] if nom=='annonce' else [1,1,1])[:,None]   # premier coup adouci : sinon la compression AAC dépasse 1
 n=int(.35*R); x[-n:]*=np.linspace(1,0,n)[:,None]**1.5
 w=wave.open(out,'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((x*32767).astype('<i2').tobytes()); w.close()
 s=[ '%d'%round(20*np.log10(np.sqrt((x[i:i+R//2]**2).mean())+1e-5)) for i in range(0,len(x)-R//4,R//2)]
