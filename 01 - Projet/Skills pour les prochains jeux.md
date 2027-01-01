@@ -1,6 +1,6 @@
 ---
 tags: [projet, outils, skills]
-updated: 2026-12-25
+updated: 2027-01-01
 ---
 # Skills pour les prochains jeux
 
@@ -15,6 +15,7 @@ Retour à [[00 - Accueil]]. Le savoir-faire de ce jeu, rangé pour en créer d'a
 | `roblox-icones-3d` | icônes depuis Blender ou depuis les vrais modèles |
 | `roblox-economie-boutique` | rythme, récompenses, Robux, règles Roblox |
 | `roblox-tests-studio` | tester et vérifier dans Studio |
+| `roblox-fps-cartoon` | FPS cartoon : méthode de travail, sensations de tir, réseau, téléphone, bots, 12 étapes, et un prompt de départ (1er janvier 2027, pas encore éprouvé) |
 
 ## S'en servir
 Demander simplement « on fait un nouveau jeu Roblox » : les skills se chargent seuls. Ou taper `/roblox-nouveau-jeu`.
